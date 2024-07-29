@@ -14,7 +14,7 @@
 <p>&nbsp;</p>
 
 <details>
-<summary>Overview</summary><br/>
+<summary><b>Table of Contents</b> 📃</summary><br/>
 <table><td><br/>
 
 - [Arcade Systems](#arcade-systems)
