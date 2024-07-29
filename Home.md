@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 
-## Getting Started
+# Getting Started
 
 Welcome to the CrossMix wiki! Take a look in the sidebar, or click below.
 
@@ -51,6 +51,8 @@ Welcome to the CrossMix wiki! Take a look in the sidebar, or click below.
 </details>
 
 <p>&nbsp;</p>
+
+# Features
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189434056-b1148ff9-393b-43d1-b362-20d97b64b393.png" width="54"></sup>Global Shortcuts
 
