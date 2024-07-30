@@ -10,6 +10,32 @@
 
 
 
+
+
+
+# Installation & Update
+
+## Remarks about the required firmware
+
+<table align="center"><tr><td>
+<img src="https://user-images.githubusercontent.com/44569252/189427507-27e87caf-2331-485c-a1f4-0f6b250712c8.png" width="40">
+</td><td>
+
+CrossMix-OS doesn't require any firmware update before installation: it will guide you to update it if required, just let yourself be guided on the first boot.
+
+<p>&nbsp;</p>
+
+ CrossMix-OS use the firmware 1.0.4 hotfix 6 by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
+
+</td></tr></table>
+
+
+
+
+
+## **To make a fresh install:**
+- Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
+
 Prepare your SD card to receive CrossMix-OS:
 
 ## **Formatting an SD card (Windows)**
@@ -57,22 +83,6 @@ It can take a couple of minutes depending on the size and speed of the card and 
 
 
 
-
-
-
-
-# Installation & Update
-
-## Remarks
-
-**Remark:** CrossMix-OS doesn't require any firmware update before installation: it will guide you to update it if required, just let yourself be guided on the first boot.
-
-**Remark:** CrossMix-OS use the firmware 1.0.4 hotfix 6 by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
-
-
-
-## **To make a fresh install:**
-- Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
 - Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for "CrossMix-OS_v1.x.x.zip")
 - Extract the archive to the root of your formatted SD card.
 - Copy your BIOS files into the `BIOS` folder (on stock SD card copy it from `RetroArch/.retroarch/system` to `BIOS` folder)
@@ -91,11 +101,11 @@ It can take a couple of minutes depending on the size and speed of the card and 
 The decompression time is around 4 minutes with a good SD card (it can be longer depending the SD quality).
 
 The following folders are not modified during the update: 
-- SDCARD/Data
+```- SDCARD/Data
 - SDCARD/BIOS
 - SDCARD/Best
 - SDCARD/Imgs
-- SDCARD/Roms
+- SDCARD/Roms```
 
 The automatic update process will move your previous files in "SDCARD/_Updates" folder. You'll also find the migration log in this directory.
 
@@ -250,17 +260,5 @@ delete any non-working save states after upgrading.
 
 <p>&nbsp;</p>
 
-<table align="center"><tr><td>
-<img src="https://user-images.githubusercontent.com/44569252/189427507-27e87caf-2331-485c-a1f4-0f6b250712c8.png" width="40">
-</td><td>
-
-If you experience any issues during the install, try copying over the installation  
-files again and use another upgrade option (you can skip copying the `BIOS`,  
-`Icons`, and `Themes` folders).
-
-If you still have issues after trying the reinstall option, you may have to reformat  
-your SD card (remember to backup the `Roms` and `Saves` folders).
-
-</td></tr></table>
 
 <p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: [[Features]]<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
