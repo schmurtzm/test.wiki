@@ -4,9 +4,7 @@
 
 ---
 
-# Installation & Update
-
-## Remarks about the required firmware
+# Remarks about the required firmware
 
 <table align="center"><tr><td>
 <img src="https://user-images.githubusercontent.com/44569252/189427507-27e87caf-2331-485c-a1f4-0f6b250712c8.png" width="40">
@@ -21,15 +19,16 @@ CrossMix-OS doesn't require any firmware update before installation: it will gui
 </td></tr></table>
 
 
-
-
-
-## **To make a fresh install:**
+# **To make a fresh install:**
 - Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
 
 Prepare your SD card to receive CrossMix-OS:
 
-## **Formatting an SD card (Windows)**
+---
+## Formatting an SD card
+
+### Windows
+
 
 1. Use [fat32format](https://github.com/anzz1/DotUI-X/files/11605079/fat32format.zip)
 2. Set options
@@ -54,11 +53,11 @@ Prepare your SD card to receive CrossMix-OS:
 It can take a couple of minutes depending on the size and speed of the card and the reader.
 
 
+---
 
 
 
-
-## **Formatting an SD card (Mac OS)**
+### Mac OS
 
 1. Plug in the SD card in the reader, then plug in the reader to your Mac.
 2. Choose "Application" > "Utilities" > "Disk Utilities"
@@ -72,7 +71,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 ![image](https://github.com/OnionUI/Onion/assets/13628128/38c1eb17-3cfb-40ce-86a9-9f4a59b8f054)
 ![image](https://github.com/OnionUI/Onion/assets/13628128/8a82f6b8-ebaa-4cd7-89ca-76e71542a8ca)
 
-
+---
 
 - Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for "CrossMix-OS_v1.x.x.zip")
 - Extract the archive to the root of your formatted SD card.
@@ -81,7 +80,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 - Insert your SD card into your TrimUI Smart Pro and boot the console.
 
 
-## **To update from a previous CrossMix Version**
+# **To update from a previous CrossMix Version**
 - Run chkdsk/fsck on your SD card first (as there are many bad SD cards, it's always a good idea to check for errors) (use a genuine, name-brand SD card and not the stock one sold with your console)
 - Copy the archive "CrossMix-OS_v1.x.x.zip" (not decompressed) on SD card root
 - ⚠ Update the file `_FirmwareCheck.sh` located in `System/starts` with the new version from the archive "CrossMix-OS_v1.x.x.zip" or [from here](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/System/starts/_FirmwareCheck.sh)⚠.
@@ -106,7 +105,7 @@ The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied fr
 
 After an update, it is recommended to keep this "_Updates" folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete this "_update" directory to free up storage space on your SD card.
 
-## **To migrate from an another OS version (Stock/Tomato)**
+# **To migrate from an another OS version (Stock/Tomato)**
 
 You can't just override the files to have a good result. Do not use the stock SD card (otherwise you'll have corruption of filesystem very often and loosing files). 
 This procedure is to migrate to CrossMix on a guenuine SD card which is already used for another OS. The process is similar with a separate/dedicated SD card except that you copy the stock files from the other SD card instead of "\_Mybackup" folder.
@@ -126,9 +125,6 @@ This procedure is to migrate to CrossMix on a guenuine SD card which is already 
 * if you really need some save and save states from Retroarch the paths have changed for a more clean organization. It's probably easier to make a save with the in game menu before migrate to CrossMix, otherwise the migration is manual: the base folder is the same (`RetroArch\.retroarch\saves` and `RetroArch\.retroarch\states`) but on CrossMix it is `RetroArch\.retroarch\saves\**RomFolderName**\**Corename**` .
 
 For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into : `RetroArch\.retroarch\saves\GB\Gambatte`
-
-
----
 
 
 
