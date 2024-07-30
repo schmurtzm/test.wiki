@@ -61,15 +61,15 @@ It can take a couple of minutes depending on the size and speed of the card and 
 
 
 
-
-
-
-
-
-
-
-
 # Installation & Update
+
+## Remarks
+
+**Remark:** CrossMix-OS doesn't require any firmware update before installation: it will guide you to update it if required, just let yourself be guided on the first boot.
+
+**Remark:** CrossMix-OS use the firmware 1.0.4 hotfix 6 by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
+
+
 
 ## **To make a fresh install:**
 - Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
@@ -124,11 +124,6 @@ This procedure is to migrate to CrossMix on a guenuine SD card which is already 
 
 For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into : `RetroArch\.retroarch\saves\GB\Gambatte`
 
-## Remarks
-
-**Remark:** CrossMix-OS doesn't require any firmware update before installation: it will guide you to update it if required, just let yourself be guided on the first boot.
-
-**Remark:** CrossMix-OS use the firmware 1.0.4 hotfix 6 by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
 
 ---
 
