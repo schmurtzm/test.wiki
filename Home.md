@@ -2,6 +2,18 @@
 
 <p>&nbsp;</p>
 
+---
+
+# Introduction
+
+CrossMix-OS used stock firmware user interface with a more advanced configuration, new emulators and new features to offer an optimal experience on your TrimUI Smart Pro.
+
+CrossMix-OS is also designed for the community, developers and creators: it supports themes, icon packs, background packs, template for "Best" collections, overlays auto config, …
+
+All components of CrossMix-OS are free and open source.
+
+---
+
 # Getting Started
 
 Welcome to the CrossMix wiki! Take a look in the sidebar, or click below.
