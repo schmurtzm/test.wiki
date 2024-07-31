@@ -6,9 +6,7 @@
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
-Commodore | Amiga <sup>[more info](#sony---playstation-)</sup> <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` |  
-<details><summary>Bios list</summary> AmigaEmu⚠⭐<br>AmigaEmu22 <sup>[SA](#standalone)✔️ </details>
-<details><summary>Bios list</summary> - AmigaEmu `c53ca5908936d412331790f4426c6c33`<br> - AmigaEmu2 <sup>[SA](#standalone)<br>```javascript  console.log("I'm a code block!"); ``` </details>
+Commodore | Amiga <sup>[more info](#sony---playstation-)</sup> <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` |  <details><summary>Bios list</summary> AmigaEmu⚠⭐<br>AmigaEmu22 <sup>[SA](#standalone)✔️ </details> <details><summary>Bios list</summary> - AmigaEmu `c53ca5908936d412331790f4426c6c33`<br> - AmigaEmu2 <sup>[SA](#standalone)<br>```javascript  console.log("I'm a code block!"); ``` </details>
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
 Atari 2600 | `ATARI`
