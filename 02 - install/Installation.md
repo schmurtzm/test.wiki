@@ -20,7 +20,7 @@ CrossMix-OS doesn't require any firmware update before installation: it will gui
 
 
 # **To make a fresh install:**
-- Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
+Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
 
 Prepare your SD card to receive CrossMix-OS:
 
@@ -55,8 +55,6 @@ It can take a couple of minutes depending on the size and speed of the card and 
 
 ---
 
-
-
 ### Mac OS
 
 1. Plug in the SD card in the reader, then plug in the reader to your Mac.
@@ -72,6 +70,8 @@ It can take a couple of minutes depending on the size and speed of the card and 
 ![image](https://github.com/OnionUI/Onion/assets/13628128/8a82f6b8-ebaa-4cd7-89ca-76e71542a8ca)
 
 ---
+
+### CrossMix installation
 
 - Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for "CrossMix-OS_v1.x.x.zip")
 - Extract the archive to the root of your formatted SD card.
