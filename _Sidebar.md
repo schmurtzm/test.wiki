@@ -1,6 +1,6 @@
 * [Installation](./Installation)
+ * [Installation](./Installation#mac-os)
   * [Installation](./Installation#mac-os)
-
 
 
 1. First item with a hidden code block
