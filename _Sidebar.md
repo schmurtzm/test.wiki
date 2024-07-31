@@ -2,8 +2,8 @@
 1. First item with a hidden code block
   - <details><summary>Format SD card</summary>
     <pre>
-  * [Windows](./Installation#Windows)
-  * [Mac-OS](./Installation#mac-os)
+    * [Windows](./Installation#Windows)
+    * [Mac-OS](./Installation#mac-os)
     </pre>
    </details>
 
