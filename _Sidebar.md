@@ -12,8 +12,8 @@
 
 <details><summary>Emulators</summary>
 
-    * [Windows](./Installation#Windows)
-    * [Mac-OS](./Installation#mac-os)
+  * [Windows](./Installation#Windows)
+  * [Mac-OS](./Installation#mac-os)
 
 </details>
 
