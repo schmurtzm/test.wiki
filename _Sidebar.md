@@ -10,12 +10,12 @@
   * [Update CrossMix](./Installation#Windows)
   * [Migrate from another OS](./Installation#Windows)
 
-  * <details><summary>Emulators</summary>
+<details><summary>Emulators</summary>
 
     * [Windows](./Installation#Windows)
     * [Mac-OS](./Installation#mac-os)
 
-  </details>
+</details>
 
 
 1. First item with a hidden code block
