@@ -14,12 +14,12 @@ CrossMix-OS doesn't require any firmware update before installation: it will gui
 
 <p>&nbsp;</p>
 
- CrossMix-OS use the firmware 1.0.4 hotfix 6 by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
+CrossMix-OS use the firmware 1.0.4 hotfix 6 by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
 
 </td></tr></table>
 
 
-# **To make a fresh install:**
+# **To make a fresh install**
 Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
 
 Prepare your SD card to receive CrossMix-OS:
