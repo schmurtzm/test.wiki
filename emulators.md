@@ -1361,7 +1361,7 @@ For convenience, a list of Rom folder names for all *fully supported* cores is d
 
 System | Image | Rom Folder (Case Sensitive) | Speed | Emulators | extensions | bios
 -- | -- | -- | -- | -- | -- | --
-Amiga <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="30"> | `AMIGA` | ⚠ | <details><summary>Format SD card</summary>tesll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.t</details>
+Amiga <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` | ⚠ | <details><summary>Infos</summary>tesll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.t</details>
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
 Atari 2600 | `ATARI`
