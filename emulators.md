@@ -1357,8 +1357,8 @@ For convenience, a list of Rom folder names for all *fully supported* cores is d
 * All names are case sensitive and may differ from the names on the stock Miyoo SD Card. 
 * This list does not include expert emulators. 
 
-System | Rom Folder (Case Sensitive)
--- | --
+System | Rom Folder (Case Sensitive) | Rom Folder (Case Sensitive)
+-- | -- | --
 Amiga | `AMIGA` | `AMIGA`
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
