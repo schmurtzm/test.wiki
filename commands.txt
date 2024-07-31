@@ -1,0 +1,87 @@
+git log
+mkdir ..\wililegacy
+cd ..\wililegacy
+ git clone https://github.com/OnionUI/Onion-legacy.wiki.git
+git rev-list
+git rev-list -- Onion-legacy.wiki
+cd ..\wiki
+git rev-list -- Onion-legacy.wiki
+git rev-list -- Onion.wiki
+cd Onion.wiki
+git rev-list -- Home.md
+git log
+git checkout c32a0380d0822395eb62a0a97186ee66a9ef57eb
+git checkout 17e6022
+doskey /history
+
+
+
+git clone https://github.com/schmurtzm/test.git
+git clone https://github.com/schmurtzm/test.wiki.git
+cd test.wiki
+git push
+git add .
+git commit -m "new files"
+git push
+
+git add . & git commit -m "new files"
+git push
+
+git add .
+git commit -m "new files"
+git push
+cd ..
+git clone https://github.com/christianhaitian/arkos.wiki.git
+cd test.wiki
+git add .
+git commit -m "new files"
+git push
+git add .
+git commit -m "new files"
+git push
+git add .
+git commit -m "new files"
+git push
+git add .
+git commit -m "new files"
+git push
+git add .
+git push
+git commit -m "new files"
+git push
+git pull
+git push
+git add .
+git commit -m "new files"
+git push
+cd C:\Temp\wiki
+git add .
+git commit -m "new files"
+git push
+git pull
+git add .
+git commit -m "new files"
+git push
+git log
+git reset --hard 
+git reset 
+git push
+git reset --hard 1447f27e6167a98b04db36966573e4bb84f3ec2a
+git add .
+git commit -m "new files"
+git push
+git add .
+git commit -m "new files"
+git push
+git add .
+git commit -m "new files"
+git add .
+git commit -m "new files"
+git push
+history
+doskey /history
+doskey /history > commands.txt
+
+
+
+java -jar ..\gollum.war -S gollum C:\Temp\wiki

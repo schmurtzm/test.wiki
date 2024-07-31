@@ -71,7 +71,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 
 ---
 
-### CrossMix installation
+## CrossMix installation
 
 - Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for "CrossMix-OS_v1.x.x.zip")
 - Extract the archive to the root of your formatted SD card.
