@@ -6,13 +6,16 @@
   },
   "rules": {
     "exclude": [
-      "Installation.md"
+      "Copie de _Sidebar.md",
+      "Home.md",
+      "Homee.md",
+      "Hotspot.md"
     ],
     "order": [
-      "Hotspot.md"
+      "Home.md"
     ]
   },
-  "separator": "a",
+  "separator": "#",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
