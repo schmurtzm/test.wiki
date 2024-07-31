@@ -1358,7 +1358,7 @@ For convenience, a list of Rom folder names for all *fully supported* cores is d
 * This list does not include expert emulators. 
 
 System | Rom Folder (Case Sensitive) | Speed | additional information
--- | -- | --
+-- | -- | -- | --
 Amiga | `AMIGA` | ⚠ | <details><summary>Format SD card</summary>tesll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.t</details>
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
