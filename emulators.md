@@ -7,6 +7,7 @@
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
 Commodore | [Amiga](#Amiga) <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGA.png" align="right" width="60"> | `AMIGA` | <details><summary>AmigaEmu⚠⭐</summary>AmigaEmu22 <sup>[SA](#standalone)✔️ </details> | <details><summary>ext. list</summary> `adf,adz,ipf,uae,hdf,hdz,dms, exe,cpio,rom,lha,m3u,zip`</details> | <details><summary>Bios list</summary>-------------------------<br>- kick33180.A500<br>- kick34005.A500<br>- kick34005.CDTV<br>- kick37175.A500<br>- kick37350.A600<br>- kick39106.A1200<br>- kick39106.A4000<br>- kick40060.CD32<br>- kick40060.CD32.ext<br>- kick40063.A600<br>- kick40068.A1200<br>- kick40068.A4000</details>
+Atari | [Atari 8bit](#Atari8bit) <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI.png" align="right" width="60"> | `ATARI800` | <details><summary>AtariEmu⚠⭐</summary>AtariEmu22 <sup>[SA](#standalone)✔️ </details> | <details><summary>ext. list</summary> `a52,asm,atr,atr.gz,atx,bas,bin,car,cas,com,dcm,rom,xex,xfd,xfd.gz,zip`</details> | <details><summary>Bios list</summary>-------------------------<br>- ATARIOSA.ROM<br>- ATARIOSB.ROM<br>- ATARIBAS.ROM</details>
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
 Atari 2600 | `ATARI`
