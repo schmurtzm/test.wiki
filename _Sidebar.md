@@ -1,3 +1,4 @@
+<details><summary>Intro</summary>
 * [Installation](./Installation)
 1. First item with a hidden code block
   - <details><summary>Format SD card</summary>
@@ -6,7 +7,7 @@
     * [Mac-OS](./Installation#mac-os)
 
    </details>
-
+</details>
 
 
 1. First item with a hidden code block
