@@ -2,6 +2,64 @@
 
 ![All Systems](https://user-images.githubusercontent.com/98862735/177056342-dbdd3c7f-30de-4669-945a-d5e5d330b7ab.png)
 
+
+
+Manufacturer | PLatform | Rom Folder (Case Sensitive) | Speed | Emulators | extensions | bios
+-- | -- | -- | -- | -- | -- | --
+Amiga <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` | ⚠ | <details><summary>Infos</summary>tesll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.t</details>
+Amstrad CPC | `CPC`
+Arcade (Mame 2003+) | `ARCADE`
+Atari 2600 | `ATARI`
+Atari 5200 | `FIFTYTWOHUNDRED`
+Atari 7800 | `SEVENTYEIGHTHUNDRED`
+Atari Lynx | `LYNX`
+Bandai Sufami Turbo | `SUFAMI`
+Bandai WonderSwan & Color | `WS`
+Capcom Play System 1 | `CPS1`
+Capcom Play System 2 | `CPS2`
+Capcom Play System 3 | `CPS3`
+ColecoVision | `COLECO`
+Fairchild Channel F | `FAIRCHILD`
+Famicom Disk System | `FDS`
+Game & Watch | `GW`
+GCE Vectrex | `VECTREX`
+Magnavox Odyssey 2 | `ODYSSEY`
+Mattel Intellivision | `INTELLIVISION`
+Mega Duck | `MEGADUCK`
+MS-DOS | `DOS`
+MSX - MSX2 | `MSX`
+NEC SuperGrafx | `SGFX`
+NEC TurboGrafx   CD | `PCECD`
+NEC TurboGrafx-16 | `PCE`
+Nintendo Entertainment System | `FC`
+Nintendo Game Boy | `GB`
+Nintendo Game Boy Advance | `GBA`
+Nintendo Game Boy Color | `GBC`
+Nintendo Pokemini | `POKE`
+Nintendo Satellaview | `SATELLAVIEW`
+Nintendo Super Game Boy | `SGB`
+Nintendo Super Nintendo | `SFC`
+Nintendo Virtual Boy | `VB`
+PICO-8 | `PICO`
+Ports collection | `PORTS`
+ScummVM | `SCUMMVM`
+Sega 32X | `THIRTYTWOX`
+Sega CD | `SEGACD`
+Sega Game Gear | `GG`
+Sega Genesis | `MD`
+Sega Master System | `MS`
+Sega SG-1000 | `SEGASGONE`
+Sinclair ZX Spectrum | `ZXS`
+SNK NeoGeo | `NEOGEO`
+SNK NeoGeo CD | `NEOCD`
+SNK NeoGeo Pocket & Color | `NGP`
+Sony Playstation | `PS`
+TIC-80 | `TIC`
+VideoPac | `VIDEOPAC`
+Watara Supervision | `SUPERVISION`
+
+
+
 [Arcade Systems](#arcade-systems)
 &nbsp;•&nbsp; [Consoles and PC Systems](#consoles-and-pc-systems)
 &nbsp;•&nbsp; [Handheld Systems](#handheld-systems)
@@ -1357,58 +1415,3 @@ For convenience, a list of Rom folder names for all *fully supported* cores is d
 * All names are case sensitive and may differ from the names on the stock Miyoo SD Card. 
 * This list does not include expert emulators. 
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
-
-System | Image | Rom Folder (Case Sensitive) | Speed | Emulators | extensions | bios
--- | -- | -- | -- | -- | -- | --
-Amiga <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` | ⚠ | <details><summary>Infos</summary>tesll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.ll names are case sensitive and may differ from the names on the stock Miyoo SD Card.t</details>
-Amstrad CPC | `CPC`
-Arcade (Mame 2003+) | `ARCADE`
-Atari 2600 | `ATARI`
-Atari 5200 | `FIFTYTWOHUNDRED`
-Atari 7800 | `SEVENTYEIGHTHUNDRED`
-Atari Lynx | `LYNX`
-Bandai Sufami Turbo | `SUFAMI`
-Bandai WonderSwan & Color | `WS`
-Capcom Play System 1 | `CPS1`
-Capcom Play System 2 | `CPS2`
-Capcom Play System 3 | `CPS3`
-ColecoVision | `COLECO`
-Fairchild Channel F | `FAIRCHILD`
-Famicom Disk System | `FDS`
-Game & Watch | `GW`
-GCE Vectrex | `VECTREX`
-Magnavox Odyssey 2 | `ODYSSEY`
-Mattel Intellivision | `INTELLIVISION`
-Mega Duck | `MEGADUCK`
-MS-DOS | `DOS`
-MSX - MSX2 | `MSX`
-NEC SuperGrafx | `SGFX`
-NEC TurboGrafx   CD | `PCECD`
-NEC TurboGrafx-16 | `PCE`
-Nintendo Entertainment System | `FC`
-Nintendo Game Boy | `GB`
-Nintendo Game Boy Advance | `GBA`
-Nintendo Game Boy Color | `GBC`
-Nintendo Pokemini | `POKE`
-Nintendo Satellaview | `SATELLAVIEW`
-Nintendo Super Game Boy | `SGB`
-Nintendo Super Nintendo | `SFC`
-Nintendo Virtual Boy | `VB`
-PICO-8 | `PICO`
-Ports collection | `PORTS`
-ScummVM | `SCUMMVM`
-Sega 32X | `THIRTYTWOX`
-Sega CD | `SEGACD`
-Sega Game Gear | `GG`
-Sega Genesis | `MD`
-Sega Master System | `MS`
-Sega SG-1000 | `SEGASGONE`
-Sinclair ZX Spectrum | `ZXS`
-SNK NeoGeo | `NEOGEO`
-SNK NeoGeo CD | `NEOCD`
-SNK NeoGeo Pocket & Color | `NGP`
-Sony Playstation | `PS`
-TIC-80 | `TIC`
-VideoPac | `VIDEOPAC`
-Watara Supervision | `SUPERVISION`
