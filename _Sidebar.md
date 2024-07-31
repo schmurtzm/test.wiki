@@ -1,19 +1,6 @@
   * [Installation](./Installation)
   * [Installation](./Installation#mac-os)
 
-<details>
-  <summary>Spoiler warning</summary>
-  
-  Spoiler text. Note that it's important to have a space after the summary tag. You should be able to write any markdown you want inside the `<details>` tag... just make sure you close `<details>` afterward.
-  
-  ```javascript
-  console.log("I'm a code block!");
-  ```
-  
-</details>
-
-
-
 .Main 1
 [%collapsible]
 ====
@@ -26,6 +13,22 @@
 . link:./subitem3[Subitem 3]
 . link:./subitem4[Subitem 4]
 ====
+
+
+<details>
+  <summary>Spoiler warning</summary>
+  
+  Spoiler text. Note that it's important to have a space after the summary tag. You should be able to write any markdown you want inside the `<ddetails>` tag... just make sure you close `<ddetails>` afterward.
+  
+  ```javascript
+  console.log("I'm a code block!");
+  ```
+  
+</details>
+
+
+
+
 
 
 
