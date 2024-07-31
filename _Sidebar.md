@@ -1,5 +1,10 @@
 * [Installation](./Installation)
-  * [Installation](./Installation#mac-os)
+1. First item with a hidden code block
+  - <details><summary>Format SD card</summary>
+  * [Windows](./Installation#Windows)
+  * [Mac-OS](./Installation#mac-os)
+   </details>
+
 
 
 1. First item with a hidden code block
