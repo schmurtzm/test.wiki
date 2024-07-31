@@ -6,7 +6,7 @@
 
 Manufacturer | Platform | Rom Folder (Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
-Commodore | Amiga <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` | AmigaEmu⚠⭐<br> AmigaEmu2 standalone✔️ | <details><summary>Bios list</summary> - AmigaEmu<br> - AmigaEmu2 standalone<br>```javascript  console.log("I'm a code block!"); ``` <br> ```javascript  console.log("I'm a code block!"); ``` </details>
+Commodore | Amiga [^more info] <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` | AmigaEmu⚠⭐<br> AmigaEmu2 standalone✔️ | <details><summary>Bios list</summary> - AmigaEmu ```c53ca5908936d412331790f4426c6c33```<br> - AmigaEmu2 standalone<br>```javascript  console.log("I'm a code block!"); ``` </details>
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
 Atari 2600 | `ATARI`
@@ -58,6 +58,8 @@ TIC-80 | `TIC`
 VideoPac | `VIDEOPAC`
 Watara Supervision | `SUPERVISION`
 
+
+[^more info]: My reference.
 
 
 [Arcade Systems](#arcade-systems)
