@@ -7,8 +7,8 @@
   </details>
 
   * [New install](./Installation#Windows)
-  * [Update](./Installation#Windows)
-  * [Migrate](./Installation#Windows)
+  * [Update CrossMix](./Installation#Windows)
+  * [Migrate from another OS](./Installation#Windows)
 
 
 
