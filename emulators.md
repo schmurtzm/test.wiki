@@ -6,7 +6,7 @@
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
-Commodore | Amiga  <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` |  <details><summary>AmigaEmu⚠⭐</summary>AmigaEmu22 <sup>[SA](#standalone)✔️ </details> | zip,7z,n64,z64,v64 | <details><summary>Bios list</summary>- AmigaEmu<br>- bios1.bin<br>`- bios2.bin`</details>
+Commodore | Amiga  <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="60"> | `AMIGA` |  <details><summary>AmigaEmu⚠⭐</summary>AmigaEmu22 <sup>[SA](#standalone)✔️ </details> | zip,7z,n64,z64,v64 | <details><summary>Bios list</summary>-------------------------<br>- AmigaEmu<br>- bios1.bin<br>`- bios2.bin`</details>
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
 Atari 2600 | `ATARI`
