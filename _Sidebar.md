@@ -1,7 +1,7 @@
-## 🏠[Home](https://github.com/bounswe/bounswe2024group8/wiki)
+## 🏠[Home](./Installatio)
 
 
-[Installation](./Installation)
+##  [Installation](./Installation)
   * <details><summary>Format SD card</summary>
 
     * [Windows](./Installation#Windows)
