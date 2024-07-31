@@ -1,9 +1,9 @@
 [Installation](./Installation)
+- <details><summary>Format SD card</summary>
+  * [Windows](./Installation#Windows)
+  * [Mac-OS](./Installation#mac-os)
+  </details>
   * [New install](./Installation#Windows)
-    - <details><summary>Format SD card</summary>
-      * [Windows](./Installation#Windows)
-      * [Mac-OS](./Installation#mac-os)
-      </details>
 
 
 
