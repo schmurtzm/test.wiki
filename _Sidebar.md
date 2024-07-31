@@ -1,7 +1,7 @@
 ## 🏠[Home](./Installatio)
 
 
-## 🏠 [Installation](./Installation)
+## 🛠️ [Installation](./Installation)
   * <details><summary>Format SD card</summary>
 
     * [Windows](./Installation#Windows)
@@ -12,6 +12,10 @@
   * [New install](./Installation#Windows)
   * [Update CrossMix](./Installation#Windows)
   * [Migrate from another OS](./Installation#Windows)
+
+
+## 🎮 [Emulators](./emulators)
+
 
 
 <details><summary>test</summary>
