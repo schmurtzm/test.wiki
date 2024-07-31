@@ -6,10 +6,10 @@
   },
   "rules": {
     "exclude": [
-      "Home.md"
+      "Installation.md"
     ],
     "order": [
-      "Home.md"
+      "Hotspot.md"
     ]
   },
   "separator": "a",
