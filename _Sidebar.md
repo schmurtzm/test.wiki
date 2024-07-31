@@ -11,6 +11,13 @@
   * [Migrate from another OS](./Installation#Windows)
 
 
+<details><summary>test</summary>
+
+  * [Windows](./Installation#Windows)
+  * [Mac-OS](./Installation#mac-os)
+
+</details>
+
 <details><summary>Installation</summary>
 
   * [Windows](./Installation#Windows)
