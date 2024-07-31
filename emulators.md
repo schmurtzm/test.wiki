@@ -1359,7 +1359,12 @@ For convenience, a list of Rom folder names for all *fully supported* cores is d
 
 System | Rom Folder (Case Sensitive) | Rom Folder (Case Sensitive)
 -- | -- | --
-Amiga | `AMIGA` | `AMIGA`
+Amiga | `AMIGA` |   * <details><summary>Format SD card</summary>
+
+    * [Windows](./Installation#Windows)
+    * [Mac-OS](./Installation#mac-os)
+
+  </details>
 Amstrad CPC | `CPC`
 Arcade (Mame 2003+) | `ARCADE`
 Atari 2600 | `ATARI`
