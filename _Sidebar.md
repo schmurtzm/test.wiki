@@ -1,4 +1,4 @@
-  * [Installation](./Installation)
+* [Installation](./Installation)
   * [Installation](./Installation#mac-os)
 
 
@@ -18,13 +18,13 @@
    </details>
 
 3. Third item with a hidden code block
-  <details><summary>Example</summary>
+  - <details><summary>Example</summary>
     <pre>
     long console output here
     </pre>
    </details>
 
-
+   
 <details>
   <summary>Spoiler warning</summary>
   
