@@ -7,6 +7,8 @@
   </details>
 
   * [New install](./Installation#Windows)
+  * [Update](./Installation#Windows)
+  * [Migrate](./Installation#Windows)
 
 
 
