@@ -25,7 +25,7 @@ Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the
 Prepare your SD card to receive CrossMix-OS:
 
 ---
-## Formatting an SD card
+## Formatting an SD card in FAT 32
 
 ### Windows
 

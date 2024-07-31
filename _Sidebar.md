@@ -1,3 +1,6 @@
+## 🏠[Home](https://github.com/bounswe/bounswe2024group8/wiki)
+
+
 [Installation](./Installation)
   * <details><summary>Format SD card</summary>
 
