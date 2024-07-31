@@ -1,5 +1,4 @@
 * [Installation](./Installation)
- * [Installation](./Installation#mac-os)
   * [Installation](./Installation#mac-os)
 
 
