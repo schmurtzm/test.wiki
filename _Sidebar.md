@@ -1,8 +1,8 @@
 ## 🏠[Home](./Installatio)
 
 
-##  [Installation](./Installation)
-  * <details><summary>Format SD card</summary>
+## 🏠 [Installation](./Installation)
+## * <details><summary>Format SD card</summary>
 
     * [Windows](./Installation#Windows)
     * [Mac-OS](./Installation#mac-os)
