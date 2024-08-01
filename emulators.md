@@ -1,11 +1,6 @@
 <a name="page-top"></a>
 
-![All Systems](https://user-images.githubusercontent.com/98862735/177056342-dbdd3c7f-30de-4669-945a-d5e5d330b7ab.png)
-
-
-![image](https://github.com/user-attachments/assets/35cdd88b-10c7-4b03-b8ac-141518979ea9)
-
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Computers
 
@@ -35,6 +30,7 @@ Texas Instruments | [TI-83](#TI-83)<br><img src="https://raw.githubusercontent.c
 Thomson | [MO/TO](#Thomson-MO/TO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/THOMSON.png" width="60"> | `THOMSON` | video | <details><summary>ext. list</summary> `fd,k7,m7,qd,sap,m5,wav`</details> | None
 Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOTON.png" width="60"> | `VIDEOTON` | video | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Videoton TVC BIOS</a></details>
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Consoles
 
@@ -74,6 +70,7 @@ SNK | [Neo-Geo](#Neo-Geo)<br><img src="https://raw.githubusercontent.com/cizia64
 SNK | [Neo-Geo-CD](#Neo-Geo-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NEOCD.png" width="60"> | `NEOCD` | video | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso`</details> | <details><summary>Bios list</summary> (000-lo.lo or ng-lo.rom)<br>and (neocd_f.rom or neocd.bin or uni-bioscd.rom)<br>placed in a folder named neocd within the bios folder</details>
 Sony | [Playstation](#Playstation)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PS.png" width="60"> | `PS` | video | <details><summary>ext. list</summary> `iso,bin,ccd,cue,pbp,cbn,img,mdf,m3u,toc,znx,chd`</details> | <details><summary>Bios list</summary> PSXONPSP660.bin<br>scph101.bin<br>scph7001.bin<br>scph5501.bin<br>scph1001.bin</details>
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Handhelds
 
@@ -98,6 +95,8 @@ Sony | [Playstation minis](#Playstation-minis)<br><img src="https://raw.githubus
 Sony | [PSP](#PSP)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSP.png" width="60"> | `PSP` | video | <details><summary>ext. list</summary> `img,pbp,bin,iso,cue,cso`</details> | None
 Watara | [Watara Supervision](#Watara-Supervision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUPERVISION.png" width="60"> | `SUPERVISION` | video | <details><summary>ext. list</summary> `sv,bin`</details> | None
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
 ## Arcade
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
@@ -115,7 +114,7 @@ Arcade | [ARC. MAME](#ARC.-MAME)<br><img src="https://raw.githubusercontent.com/
 Arcade | [MAME2010](#MAME2010)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2010.png" width="60"> | `MAME2010` | video | <details><summary>ext. list</summary> ``</details> | None
 Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DAPHNE.png" width="60"> | `DAPHNE` | video | <details><summary>ext. list</summary> `daphne(m2v|ogg)`</details> | None
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Ports
 
@@ -128,6 +127,7 @@ ID Software | [Quake](#Quake)<br><img src="https://raw.githubusercontent.com/ciz
 Core Design | [Rick Dangerous](#Rick-Dangerous)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/XRICK.png" width="60"> | `XRICK` | video | <details><summary>ext. list</summary> ``</details> | None
 Daisuke "Pixel" Amaya | [Cave Story](#Cave-Story)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CAVESTORY.png" width="60"> | `CAVESTORY` | video | <details><summary>ext. list</summary> `exe`</details> | None
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Virtual Machines
 
@@ -142,7 +142,7 @@ Virtual | [Pico-8](#Pico-8)<br><img src="https://raw.githubusercontent.com/cizia
 Virtual | [ScummVM](#ScummVM)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SCUMMVM.png" width="60"> | `SCUMMVM` | video | <details><summary>ext. list</summary> `svm, scummvm(scummvm), residualvm(residualvm)`</details> | <details><summary>Bios infos</summary>scummvm folder (included in CrossMix)</details>
 Virtual | [TIC-80](#TIC-80)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TIC.png" width="60"> | `TIC` | video | <details><summary>ext. list</summary> `tic`</details> | None
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 ## Accessories
