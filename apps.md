@@ -1,5 +1,52 @@
 Here you will find applications and tools included in CrossMix-OS.
 
+<h1 align="center">System Tools</h1>
+
+System Tools is the core app of CrossMix-OS, enabling you to customize your OS to match your personal preferences.
+
+### Emulators
+
+- **Auto load state**: Resume your game systematically where you left off.
+- **Resume at boot**: Quit and power off completely with the POWER button. Resume where you left off on the next boot.
+- **Overlays selector**: Configure your default display for all platforms.
+- **PSX Analog detector**: Detects PSX games compatible with analog sticks and sets the right controller configuration.
+
+### LEDs Section
+
+- Configure default LED behavior (persistent after reboot).
+
+### Network
+
+- Display current IP.
+- FTP and HTTP file server.
+- SSH server.
+- Telnet server
+- Syncthing server
+
+### Themes
+
+- Icon collection selector.
+- Background collection selector.
+- Sound settings (enable/disable music and clicks).
+- Hide the top-left logo.
+- Sort Themes alphabetically 
+
+### Tools
+
+- Force CPU to max speed until the next reboot.
+- **Cue generator**: Create `.cue` files for PSX `.bin` files.
+- Alphabetically sort favorites.
+- **M3U**: Playlist creator for PSX games.
+- **UDISK format**: Utilize 6GB internal storage (for advanced users only).
+
+### User Interface
+
+- **Best Collection**: Improve look & feel of the best collection, including icons and platform renaming.
+- **Start Tab**: Select the default tab at boot (Best, Game, Favorite, etc.).
+- Refresh System Tools Menu: to refresh System Tools Menu (will detect new scripts, new wallpaper/icon packs)
+
+
+
 
 <h1 align="center">SSH</h1>
 
@@ -334,9 +381,42 @@ For example:
 ```
 
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+TO complete:
 
+### EmuCleaner
 
+- Automatically displays emulators with present ROMs and hides others.
+- Run EmuClean after adding a pack of games to update emulator visibility.
 
+### Bootlogo
+
+- Choose and flash your own boot logo with basic verification (file size, format, resolution).
+- Add your own logos to `SDCARD/Apps/BootLogo/Images`.  
+
+**Note: this is not compatible with firmwares after 1.0.4 hotfix 6**
+
+### Screen Recorder
+
+- Capture your screen by launching the app. Launch again to stop recording.
+
+### Moonlight
+
+- Stream your PC screen to your TrimUI Smart Pro.
+
+### PortMaster
+
+- Manage and install new ports.
+
+### USB Storage Mount
+
+- Access your SD card without removing it from your TrimUI Smart Pro by connecting it via USB.
+
+### Random Game Picker
+
+- Will choose a random game for you (Press A to launch, X to skip, B to quit)
+
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
