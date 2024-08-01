@@ -103,7 +103,6 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 <h1 align="center">FTP</h1>
 
-![image](https://github.com/user-attachments/assets/cf7b3697-08a3-49c7-9290-b5f940c70c89)
 ![banner FTP](https://github.com/user-attachments/assets/c026d6dd-7a3b-4cb0-937a-d362282b7bb7)
 
 # Overview
@@ -185,7 +184,6 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 <h1 align="center">SAMBA file server</h1>
 
-![image](https://github.com/user-attachments/assets/4b53ce56-b88e-4f7e-a4dd-10bf060d869f)
 ![banner SMB](https://github.com/user-attachments/assets/c9bcdd82-c2a0-453c-a652-5879cd11ddb3)
 
 # Overview
@@ -305,7 +303,6 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 <h1 align="center">Scraper</h1>
 
-![image](https://github.com/user-attachments/assets/74a4ae70-34da-4ca9-8ab3-38b7a745961c)
 ![banner scraper](https://github.com/user-attachments/assets/2d9a943d-aeac-4125-8acb-bc5e1244b77b)
 
 A missing illustration in your game list? CrossMix Scraper can solve that!
@@ -422,194 +419,11 @@ TO complete:
 
 - Will choose a random game for you (Press A to launch, X to skip, B to quit)
 
+### Video & Music player
+
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-
-
-## Better Wifi Tools for MMP
-
-<sup>by XK9274</sup>
-
-[Link](https://github.com/XK9274/better-wifi-miyoo)
-
-## Cloud Saves for MMP
-
-<sup>by hotcereal</sup>
-
-[Link](https://github.com/hotcereal/cloud-saves-miyoo-mini-plus)
-
-## Easy Logotweak
-
-<sup>by Schmurtz</sup>
-
-*An app for easily updating the Miyoo Mini boot logo.*
-
-<p align="center">
-<a href="https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak"><img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189468731-c8ee3660-92e2-4cf4-aba6-32ff38a264c0.png" /><br/>Get it here</a>
-</p>
-
-Many built in logos to choose from and the ability to add your own.  
-This utility will modify your firmware, there is a (very low) risk of bricking your device if you do something wrong so please take the time to read and follow the instructions carefully. 
-
-## File Browser for MMP
-
-<sup>by sa3eedDev</sup>
-
-[Link](https://github.com/sa3eedDev/FileBrowserMMP)
-
-## IconThemer
-
-<sup>by Dawning Anchors</sup>
-
-*A little thingamajig for applying icons provided by themes.*
-
-This is a temporary tool for applying icon packs from themes like CyberOnion and TRON. A more permanent solution will get added to Onion soon.
-
-Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/IconThemer_v1.3.zip) (place the contents of the zip file at the root of your SD card)
-
-## Screen Capture Toolkit for MMP
-
-<sup>by XK9274</sup>
-
-[Link](https://github.com/XK9274/screencap-toolkit-miyoo)
-
-## Speed Test for MMP
-
-<sup>by josegonzalez</sup>
-
-[Link](https://github.com/josegonzalez/miyoo-speedtest)
-
-## Spotify Client for MMP
-
-<sup>by XK9274</sup>
-
-[Link](https://github.com/XK9274/ncspotcli-compile-miyoo)
-
-## syncthing for MMP
-
-<sup>by XK9274</sup>
-
-[Link](https://github.com/XK9274/syncthing-app-miyoo)
-
-## Time Quick Fix for MMP
-
-<sup>by hotcereal</sup>
-
-[Link](https://github.com/hotcereal/time-quick-fix)
-
-## Video Player (ffplay)
-
-<sup>by BoboTraX</sup>
-
-*A fully featured video player for Onion.*
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/17168896/193084909-ec97ca37-3b0f-4433-a240-2ccc62421671.gif" alt="animated" />
-</p>
-
-Improving on the [Steward-fu release](https://steward-fu.github.io/website/handheld/miyoo-mini/parasyte_build_ffplay.htm), the dependency on Parasyte is now removed with necessary libraries included.  
-Many formats are supported, after a few tests a little everything below 1080p is supported. The easiest way is to test!
-
-### Installation
-
-- Download the [latest version of ffplay](https://github.com/bobotrax/ffplay_Miyoo/releases) from the release page.
-- Extract the contents of the archive to the root of the SD card.
-- Place your videos in the `Videos` folder (Media/Videos), you can create Subfolders can be used inside your Videos folders but ONLY one level deep (i.e. Media/Videos/DragonBall).
-
-### Usage
-
-A new `Videos` item is now available in `Games` your videos will be accessible there.<br/>
-You can delete a video with the <kbd>SELECT</kbd> key and click on `Delete`.<br/>
-If you don't see your videos think to refresh the list with the key <kbd>SELECT</kbd> on the `Videos` item as for the `ROMS`.
-
-<table align="center">
-<thead>
-<tr>
-<th>Button</th>
-<th>Action</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><kbd>UP</kbd></td>
-<td>+60 seconds</td>
-</tr>
-<tr>
-<td><kbd>DOWN</kbd></td>
-<td>-60 seconds</td>
-</tr>
-<tr>
-<td><kbd>LEFT</kbd></td>
-<td>-10 seconds</td>
-</tr>
-<tr>
-<td><kbd>RIGHT</kbd></td>
-<td>+10 seconds</td>
-</tr>
-<tr>
-<td><kbd>A</kbd></td>
-<td>Pause</td>
-</tr>
-<tr>
-<td><kbd>B</kbd></td>
-<td>Next frame <sub>(frame by frame)</sub></td>
-</tr>
-<tr>
-<td><kbd>X</kbd></td>
-<td>+10 minutes</td>
-</tr>
-<tr>
-<td><kbd>Y</kbd></td>
-<td>-10 minutes</td>
-</tr>
-<tr>
-<td><kbd>L1</kbd></td>
-<td>Cycle audio channel</td>
-</tr>
-<tr>
-<td><kbd>L2</kbd></td>
-<td>Cycle video channel</td>
-</tr>
-<tr>
-<td><kbd>R1</kbd></td>
-<td>Cycle audio, video and subtitle channel</td>
-</tr>
-<tr>
-<td><kbd>R2</kbd></td>
-<td>Cycle subtitle channel</td>
-</tr>
-<tr>
-<td><kbd>START</kbd></td>
-<td>Full screen / 16:9</td>
-</tr>
-<tr>
-<td><kbd>SELECT</kbd></td>
-<td>Display effect</td>
-</tr>
-<tr>
-<td><kbd>MENU</kbd></td>
-<td>Save and leave</td>
-</tr>
-</tbody>
-</table>
-
-### How to force 16:9 startup
-
-Rename the file `Emu/ffplay/bin/ffplay` to `Emu/ffplay/bin/ffplay_4_3`<br/>
-Then<br/>
-Rename the file `Emu/ffplay/bin/ffplay_16_9` to `Emu/ffplay/bin/ffplay`<br/>
-
-## VNC Server for MMP
-
-<sup>by XK9274</sup>
-
-[Link](https://github.com/XK9274/vncserver-miyoo)
-
-## WIFI Password Saver for MMP
-
-<sup>by funkykovalski</sup>
-
-[Link](https://github.com/funkykovalski/WIFI)
