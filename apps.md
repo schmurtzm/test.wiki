@@ -2,7 +2,8 @@ Here you will find applications and tools included in CrossMix-OS.
 
 <h1 align="center">System Tools</h1>
 
-![image](https://github.com/user-attachments/assets/95c4919b-e8fc-4e54-af29-d4da19e24f18)
+![banner system tools](https://github.com/user-attachments/assets/a55a1991-9b24-4efe-b7e7-aeb85c93e14f)
+
 
 System Tools is the core app of CrossMix-OS, enabling you to customize your OS to match your personal preferences.
 
