@@ -84,9 +84,12 @@ Here you'll find a description of the different fonts used in the `config.json` 
 - The bmp file must be in 24 bit depth to avoid bootlogo corruption
 - Run the "BootLogo" application.
 
-Example of .bmp file created with paint.net:
+Example of .bmp file in 24 bit depth when saved with paint.net:
 
-![image](https://github.com/user-attachments/assets/a4c8e0d9-5c6b-4f34-a16f-9fcf10e0104d)
+<a href="https://github.com/user-attachments/assets/a4c8e0d9-5c6b-4f34-a16f-9fcf10e0104d" target="_blank">
+  <img src="https://github.com/user-attachments/assets/a4c8e0d9-5c6b-4f34-a16f-9fcf10e0104d" width="350">
+</a>
+
 
 
 ## Themes packs
