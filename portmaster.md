@@ -1,15 +1,19 @@
 
 
 
-<img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/content/images/themes.gif" width="20"> 
-
 
 PortMaster is an open source  project compatible with the TrimUI Smart Pro and included in CrossMix-OS.
 - It includes 235 open source and free games ("ready to run") directly downloadable from the PortMaster app.
 - It includes 180 open source game engines which allows to run games if you add your purchased assets.
 
+Some themes of the PortMaster application:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/content/images/themes.gif" width="400">
+</p>
+
 
 The available game list is located here: https://portmaster.games/games.html
+
 To contribute to their project : https://opencollective.com/portmaster
 
 Due to the fact that ports are compiled for the TSP and not emulated the performances are generally very good, providing the best experience to rediscover your games.
