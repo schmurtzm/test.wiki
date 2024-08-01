@@ -105,7 +105,7 @@ The built-in HTTP fileserver will allow you to manage your files through a web b
 # Features
 ![image](https://github.com/user-attachments/assets/95866233-b6e0-446d-92ea-e4051cb5799e)
 
-<img src="https://github.com/user-attachments/assets/95866233-b6e0-446d-92ea-e4051cb5799e" width="60">
+<img src="https://github.com/user-attachments/assets/95866233-b6e0-446d-92ea-e4051cb5799e" width="300">
 
 > Download anything, anywhere.
 
