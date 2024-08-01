@@ -1,11 +1,12 @@
 
 
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
 
 <h1 align="center">Advanced USers</h1>
 
 ![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## TrimUI "Best" collection
 
@@ -26,7 +27,7 @@ You can easily use the "Best Demo Collection" folder as template to create your 
 - If you don't want to duplicate existing roms from your Roms folder then you can use shortcuts as mentioned above.
 - Restart your device or MainUI
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Converting CD games to CHD
 
@@ -44,6 +45,8 @@ You can easily use the "Best Demo Collection" folder as template to create your 
 
 ![development](https://user-images.githubusercontent.com/7110113/184558441-dc2783c1-0447-489d-9bde-b99d63b6d4b7.png)
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
 ## TrimUI Smart Pro toolchains
 
 **Official TrimUI Toolchain:**
@@ -58,6 +61,7 @@ You can easily use the "Best Demo Collection" folder as template to create your 
 **PortMaster toolchain:**
 - https://portmaster.games/docker.html#64-bit-arm
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Steps to add a new emulator in CrossMix-OS
 
@@ -84,7 +88,7 @@ You can easily use the "Best Demo Collection" folder as template to create your 
 
 <h1 align="center">Content creators</h1>
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 ## Help on theme creation
@@ -95,6 +99,8 @@ Here you'll find a description of the different fonts used in the `config.json` 
 <a href="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/_assets/themes/fonts%20description.png" target="_blank">
   <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/_assets/themes/fonts%20description.png" width="350">
 </a>
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Create a new bootlogo
 
@@ -110,7 +116,7 @@ Here you'll find a description of the different fonts used in the `config.json` 
   <img src="https://github.com/user-attachments/assets/a4c8e0d9-5c6b-4f34-a16f-9fcf10e0104d" width="350">
 </a>
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Themes packs
 
@@ -126,6 +132,7 @@ A Theme Pack is a selection of:
 - global style (for crossmix messages, help app, System Tools app) 
 - an emulabels: choose if you want to display Emulators labels or not (option not available currently)
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ### How to create a new Theme Pack:
 
@@ -162,6 +169,7 @@ emulabels="No names"
 
 ``````
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 <p>&nbsp;</p>
