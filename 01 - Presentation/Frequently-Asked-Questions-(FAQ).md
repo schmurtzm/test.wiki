@@ -108,9 +108,9 @@ Your first task is to find cheat files for your games (usually provided in `.cht
 <sup>(Credit: Schmurtz)</sup>
 
 PSX multidisc roms require to create a playslist file (.m3u). It allows to have only one entry for each multidisc game and one unique save file for each game.
-Since Onion 4.3.0 you can use Tweaks app to generate automatically the m3u playlist files which will group your multidisk games.
+System Tools app includes a tool to generate automatically the m3u playlist files which will group your multidisk games.
 
-The tool is available from `Tweaks` -> `Tools` section.
+The tool is available from `System Tools` -> `Tools` -> `M3U - Playlist Generator`.
 By default the script is systematically applied to `PS`, `SEGACD`, `NEOCD`, `PCE`, `PCFX` and `AMIGA` rom folders.
 
 The supported multidisc file names are numerous (not key sensitive and support "disc" or "disk"), for example : 
@@ -121,13 +121,7 @@ The supported multidisc file names are numerous (not key sensitive and support "
 ...
 
 
-When you run multidisc playlist (.m3u) generator from Tweaks app, it will propose you 2 solutions to hide the multidisk roms files (and keep only the playlist visible). 
-- Multiple directories (.Game_Name)  ---> One directory for each game: "`.Game_Name`".
-- Single directory (.multi-disc) ---> One single directory "`.multi-disc`" will contains all multi-disc files.
 
-:::note
-This choice has no impact on the daily use experience: it's up to you to choose the file storage that suits you best.
-:::
 
 <br /><br />
 
@@ -150,8 +144,6 @@ Copy the bin/cue or chd files for the multi-disc games *Driver 2* and *Metal Gea
 
 Result after running multidisc playlist (.m3u) generator from Tweaks app :
 
-- if you choose *Multiple directories (.Game_Name)*
-
 <table><td>
 
 - 📁`Roms/PS/`
@@ -163,23 +155,6 @@ Result after running multidisc playlist (.m3u) generator from Tweaks app :
     - 📄`Driver 2 (Disc 2) (v1.1).cue`
     - 📄`Driver 2 (Disc 2) (v1.1).bin`
   - 📁`.Metal Gear Solid (USA) (Rev 1)/`
-    - 📄`Metal Gear Solid (USA) (Disc 1) (Rev 1).chd`
-    - 📄`Metal Gear Solid (USA) (Disc 2) (Rev 1).chd`
-
-</td></table>
-
-- if you choose *Single directory (.multi-disc)*
-
-<table><td>
-
-- 📁`Roms/PS/`
-  - 📄`Driver 2 (v1.1).m3u`
-  - 📄`Metal Gear Solid (USA) (Rev 1).m3u`
-  - 📁`.multi-disc/`
-    - 📄`Driver 2 (Disc 1) (v1.1).cue` 
-    - 📄`Driver 2 (Disc 1) (v1.1).bin`
-    - 📄`Driver 2 (Disc 2) (v1.1).cue`
-    - 📄`Driver 2 (Disc 2) (v1.1).bin`
     - 📄`Metal Gear Solid (USA) (Disc 1) (Rev 1).chd`
     - 📄`Metal Gear Solid (USA) (Disc 2) (Rev 1).chd`
 
