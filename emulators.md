@@ -355,7 +355,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 >
 > For best game compatibility, seek out the recommended romsets above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -373,7 +373,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -391,7 +391,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -409,7 +409,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -423,7 +423,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > Check out the [Daphne overview video](https://www.youtube.com/watch?v=aFtvL267D6w) by *RetroBreeze*.
 > For more information please visit https://github.com/libretro/daphne.
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -444,7 +444,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.sna` `.dsk` `.kcr`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -457,7 +457,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.atr` `.zip` `.7z`
 - Bios: `ATARIOSA.ROM` and `ATARIOSB.ROM` and `ATARIBAS.ROM`
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -474,7 +474,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.a26` `.bin` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -490,7 +490,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.a52` `.zip` `.7z` `.bin`
 - Bios: `5200.rom` and `ATARIBAS.ROM`
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -508,7 +508,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -524,7 +524,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: `virtualjaguar_bios`
 > **Note:** *Slow to emulate*
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -539,7 +539,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > _The plain ST mode only works with TOS 1.00, 1.02, 1.04, or 2.06. STE mode requires any of the TOS versions 1.xx or 2.xx. TOS 3.0x is for TT, and TOS 4.0x is for Falcon._  
 > For more information please review [the official core documentation](https://docs.libretro.com/library/hatari/)  
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -561,7 +561,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > 
 > Check out the [ColecoVision overview video](https://www.youtube.com/watch?v=tDtrmM-hLno) by *RetroBreeze*.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -574,7 +574,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensons: `.d64` `.zip` `.7z` `.t64` `.crt` `.prg` `.nib` `.tap`
 - Bios: None
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -598,7 +598,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > - Other Core Settings that might be useful for some games are frameskip set to 1, or setting off the blitter wait in Video options.
 > - Some games will have stuttering audio or behave very slowly regardless of the CPU speed, frameskip etc. Many of these games will work fine if you find another format for them. .hdf (hard disk files) are the most problematic. .adf or .lha games usually work better although you might have to open RA options to switch or add floppy disks when required. If you find a game that won't run correctly no matter the options you set for it, simply try to find another version in another format.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -612,7 +612,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: `kick33180.A500` and `kick34005.A500` and `kick40068.A1200`  
 > See [this link](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) for more details.
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -628,7 +628,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.bin` `.rom` `.chf` `.zip`
 - Bios: `sl31253.bin` and `sl31254.bin` and `sl90025.bin`
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -643,7 +643,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.vec` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -659,7 +659,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.bin` `.zip` `.7z`
 - Bios: `o2rom.bin`
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -674,7 +674,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.bin` `.int` `.zip` `.7z`
 - Bios: `exec.bin`, `grom.bin`
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -690,7 +690,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.zip` `.dosz` `.exe` `.com` `.bat` `.iso` `.bin/.cue` `.ins` `.img` `.ima` `.vhd` `.jrc` `.tc` `.m3u` `.m3u8` `.conf`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -706,7 +706,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.pce` `.sgx` `.bin/.cue` `.ccd` `.chd` `.zip` `.7z`
 - Bios: `syscard3.pce`
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -719,7 +719,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.d88` `.fdi` `.hdi` `.zip`
 - Bios: None
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -734,7 +734,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: See the following link for details regarding the required bios files (and core configuration). [https://docs.libretro.com/library/neko_project_ii_kai/#bios](https://docs.libretro.com/library/neko_project_ii_kai/#bios)
 - IMPORTANT: Contrary to the link, the Bios files must be placed in `BIOS/np2` NOT in `BIOS/np2kai`
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -747,7 +747,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.chd` `.zip` `.bin/.cue` `.ccd` `.toc`
 - Bios: `pcfx.rom`
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -763,7 +763,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.bin/.cue`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -781,7 +781,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -797,7 +797,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.sfc` `.smc` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -812,7 +812,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.vb` `.vboy` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -829,7 +829,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > This will never run full speed!
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -847,7 +847,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > Games made for 7000 and 7200 machines require bios files.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -863,7 +863,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.68k` `.mdx` `.md` `.sgd` `.smd` `.gen` `.bin` `.zip` `.7z`
 - Bios: `bios_MD.bin` (optional)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -878,7 +878,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.7z` `.bin` `.sms` `.zip` (must be lowercase)
 - Bios: `bios_E.sms` (optional), `bios_U.sms` (optional), `bios_J.sms` (optional)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -894,7 +894,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.sms` `.gg` `.sg` `.mv` `.bin` `.rom` (must be lowercase)
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -907,7 +907,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.dx1` `.zip` `.2d` `.2hd` `.tfd` `.d88` `.88d` `.hdm` `.xdf` `.dup` `.cmd`
 - Bios: `IPLROM.X1`, `IPLROM.X1T` (need to be placed in a folder named `xmil` within the `BIOS` folder)
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -920,7 +920,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.dim` `.m3u`
 - Bios: `iplrom.dat`, `cgrom.dat`, `iplrom30.dat` (optional), `iplromco.dat` (optional), `iplromxv.dat` (optional) (need to be placed in a folder named `keropi` within the `BIOS` folder)
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -935,7 +935,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.sna` `.szx` `.z80` `.tap` `.tzx` `.gz` `.udi` `.mgt` `.img` `.trd` `.scl` `.dsk`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -954,7 +954,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 >
 > Many games can be started by pressing <kbd>SELECT</kbd> to bring up the virtual keyboard, press <kbd>R</kbd> then <kbd>RETURN</kbd>. Otherwise, you'll need to search online on how to load these games if you're not familiar with this system.
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -979,7 +979,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > 
 > Check out the [NeoGeo overview video](https://www.youtube.com/watch?v=CGKX6yPG2nE) by *RetroBreeze*.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -998,7 +998,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > UniBIOS can be used but v4.0 can lead to missing or corrupted audio when used with save states. Earlier UniBIOS version are OK.  
 > Because Neo Geo roms can come in different formats (split or non-merged), it's recommended to keep the 'neogeo.zip' bios in both the `/BIOS` folder and the `/Roms/NEOGEO` folder to ensure best compatibility.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1032,7 +1032,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > Check out the [PlayStation overview video](https://www.youtube.com/watch?v=5DdSP1KxzSE) by *RetroBreeze*.  
 
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1045,7 +1045,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.uze`
 - Bios: None
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1068,7 +1068,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1083,7 +1083,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.ws` `.pc2` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1099,7 +1099,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.mgw` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1114,7 +1114,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gb_bios.bin` (optional)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1129,7 +1129,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.bin` `.gba` `.zip` `.7z`
 - Bios: `gba_bios.bin` (required for lr-gpsp, optional for other cores), `gb_bios.bin` (optional), `gbc_bios.bin` (optional), `sgb_bios.bin` (optional)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1144,7 +1144,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gbc_bios.bin` (optional)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1159,7 +1159,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.min` `.zip`
 - Bios: `bios.min` (optional)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1174,7 +1174,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.bin` `.gg` `.zip` `.7z`
 - Bios: `bios.gg` (optional)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1189,7 +1189,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.ngp` `.ngc` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1205,7 +1205,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.bin` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1222,7 +1222,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.sv` `.bin` `.zip` `.7z`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1246,7 +1246,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > For multi-cart Sufami Turbo games, you must first run each game individually to create sram files for them. Then the multi-link will function correctly. See Libretro’s documentation for more info.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1262,7 +1262,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes** (Credit: dwmccoy)  
 > A pixelated screen displays on launch. Open Retroarch (<kbd>MENU</kbd>+<kbd>SELECT</kbd>) and choose `Close Content`. Now select `History` and load the game file you just closed. Choose Run. The game should now display correctly but plays too fast. To fix this go back into Retroarch and set `Automatic Frame Delay` to ON in the Latency Menu.
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1283,7 +1283,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > at a `JUST A MOMENT...` loading screen, ensure that you roms (and bios files) are not zipped.   
 > For more information relating to this core please review the [official core documentation](https://docs.libretro.com/library/beetle_pce_fast/).   
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1301,7 +1301,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1316,7 +1316,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.bs` `.sfc` `.smc` `.zip` `.7z`
 - Bios: `BS-X.bin`
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1331,7 +1331,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `sgb_bios.bin`
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1347,7 +1347,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.32x` `.7z` `.bin` `.md` `.smd` `.zip`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1367,7 +1367,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > You can find a video tutorial by RetroBreeze [here](https://www.youtube.com/watch?v=mSuJHu43LB0)  
 > Review the [official core documentation](https://docs.libretro.com/library/picodrive/) for more information about this emulator.  
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1391,7 +1391,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > The blueMSX core requires the `Databases` and `Machines` folders from a full installation of blueMSX ([more info here](https://docs.libretro.com/library/bluemsx/#bios)) to be placed inside the `BIOS` folder.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1406,7 +1406,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > **Notes**  
 > Games must have a `RPG_RT.ini` and `RPG_RT.ldb` inside their respective folders.
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1423,7 +1423,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > Larger game paks (i.e. Marvel Infinity) may take 2-3 minutes to load, and up to a minute to close, be patient.   
 > Save states are not currently supported but in game saving and loading works well.  
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1453,7 +1453,7 @@ How to use Splore from PICO-8 Wrapper on CrossMix-OS :
 button in the bottom left corner of the play window and choose ‘save link as’.  
 > - Check out the [Pico-8 overview video](https://www.youtube.com/watch?v=ZGd5vmwnAPA) by *RetroBreeze*.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1479,7 +1479,7 @@ button in the bottom left corner of the play window and choose ‘save link as�
 > - Launch "° Import ScummVM Games" -> your shortcuts are automatically created in MainUI
 > - Done ! 
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1490,7 +1490,7 @@ button in the bottom left corner of the play window and choose ‘save link as�
 - Emulator: squirreljme_libretro
 - Note: This core is still under development and not yet capable of running games. You can follow the [developer on reddit](https://www.reddit.com/r/SquirrelJME/)
 
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1505,7 +1505,7 @@ button in the bottom left corner of the play window and choose ‘save link as�
 - Extensions: `.tic`
 - Bios: None
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
