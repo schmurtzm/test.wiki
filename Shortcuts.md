@@ -36,42 +36,14 @@
 <th>Action</th>
 </tr>
 <tr>
-<td><kbd>MENU</kbd> + <kbd>POWER</kbd></td>
-<td>Take screenshot</td>
+<td><kbd>START</kbd> + <kbd>L/R</kbd></td>
+<td>Change luminosity at any time.</td>
 </tr>
 <tr>
-<td><b>MM:</b> <kbd>SELECT</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd><br/><b>MMP:</b> <kbd>MENU</kbd> + <kbd>VOL</kbd></td>
-<td>Adjust brightness</td>
+<td><kbd>FN key ON</kbd> <sup>(on= to the right)</sup></td>
+<td>Set CPU speed to maximum performance (customizable in apps).s</td>
 </tr>
-<tr>
-<td><kbd>START</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd></td>
-<td>Adjust volume boost</td>
-</tr>
-<tr>
-<td><kbd>START</kbd> + <kbd>L2</kbd> + <kbd>R2</kbd></td>
-<td>Reset volume boost</td>
-</tr>
-<tr>
-<td><b>MMP:</b> <kbd>VOL+</kbd> + <kbd>VOL-</kbd></td>
-<td>Toggle mute</td>
-</tr>
-<tr>
-<td><kbd>POWER</kbd></td>
-<td>Sleep mode</td>
-</tr>
-<tr>
-<td><kbd>POWER</kbd> <sup>hold</sup></td>
-<td>Save and turn off</td>
-</tr>
-<tr>
-<td><kbd>POWER</kbd> <sup>hold 5s</sup></td>
-<td>Force shutdown</td>
-</tr>
-<tr>
-<td><b>MMP:</b> <kbd>POWER</kbd> <sup>hold 10s</sup></td>
-<td>Cut off power (on regular MM you need to disconnect the battery)</td>
-</tr>
-<tr><td colspan=2>                                                                                                                                                                                                </td></tr>
+<tr><td colspan=2>                                                                                                                                                                                      </td></tr>
 </tbody>
 </table>
 
@@ -127,6 +99,6 @@
 <td>Cut off power (on regular MM you need to disconnect the battery)</td>
 
 </tr>
-<tr><td colspan=2>                                                                                                                                                                                                </td></tr>
+<tr><td colspan=2>                                                                                                                                                                                      </td></tr>
 </tbody>
 </table>
