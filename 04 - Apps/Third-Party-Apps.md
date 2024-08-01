@@ -85,7 +85,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 -------------------------------------------------------------------------------------------------
 
-DRAFT
+<h1 align="center">SAMBA file server</h1>
 
 
 
