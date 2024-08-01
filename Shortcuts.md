@@ -169,6 +169,8 @@
 <td>Change color palette</td>
 <td><em>For GB only</em></td>
 </tr>
+<tr><td colspan=2>                                                                                                                                                                                                </td></tr>
+<thead>
 </tbody>
 </table>
 
@@ -185,18 +187,35 @@
 # In-game
 
 <table align="center" width="100%">
-<tr><td colspan=2>                                                                                                                                   </td></tr>
-<tr>
-<td><kbd>L2</kbd> / <kbd>R2</kbd></td>
-<td>Change color palette</td>
-</tr>
+<tr><td colspan=2>                                                                                                                                                                                                </td></tr>
 <thead>
 <tr>
 <th width="33%">Button combination</th>
 <th width="33%">Action</th>
 </tr>
 </thead>
+<tr>
+<td><kbd>L2</kbd> / <kbd>R2</kbd></td>
+<td>Change color palette</td>
+<td><em>For GB only</em></td>
+</tr>
+</tbody>
 </table>
 
 <p>&nbsp;</p>
 
+<table align="center" width="100%">
+<tr><td colspan=2>                                                                                                                                                                                                </td></tr>
+<thead>
+<tr>
+<th width="33%">Column 1</th>
+<th width="33%">Column 2</th>
+</tr>
+</thead>
+<tr>
+<td>Data 1</td>
+<td>Data 2</td>
+<td>Data 3</td>
+</tr>
+</tbody>
+</table>
