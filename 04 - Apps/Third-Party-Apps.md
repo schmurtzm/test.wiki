@@ -1,6 +1,52 @@
 ![Apps](https://user-images.githubusercontent.com/98862735/178884500-8188e34c-b140-4c8e-83d1-44ec4c3b5112.png)
 
-Here you will find a selection of third party applications and tools compatible with Onion.
+Here you will find applications and tools included in CrossMix-OS.
+
+
+
+
+
+
+![FTPBanner](https://github.com/OnionUI/Onion/assets/47260768/7bfac01d-bfaa-4565-b10b-b2b2a0ea7f9c)
+
+# Overview
+Much like the HTTP server, FTP provides a method of transferring files between your TrimUI Smart Pro and other devices such as a PC/Phone/Tablet. You'll need an FTP client installed on the second device.
+
+# Features
+  > File transfer
+
+  > Debugging and troubleshooting
+
+# Activating
+
+Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
+
+# Logging in
+Once you've activated your FTP server in Tweaks you'll now be able to connect using software such as Filezilla, CuteFTP, WinSCP, FireFTP. You'll also be able to use an SFTP client to transfer files securely if SSH is also enabled.
+
+You can simply use TSP as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
+
+
+# Authentication help
+
+  > The default username will be `trimui`
+
+  > The default password will be `trimui` 
+
+
+# Notes
+On some FTP clients you may need to alter settings or bin files will become damaged when they're transferred, filezilla for example may need to the below setting changing `(Transfer -> Transfer type -> Binary)`
+
+![FZTT](https://github.com/OnionUI/Onion/assets/47260768/62d13812-883c-466d-954a-5ce00b8306f4)
+
+
+# Security
+Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It is not recommended you use FTP on an insecure WIFI network that is open or public as traffic is unencrypted, for this reason we strongly recommend you toggle FTP off when you're on the move!
+
+
+
+-------------------------------------------------------------------------------------------------
+
 
 ## Better Wifi Tools for MMP
 
