@@ -28,7 +28,7 @@
 
 </details>
 
-## 🎮 [Apps](./apps)
+## :iphone: [Apps](./apps)
 
 <details><summary>App list</summary>
 
@@ -51,6 +51,11 @@
 </details>
 
 ## ❔ [FAQ](./faq)
+
+
+## 🔧 [Advanced](./Advanced)
+
+
 
 <details><summary>test</summary>
 
