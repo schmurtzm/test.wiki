@@ -104,6 +104,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 <h1 align="center">FTP</h1>
 
 ![image](https://github.com/user-attachments/assets/cf7b3697-08a3-49c7-9290-b5f940c70c89)
+![banner FTP](https://github.com/user-attachments/assets/c026d6dd-7a3b-4cb0-937a-d362282b7bb7)
 
 # Overview
 Much like the HTTP server, FTP provides a method of transferring files between your TrimUI Smart Pro and other devices such as a PC/Phone/Tablet. You'll need an FTP client installed on the second device.
@@ -146,6 +147,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 <h1 align="center">HTTP file server</h1>
 
 ![image](https://github.com/user-attachments/assets/a67afb1a-da23-4f8b-a232-575631d3bdfd)
+![banner SFTP](https://github.com/user-attachments/assets/db69e9ae-c1c2-4463-b248-40c989e23b92)
 
 # Overview
 The built-in HTTP fileserver will allow you to manage your files through a web browser on your phone, a PC or a tablet. Think of it as a website, hosted by your TrimUI Smart Pro.
@@ -184,6 +186,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 <h1 align="center">SAMBA file server</h1>
 
 ![image](https://github.com/user-attachments/assets/4b53ce56-b88e-4f7e-a4dd-10bf060d869f)
+![banner SMB](https://github.com/user-attachments/assets/c9bcdd82-c2a0-453c-a652-5879cd11ddb3)
 
 # Overview
 The Samba is a file sharing protocol that provides integrated sharing of files and directories between your TrimUI Smart Pro and your PC (Windows/Unix/Linux). It enables easy access, allowing you to share, access, and modify files as if they were stored locally on your PC. 
@@ -303,7 +306,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 <h1 align="center">Scraper</h1>
 
 ![image](https://github.com/user-attachments/assets/74a4ae70-34da-4ca9-8ab3-38b7a745961c)
-
+![banner scraper](https://github.com/user-attachments/assets/2d9a943d-aeac-4125-8acb-bc5e1244b77b)
 
 A missing illustration in your game list? CrossMix Scraper can solve that!
 
