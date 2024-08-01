@@ -76,6 +76,8 @@ Sony | [Playstation](#Playstation)<br><img src="https://raw.githubusercontent.co
 
 ## Handhelds
 
+![Handhelds](https://user-images.githubusercontent.com/98862735/177056405-7ccd6fb5-0a49-4ec8-b8da-5dcb280c17f4.png)
+
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
 Atari | [Lynx](#Lynx)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LYNX.png" width="60"> | `LYNX` | video | <details><summary>ext. list</summary> `bin,lnx`</details> | <details><summary>Bios list</summary> lynxboot.img</details>
@@ -134,6 +136,8 @@ Daisuke "Pixel" Amaya | [Cave Story](#Cave-Story)<br><img src="https://raw.githu
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Virtual Machines
+
+![Miscellaneous](https://user-images.githubusercontent.com/98862735/188297284-06920728-6a26-414f-832c-2a8f196576e4.png)
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
