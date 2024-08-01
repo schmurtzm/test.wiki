@@ -44,7 +44,7 @@
     </tr>
     <tr>
         <td><kbd>FN key ON</kbd> <sup>(on= to the right)</sup></td>
-        <td>Set CPU speed to maximum performance (customizable in apps).s</td>
+        <td>Set CPU speed to maximum performance (customizable in apps).</td>
     </tr>
     <tr>
         <td colspan=2>
