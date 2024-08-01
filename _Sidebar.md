@@ -16,6 +16,18 @@
 
 ## 🎮 [Emulators](./emulators)
 
+<details><summary>App list</summary>
+
+  * [Computers](emulators#Computers)
+  * [Consoles](emulators#Consoles)
+  * [Handhelds](emulators#Handhelds)
+  * [Arcade](emulators#Arcade)
+  * [Ports](emulators#Ports)
+  * [Virtual Machines](emulators#Virtual-Machines)
+  * [Accessories](emulators#Accessories)
+
+</details>
+
 ## 🎮 [Apps](./apps)
 
 <details><summary>App list</summary>
