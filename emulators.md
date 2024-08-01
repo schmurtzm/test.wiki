@@ -309,6 +309,23 @@ MAME and FB both rely on internal databases to translate the rom file name into 
 
 For more detailed information and tips on Arcade emulation, checkout the awesome [Ultimate Miyoo Mini Arcade Guide](https://www.reddit.com/r/MiyooMini/comments/vfirs8/ultimate_miyoo_mini_arcade_guide_onion_os/) initially made by lordelan for Onion.
 
+Arcade emulators are integrated in CrossMix as follows:
+
+# Folder name and Cores Available
+
+| Folder name  | Cores available                                |
+|--------------|------------------------------------------------|
+| MAME2003PLUS | Mame 2003 Plus (0.78plus) / Mame 2003          |
+| MAME2010     | Mame 2010 (0.139)                              |
+| MAME         | Mame (0.259) / Mame (0.219) / Mame 2000 (0.37b5) / Mame 2015 (0.160) / Mame 2016 (0.174) |
+| FBNEO        | FBNEO / FB Alpha                               |
+| MESS 2015    | Not created, could be interesting for advanced retrogamers with rare platforms |
+
+
+
+
+
+
 ### **Arcade** (Default) ✔
 
 <table><td><br/>

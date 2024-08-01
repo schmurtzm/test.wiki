@@ -1,5 +1,92 @@
 ![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
 
+
+
+
+<h1 align="center">Advanced USers</h1>
+
+
+<h1 align="center">Devs</h1>
+
+## TrimUI Smart Pro toolchains
+
+**Official TrimUI Toolchain:**
+https://github.com/trimui/toolchain_sdk_smartpro/releases
+
+**Shaun (minUI) Toolchain:**
+https://github.com/shauninman/union-tg5040-toolchain
+
+**s0ckz toolchain:**
+https://github.com/s0ckz/trimui-smart-pro-toolchain
+
+**PortMaster toolchain:**
+https://portmaster.games/docker.html#64-bit-arm
+
+
+
+<h1 align="center">Content creators</h1>
+
+## Help on theme creation
+
+Here you'll find a description of the different fonts used in the `config.json` of each theme:
+
+
+<a href="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/_assets/themes/fonts%20description.png" target="_blank">
+  <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/_assets/themes/fonts%20description.png" width="350">
+</a>
+
+## Themes packs
+
+Theme packs are simple config files which allows to configure many graphical aspects in one click from "System Tools" app.
+
+A Theme Pack is a selection of:
+
+- a packname: used for system icon, for apps assets such as infoscreen, system tools, user guide, Windows SD card icon
+- a theme: used to apply theme but also for SDL2image font
+- a bootlogo: Pick a bootlogo file from "Apps/BootLogo/Images/"
+- an icon: name of the folder which contains the desired icon collection
+- a background: name of the folder which contains the desired background collection
+- global style (for crossmix messages, help app, System Tools app) 
+- an emulabels: choose if you want to display Emulators labels or not (option not available currently)
+
+
+How to create a new Theme Pack:
+
+Theme Packs are very easy to create: just create a new .sh file into `SDCARD/Apps/SystemTools/Menu/THEME##THEME PACK SELECTOR/` with the variables mentioned below.
+
+A Theme Pack looks [like this](https://github.com/cizia64/CrossMix-OS/blob/main/Apps/SystemTools/Menu/THEME%23%23THEME%20PACK%20(value)/Burst!.sh).
+
+So it's very easy to create, for example:
+
+```shell
+
+#################################################   THEME PACK CONFIGURATION   #################################################
+# packname: Just a name to identify the current Theme Pack
+# style: 2 styles available: "Default" and "CrossMix - Refreshed",
+#        used for apps assets such as infoscreen, system tools, user guide, firmware wizard or Windows SD card icon.
+# theme: Used to apply theme but also for infoscreen.sh font (use a folder name from /Themes).
+# bootlogo: Pick a bootlogo file from "Apps/BootLogo/Images/", enter the name with the extension.
+# icon: Name of the folder which contains the desired icon collection (use a folder name from /Icons).
+# background: Name of the folder which contains the desired background collection (use a folder name from /Backgrounds).
+# emulabels: Choose if you want to display Emulators labels or not.
+#        use the label script name from "Apps\SystemTools\Menu\ADVANCED SETTINGS##EMULATOR LABELS (value)" (without extension).
+
+packname="Burst!"
+style="CrossMix - Refreshed"
+theme="Burst!"
+bootlogo="Burst!.bmp"
+icon="Burst!"
+background="Burst!"
+emulabels="No names"
+
+################################################################################################################################
+
+. /mnt/SDCARD/System/usr/trimui/scripts/themepack_apply.sh
+
+``````
+
+
+
 <p>&nbsp;</p>
 
 ## AdvanceMENU - *an alternative frontend with video previews*
