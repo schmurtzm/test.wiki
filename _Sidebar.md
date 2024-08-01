@@ -16,7 +16,7 @@
 
 ## 🎮 [Emulators](./emulators)
 
-<details><summary>App list</summary>
+<details><summary>Emu list</summary>
 
   * [Computers](emulators#Computers)
   * [Consoles](emulators#Consoles)
