@@ -32,9 +32,13 @@ Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/c
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
+## Consoles
+
 ![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
 
-## Consoles
+<h1 align="center">Arcade Systems</h1>
+
+![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
@@ -156,6 +160,8 @@ Virtual | [TIC-80](#TIC-80)<br><img src="https://raw.githubusercontent.com/cizia
 
 
 ## Accessories
+
+![ADD-ONS-PERIPHERALS](https://user-images.githubusercontent.com/98862735/188319678-b0e38782-ecff-4ac0-b9e8-3ed025c59d1d.png)
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
