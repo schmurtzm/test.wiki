@@ -64,6 +64,9 @@
 
 <h1 align="center">Content creators</h1>
 
+
+
+
 ## Help on theme creation
 
 Here you'll find a description of the different fonts used in the `config.json` of each theme:
@@ -72,6 +75,19 @@ Here you'll find a description of the different fonts used in the `config.json` 
 <a href="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/_assets/themes/fonts%20description.png" target="_blank">
   <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/_assets/themes/fonts%20description.png" width="350">
 </a>
+
+## Create a new bootlogo
+
+- Create a new .bmp file in SDCARD/Apps/BootLogo/Images
+- The max resolution is 720p (1280x720). Smaller resolution is OK, more will stop the flash process
+- Check if the file size is inferior to 6MB 
+- The bmp file must be in 24 bit depth to avoid bootlogo corruption
+- Run the "BootLogo" application.
+
+Example of .bmp file created with paint.net:
+
+![image](https://github.com/user-attachments/assets/a4c8e0d9-5c6b-4f34-a16f-9fcf10e0104d)
+
 
 ## Themes packs
 
