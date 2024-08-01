@@ -166,65 +166,8 @@ Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubuserconten
 
 
 
-
 --------------------------
 
-
-
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Commodore | [Amiga](#Amiga) <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGA.png" align="right" width="60"> | `AMIGA` | <details><summary>AmigaEmu⚠⭐</summary>AmigaEmu22 <sup>[SA](#standalone)✔️ </details> | <details><summary>ext. list</summary> `adf,adz,ipf,uae,hdf,hdz,dms, exe,cpio,rom,lha,m3u,zip`</details> | <details><summary>Bios list</summary>-------------------------<br>- kick33180.A500<br>- kick34005.A500<br>- kick34005.CDTV<br>- kick37175.A500<br>- kick37350.A600<br>- kick39106.A1200<br>- kick39106.A4000<br>- kick40060.CD32<br>- kick40060.CD32.ext<br>- kick40063.A600<br>- kick40068.A1200<br>- kick40068.A4000</details>
-Atari | [Atari 8bit](#Atari8bit) <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI.png" align="right" width="60"> | `ATARI800` | <details><summary>AtariEmu⚠⭐</summary>AtariEmu22 <sup>[SA](#standalone)✔️ </details> | <details><summary>ext. list</summary> `a52,asm,atr,atr.gz,atx,bas,bin,car,cas,com,dcm,rom,xex,xfd,xfd.gz,zip`</details> | <details><summary>Bios list</summary>-------------------------<br>- ATARIOSA.ROM<br>- ATARIOSB.ROM<br>- ATARIBAS.ROM</details>
-Amstrad CPC | `CPC`
-Arcade (Mame 2003+) | `ARCADE`
-Atari 2600 | `ATARI`
-Atari 5200 | `FIFTYTWOHUNDRED`
-Atari 7800 | `SEVENTYEIGHTHUNDRED`
-Atari Lynx | `LYNX`
-Bandai Sufami Turbo | `SUFAMI`
-Bandai WonderSwan & Color | `WS`
-Capcom Play System 1 | `CPS1`
-Capcom Play System 2 | `CPS2`
-Capcom Play System 3 | `CPS3`
-ColecoVision | `COLECO`
-Fairchild Channel F | `FAIRCHILD`
-Famicom Disk System | `FDS`
-Game & Watch | `GW`
-GCE Vectrex | `VECTREX`
-Magnavox Odyssey 2 | `ODYSSEY`
-Mattel Intellivision | `INTELLIVISION`
-Mega Duck | `MEGADUCK`
-MS-DOS | `DOS`
-MSX - MSX2 | `MSX`
-NEC SuperGrafx | `SGFX`
-NEC TurboGrafx   CD | `PCECD`
-NEC TurboGrafx-16 | `PCE`
-Nintendo Entertainment System | `FC`
-Nintendo Game Boy | `GB`
-Nintendo Game Boy Advance | `GBA`
-Nintendo Game Boy Color | `GBC`
-Nintendo Pokemini | `POKE`
-Nintendo Satellaview | `SATELLAVIEW`
-Nintendo Super Game Boy | `SGB`
-Nintendo Super Nintendo | `SFC`
-Nintendo Virtual Boy | `VB`
-PICO-8 | `PICO`
-Ports collection | `PORTS`
-ScummVM | `SCUMMVM`
-Sega 32X | `THIRTYTWOX`
-Sega CD | `SEGACD`
-Sega Game Gear | `GG`
-Sega Genesis | `MD`
-Sega Master System | `MS`
-Sega SG-1000 | `SEGASGONE`
-Sinclair ZX Spectrum | `ZXS`
-SNK NeoGeo | `NEOGEO`
-SNK NeoGeo CD | `NEOCD`
-SNK NeoGeo Pocket & Color | `NGP`
-Sony Playstation | `PS`
-TIC-80 | `TIC`
-VideoPac | `VIDEOPAC`
-Watara Supervision | `SUPERVISION`
 
 
 
