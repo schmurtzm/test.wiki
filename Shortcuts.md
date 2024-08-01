@@ -36,7 +36,6 @@
 <tr>
 <th>Button combination</th>
 <th>Action</th>
-<th><em>Active...</em></th>
 </tr>
 </thead>
 <tr>
@@ -96,7 +95,10 @@
 # In-game
 
 <table align="center">
-
+<tr>
+<th>Button combination</th>
+<th>Action</th>
+</tr>
 <tr>
 <td><kbd>MENU</kbd> + <kbd>POWER</kbd></td>
 <td>Take screenshot</td>
