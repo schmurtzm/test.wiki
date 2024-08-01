@@ -69,8 +69,6 @@
 
 
 </details>
-
-
 <details><summary>Devs</summary>
 
   * [System Tools](apps#system-tools)
@@ -79,8 +77,6 @@
 
 
 </details>
-
-
 <details><summary>Content creators</summary>
 
   * [System Tools](apps#system-tools)
