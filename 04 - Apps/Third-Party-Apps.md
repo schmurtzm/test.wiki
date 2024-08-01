@@ -7,7 +7,7 @@ Here you will find applications and tools included in CrossMix-OS.
 
 <h1 align="center">FTP</h1>
 
-![FTPBanner](https://github.com/OnionUI/Onion/assets/47260768/7bfac01d-bfaa-4565-b10b-b2b2a0ea7f9c)
+![image](https://github.com/user-attachments/assets/cf7b3697-08a3-49c7-9290-b5f940c70c89)
 
 # Overview
 Much like the HTTP server, FTP provides a method of transferring files between your TrimUI Smart Pro and other devices such as a PC/Phone/Tablet. You'll need an FTP client installed on the second device.
