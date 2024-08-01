@@ -195,7 +195,6 @@
 <tr>
 <td><kbd>L2</kbd> / <kbd>R2</kbd></td>
 <td>Change color palette</td>
-<td><em>For GB only</em></td>
 </tr>
 </tbody>
 </table>
