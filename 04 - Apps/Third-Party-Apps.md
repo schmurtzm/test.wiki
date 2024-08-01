@@ -196,6 +196,7 @@ Press <kbd>B</kbd> to stop the current scraping (it will wait for last scraping 
 Press <kbd>menu</kbd> to for the scraping exit (no summary displayed)
 
 Scraper can be launched from command line too:
+
 `"/mnt/SDCARD/System/usr/trimui/scripts/scraper/scrap_screenscraper.sh" MD`
 
 
