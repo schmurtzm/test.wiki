@@ -15,7 +15,7 @@
 <td>Search through all your games (also accessible via the menu button).</td>
 </tr>
 <tr>
-<td><kbd>MENU (on Game/Best/Apps list)</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd></td>
+<td><kbd>MENU</kbd> <sup>(on Game/Best/Apps list)</sup></td>
 <td>Select "edit" to hide unwanted items.</td>
 </tr>
 <tr>
