@@ -14,7 +14,7 @@
 
 Box arts are located in Imgs folder (one subfolder per platform)
 
-CrossMIx has a built-in scraper. [More info here](apps#craper).
+CrossMIx has a built-in scraper. [More info here](apps#scraper).
 
 If you want to scrape images from your PC, follow this guide initially done for Onion (but very similar):
 - [Scraping artwork from PC](https://onionui.github.io/docs/advanced/scraping#box-artscreenshot-scraping-process)
