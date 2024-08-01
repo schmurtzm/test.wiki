@@ -189,6 +189,17 @@ Using WiFi, this app allows you to download game covers without even touching yo
 2. Select a platform by pressing A
 
 
+### Controls
+
+Press <kbd>B</kbd> to stop the current scraping (it will wait for last scraping end and will display a summary)
+
+Press <kbd>menu</kbd> to for the scraping exit (no summary displayed)
+
+Scraper can be launched from command line too:
+`"/mnt/SDCARD/System/usr/trimui/scripts/scraper/scrap_screenscraper.sh" MD`
+
+
+
 ## Configuration
 
 
@@ -230,14 +241,6 @@ For example:
   "ScrapeInBackground": "false"
 }
 ```
-
-### Controls
-
-Press <kbd>B</kbd> to stop the current scraping (it will wait for last scraping end and will display a summary)
-Press <kbd>menu</kbd> to for the scraping exit (no summary displayed)
-Scraper can be launched from command line too:
-`"/mnt/SDCARD/System/usr/trimui/scripts/scraper/scrap_screenscraper.sh" MD`
-
 
 
 
