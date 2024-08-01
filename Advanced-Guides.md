@@ -7,7 +7,7 @@
 ![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
 
 
-## Creating a TrimUI "Best" collection
+## TrimUI "Best" collection
 
 MainUI offers the possibility to create a kind of collections of games called "Best".
 
@@ -15,7 +15,9 @@ CrossMix includes "Best Demo Collection" which is a perfect example to create yo
 
 It includes an universal script which will find the right emulator depending the sub-folder where is located the rom.
 
-This universal script also supports rom shortcuts: you can create a simple text file containing a target rom path. [VB Racing](https://github.com/cizia64/CrossMix-OS/blob/main/Best/Free%20Games%20Collection/Roms/VB/VB%20Racing%20-%20shortcut%20example.txt)] in "Best Demo Collection" is a good illustration.
+This universal script also supports rom shortcuts: you can create a simple text file containing a target rom path. [VB Racing](https://github.com/cizia64/CrossMix-OS/blob/main/Best/Free%20Games%20Collection/Roms/VB/VB%20Racing%20-%20shortcut%20example.txt) in "Best Demo Collection" is a good illustration.
+
+### To create your own best collection
 
 You can easily use the "Best Demo Collection" folder as template to create your own collection:
 - Duplicate the `SDCARD/Best/Free Games Collection` folder and rename it (in this example we'll take "My Best Games")
