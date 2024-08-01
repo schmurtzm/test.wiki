@@ -2,6 +2,35 @@
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
+
+
+<p>&nbsp;</p>
+
+<h1 align="center">Important Information</h1>
+
+![Roms](https://user-images.githubusercontent.com/98862735/177056430-38a57b7d-2293-4ccd-916c-4a43a8809e70.png)
+
+
+### Bios files
+
+* Bios files are essential for some systems, should be named exactly as stated below and placed in the root `/BIOS` folder, unless otherwise indicated in a specific systems notes further below. Bios file names and extensions are case sensitive!
+
+### Rom files
+
+* All rom folder names are case sensitive
+* The roms on the included TrimUI SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
+* Rom folder names are case sensitive and differ in CrossMix-OS vs the Stock Miyoo SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the TrimUI SD card will not fully work).
+* Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). 
+* Subfolders cannot have an apostrophe (`'`) in the name. 
+* If you add new roms to a system, highlight the system in the Games tab and press <kbd>MENU</kbd> › `Refresh Roms`. 
+* To add a game to your Favorites list, highlight the game in the game list and press <kbd>MENU</kbd> › `Add favorites`.
+
+
+<p>&nbsp;</p>
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
 <h1 align="center">Computers</h1>
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
@@ -267,46 +296,7 @@ Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubuserconten
 </td></table>
 </details>
 
-<p>&nbsp;</p>
 
-<h2>Important Information</h2>
-
-### **Verified systems** are marked with ✔
-
-<table><td><br/>
-
-These are found in the "Verified" section of Package Manager, and will be installed in the `Games` tab.
-
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
-</td></table>
-
-### **Experimental systems** are marked with ⚠
-
-<table><td><br/>
-
-These are found in the "Expert" section of Package Manager and will be installed in the `Expert` tab (hidden by default). The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` › `Tweaks` › `User interface` › `Show expert mode`.
-
-> **Note:** These may require additional learning, files and configuration by the user to get working. Some may have performance or compatibility issues, please research and refer to the libretro core documentation.
-
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
-</td></table>
-
-### Bios files
-
-* Bios files are essential for some systems, should be named exactly as stated below and placed in the root `/BIOS` folder, unless otherwise indicated in a specific systems notes further below. Bios file names and extensions are case sensitive!
-
-### Rom files
-
-* The roms on the included Miyoo Mini SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
-* Rom folder names are case sensitive and differ in Onion vs the Stock Miyoo SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the Miyoo SD card will not work).
-* Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). 
-* Subfolders cannot have an apostrophe (`'`) in the name and browsing subfolders is not compatible with miyoogamelist.xml (all games will appear as one flat list). 
-* If you add new roms to a system, highlight the system in the Games tab and press <kbd>SELECT</kbd> › `Refresh all roms`. 
-* To add a game to your Favorites list, highlight the game in the game list and press <kbd>SELECT</kbd> › `Add to favorites`.
-
-> The details provided below are for guidance and not every emulator included in Onion has been documented.
-
-<p>&nbsp;</p>
 
 ## Arcade Systems
 
@@ -1516,15 +1506,4 @@ button in the bottom left corner of the play window and choose ‘save link as�
 
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
-
-## Rom Folders - Quick Reference
-
-![Roms](https://user-images.githubusercontent.com/98862735/177056430-38a57b7d-2293-4ccd-916c-4a43a8809e70.png)
-
-For convenience, a list of Rom folder names for all *fully supported* cores is detailed below. 
-
-**IMPORTANT**
-* If they do not already exist on your SD Card, Onion will create rom directories as required during first install. 
-* All names are case sensitive and may differ from the names on the stock Miyoo SD Card. 
-* This list does not include expert emulators. 
 
