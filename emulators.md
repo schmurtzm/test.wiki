@@ -303,11 +303,11 @@ While MAME supports many classic arcade games, for best compatibility and perfor
 
 Both MAME and FB require your romsets to be matched exactly to the emulator version so you will need to source the recommended romsets. MAME romsets are not compatible with FB cores (and vice versa) and not every game in a full romset will be playable but the majority will be.  
 
-Arcade roms in general do not play well with save states (some will work but the majority don’t), you can [disable auto-loading of save states](https://github.com/OnionUI/Onion/wiki/Frequently-Asked-Questions-%28FAQ%29#how-do-i-disable-auto-load-save-states) in the Retroarch menu (and save content or core overrides).  
+Arcade roms in general do not play well with save states (some will work but the majority don’t), so auto-loading of save states has been disabled. You can triggers it manually by pressing SELECT + L2 with more chance of success than auto-loading.
 
-MAME and FB both rely on internal databases to translate the rom file name into the displayed game name, some games may be missing from the db. You should never rename these roms, instead you can use the [miyoogamelist](https://github.com/OnionUI/Onion/wiki/Frequently-Asked-Questions-%28FAQ%29#how-can-i-use-a-miyoogamelistxml-to-customise-game-names) functionality to give your arcade roms appropriate names.   
+MAME and FB both rely on internal databases to translate the rom file name into the displayed game name, some games may be missing from the db.
 
-For more detailed information and tips on Arcade emulation, checkout the awesome [Ultimate Miyoo Mini Arcade Guide for Onion](https://www.reddit.com/r/MiyooMini/comments/vfirs8/ultimate_miyoo_mini_arcade_guide_onion_os/) by lordelan.
+For more detailed information and tips on Arcade emulation, checkout the awesome [Ultimate Miyoo Mini Arcade Guide](https://www.reddit.com/r/MiyooMini/comments/vfirs8/ultimate_miyoo_mini_arcade_guide_onion_os/) initially made by lordelan for Onion.
 
 ### **Arcade** (Default) ✔
 
@@ -1437,6 +1437,13 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Rom Folder: `PICO`
 - Extensions: `.p8` `.png`
 - Bios: None
+
+How to use Splore from PICO-8 Wrapper on CrossMix-OS :
+- To use Pico-8 Wrapper and Splore you need official purchased PICO-8 binaries ([details here](https://github.com/cizia64/CrossMix-OS/tree/main/Emus/PICO/PICO8_Wrapper))
+- Go in emulators list, press Menu button and select "Edit"
+- Select PICO-8 emulator in the checklist
+- Then go in PICO-8 rom list and launch "° Run Splore"
+- Done !
 
 > **Notes**  
 > - Many games will play fine, compatibility is not perfect but is improving.   
