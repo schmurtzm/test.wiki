@@ -29,7 +29,7 @@
 </tbody>
 </table>
 
-# In-game
+# General Controls
 
 <table align="center">
 <thead>
@@ -185,12 +185,11 @@
 # In-game
 
 <table align="center" width="100%">
-<tr><td colspan=3></td></tr>
+<tr><td colspan=2>                                                                                                                                   </td></tr>
 <thead>
 <tr>
 <th width="33%">Button combination</th>
 <th width="33%">Action</th>
-<th width="33%"><em>Active...</em></th>
 </tr>
 </thead>
 <tr>
@@ -203,19 +202,3 @@
 
 <p>&nbsp;</p>
 
-<table align="center" width="100%">
-<tr><td colspan=3>                                                                                                                                                                                                </td></tr>
-<thead>
-<tr>
-<th width="33%">Column 1</th>
-<th width="33%">Column 2</th>
-<th width="33%">Column 3</th>
-</tr>
-</thead>
-<tr>
-<td>Data 1</td>
-<td>Data 2</td>
-<td>Data 3</td>
-</tr>
-</tbody>
-</table>
