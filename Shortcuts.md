@@ -160,7 +160,7 @@
 <table align="center">
 
 
-<tr><td colspan=3>                                                                                                                                                                                                                                                                                                                                    </td></tr>
+<tr><td colspan=3>                                                                                                                                                                                                                                           </td></tr>
 <thead>
 <tr>
 <th>Button combination</th>
@@ -177,3 +177,49 @@
 </table>
 
 <p>&nbsp;</p>
+
+
+
+
+
+
+
+
+
+# In-game
+
+<table align="center" width="100%">
+<tr><td colspan=3>                                                                                                                                                                                                                                           </td></tr>
+<thead>
+<tr>
+<th width="33%">Button combination</th>
+<th width="33%">Action</th>
+<th width="33%"><em>Active...</em></th>
+</tr>
+</thead>
+<tr>
+<td><kbd>L2</kbd> / <kbd>R2</kbd></td>
+<td>Change color palette</td>
+<td><em>For GB only</em></td>
+</tr>
+</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<table align="center" width="100%">
+<tr><td colspan=3>                                                                                                                                                                                                                                           </td></tr>
+<thead>
+<tr>
+<th width="33%">Column 1</th>
+<th width="33%">Column 2</th>
+<th width="33%">Column 3</th>
+</tr>
+</thead>
+<tr>
+<td>Data 1</td>
+<td>Data 2</td>
+<td>Data 3</td>
+</tr>
+</tbody>
+</table>
