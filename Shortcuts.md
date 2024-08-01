@@ -160,7 +160,7 @@
 <table align="center">
 
 
-<tr><td colspan=3><hr/></td></tr>
+<tr><td colspan=3>                                                                                                                                                                                                                                                                                                                                    </td></tr>
 <thead>
 <tr>
 <th>Button combination</th>
