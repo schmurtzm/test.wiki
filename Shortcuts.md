@@ -153,6 +153,13 @@
 <td><em>Always</em></td>
 </tr>
 </tbody>
+</table>
+
+# In-game
+
+<table align="center">
+
+
 <tr><td colspan=3><hr/></td></tr>
 <thead>
 <tr>
