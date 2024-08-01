@@ -34,6 +34,8 @@ Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/c
 
 ## Consoles
 
+![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
+
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
 Atari | [2600](#Atari-2600)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI2600.png" width="60"> | `ATARI2600` | video | <details><summary>ext. list</summary> `a26,bin,rom`</details> | None
@@ -98,6 +100,8 @@ Watara | [Watara Supervision](#Watara-Supervision)<br><img src="https://raw.gith
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Arcade
+
+![Arcade](https://user-images.githubusercontent.com/98862735/177056379-3680d239-5ee7-4db7-b15d-ea484dcbf93e.png)
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
