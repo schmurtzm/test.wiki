@@ -2,6 +2,10 @@
 
 <p>&nbsp;</p>
 
+
+# From MainUI
+
+
 <table align="center">
 <thead>
 <tr>
@@ -14,20 +18,23 @@
 <tr>
 <td><kbd>MENU</kbd></td>
 <td>Launch GameSwitcher <sub>[by default]</sub></td>
-<td><em>From MainUI</em></td>
 </tr>
 <tr>
 <td><kbd>SELECT</kbd> or <kbd>MENU</kbd> <sup>hold</sup></td>
 <td>Open context menu <sub>[by default]</sub></td>
-<td><em>From MainUI</em></td>
 </tr>
 <tr>
 <td><kbd>MENU</kbd> <kbd>MENU</kbd></td>
 <td>Resume last game <sub>[by default]</sub></td>
-<td><em>From MainUI</em></td>
 </tr>
 </tbody>
 <tr><td colspan=3><hr/></td></tr>
+</tbody>
+</table>
+
+# In-game
+
+<table align="center">
 <thead>
 <tr>
 <th>Button combination</th>
@@ -86,6 +93,12 @@
 <td><em>In-game</em></td>
 </tr>
 </tbody>
+
+</table>
+
+# In-game
+
+<table align="center">
 <tr><td colspan=3><hr/></td></tr>
 <thead>
 <tr>
