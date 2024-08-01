@@ -96,7 +96,7 @@
 # In-game
 
 <table align="center">
-<tr><td colspan=2><hr/></td></tr>
+
 <tr>
 <td><kbd>MENU</kbd> + <kbd>POWER</kbd></td>
 <td>Take screenshot</td>
