@@ -97,7 +97,7 @@ You can simply use "TSP" as target network address otheriwse you'll need the IP 
 
 
 ## Security
-Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. SSH/SFTP is the most secure of the services Onion offers to communicate with your device but it is not advisable to leave SSH enabled while using public/open WIFI unless you're activley using it. 
+Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. SSH/SFTP is the most secure of the services CrossMix offers to communicate with your device but it is not advisable to leave SSH enabled while using public/open WIFI unless you're activley using it. 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
@@ -249,7 +249,7 @@ To browse to your shared folders within windows:
 
 
 ## Security
-Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It is not recommended you use SMB on an insecure WIFI network that is open or public, for this reason we strongly recommend you toggle SMB off when you're on the move!
+Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It is not recommended you use SMB on an insecure WIFI network that is open or public, for this reason we strongly recommend you toggle SMB off when you're on the move!
 
 
 

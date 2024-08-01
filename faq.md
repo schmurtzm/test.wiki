@@ -44,7 +44,7 @@ To create a gamelist.xml, review [the guide here](https://github.com/OnionUI/Oni
 * [More human readable, less efficient](https://github.com/OnionUI/Onion/blob/main/files/20230617/New-MiyooGameListXmlFormatted.ps1).
 * [Less human readable, more efficient](https://github.com/OnionUI/Onion/blob/main/files/20230617/New-MiyooGameListXml.ps1).
 
-The more efficient version of the script strips out all formatting and indenting and produces a considerably smaller file size, which theoretically allows Onion to parse and process the data faster.
+The more efficient version of the script strips out all formatting and indenting and produces a considerably smaller file size, which theoretically allows CrossMix to parse and process the data faster.
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 <p>&nbsp;</p>
@@ -422,6 +422,33 @@ To manage your current Save State slot:
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906362-b76f72fe-b6a9-4843-bc8a-9d024fb235f4.png" width="54"></sup>Emulator settings
 
+
+### How to configure <u>RetroAchievements</u>?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+[RetroAchievements](https://www.retroarch.com/?page=achievements) are an excellent way to re-discover your old games in the different way thanks to different challenges.
+
+To configure it for Retroarch:
+
+- launch Retroarch from Apps section (not during a game session because the override doesn't allow to modify the main RA configuration)
+
+- then in retroarch menu : Settings -> Achievements and here you put user and password you have registered on [retroachievements.org](https://retroachievements.org/).
+
+- then Main Menu -> configuration File -> Save Current Configuration.
+
+
+It is also possible to configure RetroAchievements for PPSSPP but for now it must be done with an USB keyboard in PPSSPP emulator -> Tools -> Retroachivements.
+
+
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 ### How can I change a game's <u>scaling or make it fullscreen</u>?
 
