@@ -210,14 +210,14 @@ Choose the desired kind of media.
 
 | Name        | Preview example                                   | 
 | ------------------------- | ----------------------------------- | 
-| Box Art                   |![](./assets/scraper_2dbox.png)      | 
-| Screenshot - Title Screen |![](./assets/scraper_screentitle.png)| 
-| Screenshot - In Game      |![](./assets/scraper_screenshot.png) | 
-| Box Art - 3D              |![](./assets/scraper_3dbox.png)      | 
-| Wheel                     |![](./assets/scraper_wheel.png)      | 
-| Marquee                   |![](./assets/scraper_marquee.png)    | 
-| ScreenScraper Mix V1      |![](./assets/scraper_mix1.png)       | 
-| ScreenScraper Mix V2      |![](./assets/scraper_mix2.png)       | 
+| Box Art                   |![scraper_2dbox-63a70d0266f216e7d9d4138d43e0ee5f](https://github.com/user-attachments/assets/7bb53adc-2448-4f79-958c-9c9a14fc6485)      | 
+| Screenshot - Title Screen |![scraper_screentitle-539dace2d56d36dff759df1043576167](https://github.com/user-attachments/assets/ca319477-c849-45e0-9842-ec9bf91005fc)| 
+| Screenshot - In Game      |![scraper_screenshot-0a591c243c06262b0eedf382c9f5f6a7](https://github.com/user-attachments/assets/62572d0c-5229-4739-8a51-9eb46485e860) | 
+| Box Art - 3D              |![scraper_3dbox-cafef02be1a221d2a17c07186aab478c](https://github.com/user-attachments/assets/0d849a4e-be78-4039-a8e6-9ea1726a9a9c)      | 
+| Wheel                     |![Untitled](https://github.com/user-attachments/assets/9b829f49-0215-463f-b531-99ca8814d631)      | 
+| Marquee                   |![scraper_marquee-9e1e8685e33df1e9a21ae3b05d61633e](https://github.com/user-attachments/assets/85dd779a-5286-4b51-9886-c5eeb4e6e47b)   | 
+| ScreenScraper Mix V1      |![scraper_mix1-1202c08c46a22e305f4b00799af75cb5](https://github.com/user-attachments/assets/cd972e59-adff-40ae-8102-c1df45ddd0c3)      | 
+| ScreenScraper Mix V2      |![scraper_mix2-90488752a639964e05646f3d3cb6a3c3](https://github.com/user-attachments/assets/003001fc-f8f5-4cd6-b210-88704e2cf8c8)     | 
 
 
 ### Region selection
