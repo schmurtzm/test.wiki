@@ -191,77 +191,77 @@ Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubuserconten
 - [Arcade Systems](#arcade-systems)
   - [**Arcade** (Default) ✔](#arcade-default-)
   - [Arcade (Alternatives) ⚠](#arcade-alternatives-)
-  - [**Capcom - CP System** ✔](#capcom---cp-system-)
-  - [**Capcom - CP System II** ✔](#capcom---cp-system-ii-)
-  - [**Capcom - CP System III** ✔](#capcom---cp-system-iii-)
+  - [**Capcom - CP System**](#capcom---cp-system-)
+  - [**Capcom - CP System II**](#capcom---cp-system-ii-)
+  - [**Capcom - CP System III**](#capcom---cp-system-iii-)
   - [Daphne ⚠](#daphne-)
 - [Consoles and PC Systems](#consoles-and-pc-systems)
-  - [**Amstrad CPC** ✔](#amstrad-cpc-)
+  - [**Amstrad CPC**](#amstrad-cpc-)
   - [Atari 800 ⚠](#atari-800-)
-  - [**Atari 2600** ✔](#atari-2600-)
-  - [**Atari 5200** ✔](#atari-5200-)
-  - [**Atari 7800** ✔](#atari-7800-)
+  - [**Atari 2600**](#atari-2600-)
+  - [**Atari 5200**](#atari-5200-)
+  - [**Atari 7800**](#atari-7800-)
   - [Atari Jaguar ⚠](#atari-jaguar-)
   - [Atari ST/STE/TT/Falcon ⚠](#atari-ststettfalcon-)
-  - [**Coleco - ColecoVision** ✔](#coleco---colecovision-)
-  - [**Commodore 64/VIC-20/PET** ✔](#commodore-64vic-20pet-)
+  - [**Coleco - ColecoVision**](#coleco---colecovision-)
+  - [**Commodore 64/VIC-20/PET**](#commodore-64vic-20pet-)
   - [**Commodore - Amiga & Amiga CD32**  ✔](#commodore---amiga--amiga-cd32--)
   - [Commodore - Amiga CD32 (uae4arm) ⚠](#commodore---amiga-cd32-uae4arm-)
-  - [**Fairchild Channel F** ✔](#fairchild-channel-f-)
-  - [**General Consumer Electronics - Vectrex** ✔](#general-consumer-electronics---vectrex-)
-  - [**Magnavox Odyssey 2** ✔](#magnavox-odyssey-2-)
-  - [**Mattel - Intellivision** ✔](#mattel---intellivision-)
-  - [**Microsoft - MS-DOS** ✔](#microsoft---ms-dos-)
-  - [**NEC - PC Engine SuperGrafx** ✔](#nec---pc-engine-supergrafx-)
+  - [**Fairchild Channel F**](#fairchild-channel-f-)
+  - [**General Consumer Electronics - Vectrex**](#general-consumer-electronics---vectrex-)
+  - [**Magnavox Odyssey 2**](#magnavox-odyssey-2-)
+  - [**Mattel - Intellivision**](#mattel---intellivision-)
+  - [**Microsoft - MS-DOS**](#microsoft---ms-dos-)
+  - [**NEC - PC Engine SuperGrafx**](#nec---pc-engine-supergrafx-)
   - [NEC - PC-8000 & PC-8800 series ⚠](#nec---pc-8000--pc-8800-series-)
   - [NEC - PC-98 ⚠](#nec---pc-98-)
   - [NEC - PC-FX ⚠](#nec---pc-fx-)
-  - [**NEC - TurboGrafx-16** ✔](#nec---turbografx-16-)
-  - [**Nintendo Entertainment System (NES)** ✔](#nintendo-entertainment-system-nes-)
-  - [**Nintendo - Super Nintendo Entertainment System (SNES)** ✔](#nintendo---super-nintendo-entertainment-system-snes-)
-  - [**Nintendo - Virtual Boy** ✔](#nintendo---virtual-boy-)
+  - [**NEC - TurboGrafx-16**](#nec---turbografx-16-)
+  - [**Nintendo Entertainment System (NES)**](#nintendo-entertainment-system-nes-)
+  - [**Nintendo - Super Nintendo Entertainment System (SNES)**](#nintendo---super-nintendo-entertainment-system-snes-)
+  - [**Nintendo - Virtual Boy**](#nintendo---virtual-boy-)
   - [Panasonic - 3DO Interactive Multiplayer ⚠](#panasonic---3do-interactive-multiplayer-)
-  - [**Philips Videopac+ G7400** ✔](#philips-videopac-g7400-)
-  - [**Sega Genesis** ✔](#sega-genesis-)
-  - [**Sega - Master System** ✔](#sega---master-system-)
-  - [**Sega - SG 1000** ✔](#sega---sg-1000-)
+  - [**Philips Videopac+ G7400**](#philips-videopac-g7400-)
+  - [**Sega Genesis**](#sega-genesis-)
+  - [**Sega - Master System**](#sega---master-system-)
+  - [**Sega - SG 1000**](#sega---sg-1000-)
   - [Sharp X1 ⚠](#sharp-x1-)
   - [Sharp X68000 ⚠](#sharp-x68000-)
-  - [**Sinclair - ZX Spectrum** ✔](#sinclair---zx-spectrum-)
+  - [**Sinclair - ZX Spectrum**](#sinclair---zx-spectrum-)
   - [Sinclair - ZX-81 ⚠](#sinclair---zx-81-)
-  - [**SNK - Neo Geo** ✔](#snk---neo-geo-)
-  - [**SNK - Neo Geo CD** ✔](#snk---neo-geo-cd-)
-  - [**Sony - PlayStation** ✔](#sony---playstation-)
+  - [**SNK - Neo Geo**](#snk---neo-geo-)
+  - [**SNK - Neo Geo CD**](#snk---neo-geo-cd-)
+  - [**Sony - PlayStation**](#sony---playstation-)
   - [Uzebox ⚠](#uzebox-)
 - [Handheld Systems](#handheld-systems)
-  - [**Atari Lynx** ✔](#atari-lynx-)
-  - [**Bandai - WonderSwan / Color** ✔](#bandai---wonderswan--color-)
-  - [**Nintendo - Game & Watch** ✔](#nintendo---game--watch-)
-  - [**Nintendo - Game Boy** ✔](#nintendo---game-boy-)
-  - [**Nintendo - Game Boy Advance** ✔](#nintendo---game-boy-advance-)
-  - [**Nintendo - Game Boy Color** ✔](#nintendo---game-boy-color-)
-  - [**Nintendo - Pokemon Mini** ✔](#nintendo---pokemon-mini-)
-  - [**Sega - Game Gear** ✔](#sega---game-gear-)
-  - [**SNK - Neo Geo Pocket / Color** ✔](#snk---neo-geo-pocket--color-)
-  - [**Welback Holdings - Mega Duck WG-108** ✔](#welback-holdings---mega-duck-wg-108-)
-  - [**Watara Supervision** ✔](#watara-supervision-)
+  - [**Atari Lynx**](#atari-lynx-)
+  - [**Bandai - WonderSwan / Color**](#bandai---wonderswan--color-)
+  - [**Nintendo - Game & Watch**](#nintendo---game--watch-)
+  - [**Nintendo - Game Boy**](#nintendo---game-boy-)
+  - [**Nintendo - Game Boy Advance**](#nintendo---game-boy-advance-)
+  - [**Nintendo - Game Boy Color**](#nintendo---game-boy-color-)
+  - [**Nintendo - Pokemon Mini**](#nintendo---pokemon-mini-)
+  - [**Sega - Game Gear**](#sega---game-gear-)
+  - [**SNK - Neo Geo Pocket / Color**](#snk---neo-geo-pocket--color-)
+  - [**Welback Holdings - Mega Duck WG-108**](#welback-holdings---mega-duck-wg-108-)
+  - [**Watara Supervision**](#watara-supervision-)
 - [Add-ons and Peripherals](#add-ons-and-peripherals)
-  - [**Bandai - SuFami Turbo** ✔](#bandai---sufami-turbo-)
+  - [**Bandai - SuFami Turbo**](#bandai---sufami-turbo-)
   - [Dreamcast - VMU ⚠](#dreamcast---vmu-)
-  - [**NEC - TurboGrafx CD** ✔](#nec---turbografx-cd-)
-  - [**Nintendo - Family Computer Disk System** ✔](#nintendo---family-computer-disk-system-)
-  - [**Nintendo - Satellaview** ✔](#nintendo---satellaview-)
-  - [**Nintendo - Super Game Boy** ✔](#nintendo---super-game-boy-)
-  - [**Sega - 32X** ✔](#sega---32x-)
-  - [**Sega CD** ✔](#sega-cd-)
+  - [**NEC - TurboGrafx CD**](#nec---turbografx-cd-)
+  - [**Nintendo - Family Computer Disk System**](#nintendo---family-computer-disk-system-)
+  - [**Nintendo - Satellaview**](#nintendo---satellaview-)
+  - [**Nintendo - Super Game Boy**](#nintendo---super-game-boy-)
+  - [**Sega - 32X**](#sega---32x-)
+  - [**Sega CD**](#sega-cd-)
 - [Miscellaneous](#miscellaneous)
-  - [**ASCII Corporation / Microsoft - MSX** ✔](#ascii-corporation--microsoft---msx-)
+  - [**ASCII Corporation / Microsoft - MSX**](#ascii-corporation--microsoft---msx-)
   - [EasyRPG ⚠](#easyrpg-)
   - [OpenBOR ⚠](#openbor-)
-  - [**Pico-8** ✔](#pico-8-)
-  - [**ScummVM** ✔](#scummvm-)
+  - [**Pico-8**](#pico-8-)
+  - [**ScummVM**](#scummvm-)
   - [SquirrelJME ⚠](#squirreljme-)
-  - [**TIC-80** ✔](#tic-80-)
+  - [**TIC-80**](#tic-80-)
 - [Rom Folders - Quick Reference](#rom-folders---quick-reference)
 
 </td></table>
@@ -374,7 +374,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Capcom - CP System** ✔
+### **Capcom - CP System**
 
 <table><td><br/>
 
@@ -392,7 +392,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Capcom - CP System II** ✔
+### **Capcom - CP System II**
 
 <table><td><br/>
 
@@ -410,7 +410,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Capcom - CP System III** ✔
+### **Capcom - CP System III**
 
 <table><td><br/>
 
@@ -448,7 +448,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 ![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
 
-### **Amstrad CPC** ✔
+### **Amstrad CPC**
 
 <table><td><br/>
 
@@ -477,7 +477,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 
    
-### **Atari 2600** ✔
+### **Atari 2600**
 
 <table><td><br/>
 
@@ -493,7 +493,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Atari 5200** ✔
+### **Atari 5200**
 
 <table><td><br/>
 
@@ -509,7 +509,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Atari 7800** ✔
+### **Atari 7800**
 
 <table><td><br/>
 
@@ -558,7 +558,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Coleco - ColecoVision** ✔
+### **Coleco - ColecoVision**
 
 <table><td><br/>
 
@@ -580,7 +580,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Commodore 64/VIC-20/PET** ✔
+### **Commodore 64/VIC-20/PET**
 
 <table><td><br/>
 
@@ -631,7 +631,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Fairchild Channel F** ✔
+### **Fairchild Channel F**
 
 <table><td><br/>
 
@@ -647,7 +647,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **General Consumer Electronics - Vectrex** ✔
+### **General Consumer Electronics - Vectrex**
 
 <table><td><br/>
 
@@ -662,7 +662,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Magnavox Odyssey 2** ✔
+### **Magnavox Odyssey 2**
 
 <table><td><br/>
 
@@ -678,7 +678,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Mattel - Intellivision** ✔
+### **Mattel - Intellivision**
 
 <table><td><br/>
 
@@ -693,7 +693,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Microsoft - MS-DOS** ✔
+### **Microsoft - MS-DOS**
 
 <table><td><br/>
 
@@ -709,7 +709,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **NEC - PC Engine SuperGrafx** ✔
+### **NEC - PC Engine SuperGrafx**
 
 <table><td><br/>
 
@@ -766,7 +766,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **NEC - TurboGrafx-16** ✔
+### **NEC - TurboGrafx-16**
 
 <table><td><br/>
 
@@ -782,7 +782,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo Entertainment System (NES)** ✔
+### **Nintendo Entertainment System (NES)**
 
 <table><td><br/>
 
@@ -800,7 +800,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Super Nintendo Entertainment System (SNES)** ✔
+### **Nintendo - Super Nintendo Entertainment System (SNES)**
 
 <table><td><br/>
 
@@ -816,7 +816,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Virtual Boy** ✔
+### **Nintendo - Virtual Boy**
 
 <table><td><br/>
 
@@ -848,7 +848,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Philips Videopac+ G7400** ✔
+### **Philips Videopac+ G7400**
 
 <table><td><br/>
 
@@ -866,7 +866,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sega Genesis** ✔
+### **Sega Genesis**
 
 <table><td><br/>
 
@@ -882,7 +882,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sega - Master System** ✔
+### **Sega - Master System**
 
 <table><td><br/>
 
@@ -897,7 +897,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sega - SG 1000** ✔
+### **Sega - SG 1000**
 
 <table><td><br/>
 
@@ -939,7 +939,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sinclair - ZX Spectrum** ✔
+### **Sinclair - ZX Spectrum**
 
 <table><td><br/>
 
@@ -973,7 +973,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **SNK - Neo Geo** ✔
+### **SNK - Neo Geo**
 
 <table><td><br/>
 
@@ -998,7 +998,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **SNK - Neo Geo CD** ✔
+### **SNK - Neo Geo CD**
 
 <table><td><br/>
 
@@ -1017,7 +1017,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sony - PlayStation** ✔
+### **Sony - PlayStation**
 
 <table><td><br/>
 
@@ -1070,7 +1070,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 ![Handhelds](https://user-images.githubusercontent.com/98862735/177056405-7ccd6fb5-0a49-4ec8-b8da-5dcb280c17f4.png)
 
-### **Atari Lynx** ✔
+### **Atari Lynx**
 
 <table><td><br/>
 
@@ -1087,7 +1087,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Bandai - WonderSwan / Color** ✔
+### **Bandai - WonderSwan / Color**
 
 <table><td><br/>
 
@@ -1102,7 +1102,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Game & Watch** ✔
+### **Nintendo - Game & Watch**
 
 <table><td><br/>
 
@@ -1118,7 +1118,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Game Boy** ✔
+### **Nintendo - Game Boy**
 
 <table><td><br/>
 
@@ -1133,7 +1133,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Game Boy Advance** ✔
+### **Nintendo - Game Boy Advance**
 
 <table><td><br/>
 
@@ -1148,7 +1148,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Game Boy Color** ✔
+### **Nintendo - Game Boy Color**
 
 <table><td><br/>
 
@@ -1163,7 +1163,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Pokemon Mini** ✔
+### **Nintendo - Pokemon Mini**
 
 <table><td><br/>
 
@@ -1178,7 +1178,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sega - Game Gear** ✔
+### **Sega - Game Gear**
 
 <table><td><br/>
 
@@ -1193,7 +1193,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **SNK - Neo Geo Pocket / Color** ✔
+### **SNK - Neo Geo Pocket / Color**
 
 <table><td><br/>
 
@@ -1208,7 +1208,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Welback Holdings - Mega Duck WG-108** ✔
+### **Welback Holdings - Mega Duck WG-108**
 
 <table><td><br/>
 
@@ -1224,7 +1224,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Watara Supervision** ✔
+### **Watara Supervision**
 
 <table><td><br/>
 
@@ -1247,7 +1247,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 ![ADD-ONS-PERIPHERALS](https://user-images.githubusercontent.com/98862735/188319678-b0e38782-ecff-4ac0-b9e8-3ed025c59d1d.png)
 
-### **Bandai - SuFami Turbo** ✔
+### **Bandai - SuFami Turbo**
 
 <table><td><br/>
 
@@ -1281,7 +1281,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **NEC - TurboGrafx CD** ✔
+### **NEC - TurboGrafx CD**
 
 <table><td><br/>
 
@@ -1302,7 +1302,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Family Computer Disk System** ✔
+### **Nintendo - Family Computer Disk System**
 
 <table><td><br/>
 
@@ -1320,7 +1320,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Satellaview** ✔
+### **Nintendo - Satellaview**
 
 <table><td><br/>
 
@@ -1335,7 +1335,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Nintendo - Super Game Boy** ✔
+### **Nintendo - Super Game Boy**
 
 <table><td><br/>
 
@@ -1350,7 +1350,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sega - 32X** ✔
+### **Sega - 32X**
 
 <table><td><br/>
 
@@ -1366,7 +1366,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Sega CD** ✔
+### **Sega CD**
 
 <table><td><br/>
 
@@ -1392,7 +1392,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 ![Miscellaneous](https://user-images.githubusercontent.com/98862735/188297284-06920728-6a26-414f-832c-2a8f196576e4.png)
 
-### **ASCII Corporation / Microsoft - MSX** ✔
+### **ASCII Corporation / Microsoft - MSX**
 
 <table><td><br/>
 
@@ -1442,7 +1442,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Pico-8** ✔
+### **Pico-8**
 
 <table><td><br/>
 
@@ -1465,7 +1465,7 @@ button in the bottom left corner of the play window and choose ‘save link as�
 </td></table>
 
 
-### **ScummVM** ✔
+### **ScummVM**
 
 <table><td><br/>
 
@@ -1500,7 +1500,7 @@ button in the bottom left corner of the play window and choose ‘save link as�
 </td></table>
 
 
-### **TIC-80** ✔
+### **TIC-80**
 
 <table><td><br/>
 
