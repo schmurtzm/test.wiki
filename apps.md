@@ -1,7 +1,6 @@
 Here you will find applications and tools included in CrossMix-OS.
 
 # System Tools
-<p align="center">System Tools</p>
 
 ![banner system tools](https://github.com/user-attachments/assets/a55a1991-9b24-4efe-b7e7-aeb85c93e14f)
 
@@ -52,7 +51,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 
 
-<h1 align="center">SSH</h1>
+# SSH
 
 
 ![SSHBanner](https://github.com/OnionUI/Onion/assets/47260768/903ea3ab-00fb-4c01-857a-ca5b5ae24f08)
@@ -102,7 +101,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-<h1 align="center">FTP</h1>
+# FTP
 
 ![banner FTP](https://github.com/user-attachments/assets/c026d6dd-7a3b-4cb0-937a-d362282b7bb7)
 
@@ -144,7 +143,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-<h1 align="center">HTTP file server</h1>
+# HTTP file server
 
 ![banner SFTP](https://github.com/user-attachments/assets/db69e9ae-c1c2-4463-b248-40c989e23b92)
 
@@ -182,7 +181,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-<h1 align="center">SAMBA file server</h1>
+# SAMBA file server
 
 ![banner SMB](https://github.com/user-attachments/assets/c9bcdd82-c2a0-453c-a652-5879cd11ddb3)
 
@@ -257,7 +256,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-<h1 align="center">Telnet</h1>
+# Telnet
 
 ![TelnetBanner](https://github.com/OnionUI/Onion/assets/47260768/62ee0d6c-1cce-43a4-976a-c8212850bf2f)
 
@@ -301,7 +300,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
-<h1 align="center">Scraper</h1>
+# Scraper
 
 ![banner scraper](https://github.com/user-attachments/assets/2d9a943d-aeac-4125-8acb-bc5e1244b77b)
 
@@ -387,39 +386,39 @@ For example:
 ---------------------------------------------------------------------------------------------------------------------------------------------
 To complete:
 
-### EmuCleaner
+# EmuCleaner
 
 - Automatically displays emulators with present ROMs and hides others.
 - Run EmuClean after adding a pack of games to update emulator visibility.
 
-### Bootlogo
+# Bootlogo
 
 - Choose and flash your own boot logo with basic verification (file size, format, resolution).
 - Add your own logos to `SDCARD/Apps/BootLogo/Images`.  
 
 **Note: this is not compatible with firmwares after 1.0.4 hotfix 6**
 
-### Screen Recorder
+# Screen Recorder
 
 - Capture your screen by launching the app. Launch again to stop recording.
 
-### Moonlight
+# Moonlight
 
 - Stream your PC screen to your TrimUI Smart Pro.
 
-### PortMaster
+# PortMaster
 
 - Manage and install new ports.
 
-### USB Storage Mount
+# USB Storage Mount
 
 - Access your SD card without removing it from your TrimUI Smart Pro by connecting it via USB.
 
-### Random Game Picker
+# Random Game Picker
 
 - Will choose a random game for you (Press A to launch, X to skip, B to quit)
 
-### Video & Music player
+# Video & Music player
 
 
 
