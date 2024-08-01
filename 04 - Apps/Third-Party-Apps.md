@@ -5,7 +5,7 @@ Here you will find applications and tools included in CrossMix-OS.
 
 
 
-
+<h1 align="center">FTP</h1>
 
 ![FTPBanner](https://github.com/OnionUI/Onion/assets/47260768/7bfac01d-bfaa-4565-b10b-b2b2a0ea7f9c)
 
@@ -46,6 +46,47 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 
 -------------------------------------------------------------------------------------------------
+
+<h1 align="center">HTTP file server</h1>
+
+
+![HTTPBanner2](https://github.com/OnionUI/Onion/assets/47260768/27adb5f7-2665-4b82-a8e0-9311651d89e1)
+
+
+# Overview
+The built-in HTTP fileserver will allow you to manage your files through a web browser on your phone, a PC or a tablet. Think of it as a website, hosted by your TrimUI Smart Pro.
+
+# Features
+![httpicons](https://github.com/OnionUI/Onion/assets/47260768/04c1fcd7-94ee-440d-9fdc-ea281de44ee1)
+
+> Download anything, anywhere.
+
+> Upload anything, anywhere.
+
+> Built in text editor.
+
+
+
+# Activating
+Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
+
+# Logging in
+Once you've activated SFTPGo in System Tools you'll now be able to browse to the IP address of your device. The default port is 8080.
+
+You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
+
+
+
+Open up your favourite web browser and browse to  http://TSP:8080 !
+You can login with the default username of `admin` and password of `admin`
+
+# Security
+Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It may not be advisable to use the fileserver on Public/Open WIFI!
+
+
+-------------------------------------------------------------------------------------------------
+
+
 
 
 ## Better Wifi Tools for MMP
