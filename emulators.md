@@ -197,17 +197,19 @@ Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubuserconten
 
 --------------------------
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
+<h1 align="center">Emulators details</h1>
 
 
 
 
 [Arcade Systems](#arcade-systems)
-&nbsp;•&nbsp; [Consoles and PC Systems](#consoles-and-pc-systems)
-&nbsp;•&nbsp; [Handheld Systems](#handheld-systems)
-&nbsp;•&nbsp; [Add-ons and Peripherals](#add-ons-and-peripherals)
-&nbsp;•&nbsp; [Miscellaneous](#miscellaneous)
-&nbsp;•&nbsp; [Rom Folders - Quick Reference](#rom-folders---quick-reference)
+<p>&nbsp;</p>•&nbsp; [Consoles and PC Systems](#consoles-and-pc-systems)
+<p>&nbsp;</p>•&nbsp; [Handheld Systems](#handheld-systems)
+<p>&nbsp;</p>•&nbsp; [Add-ons and Peripherals](#add-ons-and-peripherals)
+<p>&nbsp;</p>•&nbsp; [Miscellaneous](#miscellaneous)
+<p>&nbsp;</p>•&nbsp; [Rom Folders - Quick Reference](#rom-folders---quick-reference)
 
 *This page describes the supported emulators and rom formats for each system.*
 
