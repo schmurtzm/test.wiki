@@ -18,7 +18,7 @@ CrossMIx has a built-in scraper. [More info here](apps#craper).
 
 If you want to scrape images from your PC, follow this guide initially done for Onion (but very similar):
 - [Scraping artwork from PC](https://onionui.github.io/docs/advanced/scraping#box-artscreenshot-scraping-process)
-
+</td></table>
 </details>
 
 
