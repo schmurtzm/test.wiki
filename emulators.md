@@ -311,7 +311,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 Arcade emulators are integrated in CrossMix as follows:
 
-# Folder name and Cores Available
+### Arcade folder names and Cores Available in CrossMix-OS
 
 | Folder name  | Cores available                                |
 |--------------|------------------------------------------------|
@@ -321,6 +321,17 @@ Arcade emulators are integrated in CrossMix as follows:
 | FBNEO        | FBNEO / FB Alpha                               |
 | MESS 2015    | Not created, could be interesting for advanced retrogamers with rare platforms |
 
+>    Analysis:
+>
+>    Mame 2003 Plus should cover most of the expectations of the arcade game fans.
+>
+>    FBNeo/FBalpha will be a great complement for fighting games fans and Netplay/multiplayer
+>
+>    Mame is the most recent version, it could be interesting for its wide compatibility (to test more recent games or old exotic systems) but it could be slow on the TSP.
+>
+>    Others Mame versions (2000,2010,2015,2016) are probably less interesting but sometimes some users find something particular in these versions that they are looking for.
+>
+>    Mess is really powerful to emulate a ton of different old systems but it's an emulator hard to setup.
 
 
 
@@ -341,7 +352,15 @@ Arcade emulators are integrated in CrossMix as follows:
 - Samples: Audio Samples for Mame2003Plus should be placed in the `/BIOS/mame2003-plus/samples` folder
 
 > **Notes**
+> MAME 2003-Plus (mame078plus) is part of a lineage of codebase forks and ports: this core was forked from MAME 2003, which is itself derived from Xmame 0.78, the X11/Unix port of MAME 0.78.
 > 
+> Internally using the name “mame078plus”, MAME2003plus is an old version of MAME that became the “golden standard” for a while. A mixture of being easy to run while supporting the most hardware. Many ROMs, especially newer > systems, have known issues with this version.
+> 
+> The “plus” version has had recent developments that don't break compatibility backported from newer versions of MAME. For this reason, regular MAME2003 ROMs may not work in this version.
+> 
+> The ROMset for this version may be referred to as “078plus” 
+
+> **Notes about save states**
 > MAME does not play well with save states this is a core issue and cannot be fixed. It is recommended to disable 'auto-loading of save states' in the Retroarch menu (and save core overrides).
 >
 > An onscreen message saying ‘This Game Will Not Work’ is MAME letting you know that the game is not emulated in the MAME version and you will not find a compatible/playable rom for that game.
@@ -354,26 +373,44 @@ Arcade emulators are integrated in CrossMix as follows:
 </td></table>
 
 
-### Arcade (Alternatives) ⚠
+### Arcade - MAME (mame0.219) ⚠
 
 <table><td><br/>
 
-- Emulator: lr-fbalpha2012, lr-fbneo, lr-mame2000, lr-mame2003-extreme
-- Rom Folder: `FBA2012`, `FBNEO`, `MAME2000`, `ARCADE` (mame2003-extreme) 
-- FBA2012 Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
-- FBNEO Required ROM Version: FinalBurn Neo is compatible with FinalBurn Neo latest ROM sets.
+- Emulator: lr-mame
+- Rom Folder: `MAME`
 - Extensions: `.zip` `.7z`
 
 > **Notes**
 > 
-> The FB cores are a good alternative to MAME, they may not run as many games but you may find _some_ games are more accurate in FB. 
->
-> FBNEO is the latest FB core and as such it has higher hardware expectations (beyond the mini for some games). While many games will run fine in FBNEO, you may see better performance (at the cost of accuracy) in FBA2012 which performs better on lower powered devices.  
->
-> For best game compatibility, seek out the recommended romsets above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
+> The latest libretro MAME version compiled (0.219 on the TSP) best compatibility but more ressource demanding than older versions of Mame (a lot slower than 2003+ for example). 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
+
+
+
+### Arcade - MAME2010 (mame0139)
+
+<table><td><br/>
+
+- Emulator: lr-mame2010
+- Rom Folder: `MAME2010`
+- Extensions: `.zip` `.7z`
+
+> **Notes**
+>A “middle-ground” version that is still fast enough to be run on weak hardware while having more modern compatibility than 2003 Plus.
+>
+>Internally using the name “mame0139”, MAME 2010 is an old version of MAME that's a halfway point of being fast while still having a large library. It should not be used on the weaker device.
+>
+>The ROMset for this version may be referred to as “0.139”.
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+
+ 
+
 
 
 ### **Capcom - CP System**

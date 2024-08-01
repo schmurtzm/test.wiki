@@ -215,6 +215,25 @@ There can be a few reasons why you may find a specific system does not launch ga
 <p>&nbsp;</p>
 </details>
 
+### Why can't I see my <u>PSX games with .bin extension</u> ?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+Roms in `.bin` format _must_ have accompanying `.cue` files or they will not be displayed.  
+CrossMix can generate `.cue` files automatically (`System Tools` > `TOOLS` > `CUE - Generator`).  
+Alternatively, you can create `.cue` files using a free online tool such as [cue-maker](https://www.duckstation.org/cue-maker/).
+
+`.cue` is the index which indicates where audio tracks are in the bin file
+CrossMix can't support `.bin` and `.cue` files at the same time (otherwise it would be duplicated in the list of games), so the most logical is to support only `.cue` files.
+
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 ### I have upgraded to a newer version of CrossMix and some <u>games are running slower or too fast</u>? 
 
