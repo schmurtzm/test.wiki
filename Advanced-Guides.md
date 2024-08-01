@@ -1,7 +1,9 @@
 
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 <h1 align="center">Advanced USers</h1>
+
 ![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
 
 
@@ -15,6 +17,8 @@
 4. Copy the resulting .chd files to the rom folder.
 
 <p>&nbsp;</p>
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 <h1 align="center">Devs</h1>
 
@@ -55,7 +59,7 @@ https://portmaster.games/docker.html#64-bit-arm
 
 
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 <h1 align="center">Content creators</h1>
