@@ -1468,14 +1468,16 @@ button in the bottom left corner of the play window and choose ‘save link as�
 - Extensions: `.scummvm`
 
 > **Notes**
-> For each ScummVM game folder you need to create a `scummvm` file with the same name (just add the `.scummvm` extension), and place it in the root of the rom folder (`Roms/SCUMMVM`). The file must contain the game's "short name" which can be found here: <https://www.scummvm.org/compatibility/2.7.0/>. (This requires Onion V4 and an updated ScummVM package - done via Package Manager).
->
-> **Example**  
-> Game folder: `Roms/SCUMMVM/The Secret of Monkey Island/`  
-> ScummVM file: `Roms/SCUMMVM/The Secret of Monkey Island.scummvm`, contents: `scumm:monkey`
->
-> **Audio Troubleshooting**  
-> We recommend sourcing original `.sou` audio files for `Full Throttle`, `The Dig` and `The Curse of Monkey Island` to avoid audio issues (such as missing speech or dropping out).  
+> How to use ScummVM on CrossMix-OS :
+> --------------------------------------------
+> - Add each game in a separate directory under "Roms/SCUMMVM/GAMES" (the name of the directory will be the name of the game in MainUI)
+> - Go in emulators list, press Menu button and select "Edit"
+> - Select ScummVM emulator in the checklist
+> - Then go in ScummVM rom list and launch "° Run ScummVM"
+> - In the ScummVM interface, select "Add Game..." -> "Mass Add"
+> - Quit ScummVM (avoid Select + Start which triggers some retroarch crashs)
+> - Launch "° Import ScummVM Games" -> your shortcuts are automatically created in MainUI
+> - Done ! 
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
