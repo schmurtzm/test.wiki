@@ -27,8 +27,6 @@
 <td>Resume last game <sub>[by default]</sub></td>
 </tr>
 </tbody>
-<tr><td colspan=3><hr/></td></tr>
-</tbody>
 </table>
 
 # In-game
