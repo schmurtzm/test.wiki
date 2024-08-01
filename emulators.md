@@ -70,6 +70,30 @@ SNK | Neo-Geo CD<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix
 Sony | Playstation<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PS.png" width="60"> | `PS` | video | <details><summary>ext. list</summary> `iso,bin,ccd,cue,pbp,cbn,img,mdf,m3u,toc,znx,chd`</details> | <details><summary>Bios list</summary> PSXONPSP660.bin<br>scph101.bin<br>scph7001.bin<br>scph5501.bin<br>scph1001.bin</details>
 
 
+## Handhelds
+
+Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
+-- | -- | -- | -- | -- | --
+Atari | Lynx<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LYNX.png" width="60"> | `LYNX` | video | <details><summary>ext. list</summary> `bin,lnx`</details> | <details><summary>Bios list</summary> lynxboot.img</details>
+Bandai | WonderSwan<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/WS.png" width="60"> | `WS` | video | <details><summary>ext. list</summary> `ws,wsc,bin`</details> | None
+Bandai | WonderSwan Color<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/WSC.png" width="60"> | `WSC` | video | <details><summary>ext. list</summary> `ws,wsc,bin`</details> | None
+Creatronic | Mega Duck<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MEGADUCK.png" width="60"> | `MEGADUCK` | video | <details><summary>ext. list</summary> `bin`</details> | None
+DIY | Arduboy<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ARDUBOY.png" width="60"> | `ARDUBOY` | video | <details><summary>ext. list</summary> `hex`</details> | None
+Nintendo | Game & Watch<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GW.png" width="60"> | `GW` | video | <details><summary>ext. list</summary> `mgw`</details> | None
+Nintendo | Game Boy<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GB.png" width="60"> | `GB` | video | <details><summary>ext. list</summary> `gb,bin`</details> | <details><summary>Bios list</summary> gb_bios.bin (optional)</details>
+Nintendo | Game Boy Advance<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GBA.png" width="60"> | `GBA` | video | <details><summary>ext. list</summary> `gba,bin`</details> | <details><summary>Bios info</summary> gba_bios.bin (required for lr-gpsp, optional for other cores)<br>gb_bios.bin (optional)<br>gbc_bios.bin (optional)<br>sgb_bios.bin (optional)</details>
+Nintendo | Game Boy Color<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GBC.png" width="60"> | `GBC` | video | <details><summary>ext. list</summary> `gb,gbc,bin`</details> | <details><summary>Bios list</summary> gb_bios.bin (optional)</details>
+Nintendo | Nintendo DS<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NDS.png" width="60"> | `NDS` | video | <details><summary>ext. list</summary> `nds,bin`</details> | None
+Nintendo | Pokémon mini<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/POKEMINI.png" width="60"> | `POKEMINI` | video | <details><summary>ext. list</summary> `min`</details> | <details><summary>Bios list</summary> bios.min</details>
+Nintendo | Virtual Boy<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VB.png" width="60"> | `VB` | video | <details><summary>ext. list</summary> `vb,vboy,bin`</details> | None
+SEGA | Game Gear<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GG.png" width="60"> | `GG` | video | <details><summary>ext. list</summary> `gg,sms,bin`</details> | <details><summary>Bios list</summary> bios.gg (optional)</details>
+SNK | Neo-Geo Pocket<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NGP.png" width="60"> | `NGP` | video | <details><summary>ext. list</summary> `ngp,ngc,bin`</details> | None
+SNK | Neo-Geo Pocket Color<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NGC.png" width="60"> | `NGC` | video | <details><summary>ext. list</summary> `ngp,ngc,bin`</details> | None
+Sony | Playstation minis<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSPMINIS.png" width="60"> | `PSPMINIS` | video | <details><summary>ext. list</summary> `iso,pbp,cso`</details> | None
+Sony | PSP<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSP.png" width="60"> | `PSP` | video | <details><summary>ext. list</summary> `img,pbp,bin,iso,cue,cso`</details> | None
+Watara | Watara Supervision<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUPERVISION.png" width="60"> | `SUPERVISION` | video | <details><summary>ext. list</summary> `sv,bin`</details> | None
+
+
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
 Commodore | [Amiga](#Amiga) <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGA.png" align="right" width="60"> | `AMIGA` | <details><summary>AmigaEmu⚠⭐</summary>AmigaEmu22 <sup>[SA](#standalone)✔️ </details> | <details><summary>ext. list</summary> `adf,adz,ipf,uae,hdf,hdz,dms, exe,cpio,rom,lha,m3u,zip`</details> | <details><summary>Bios list</summary>-------------------------<br>- kick33180.A500<br>- kick34005.A500<br>- kick34005.CDTV<br>- kick37175.A500<br>- kick37350.A600<br>- kick39106.A1200<br>- kick39106.A4000<br>- kick40060.CD32<br>- kick40060.CD32.ext<br>- kick40063.A600<br>- kick40068.A1200<br>- kick40068.A4000</details>
