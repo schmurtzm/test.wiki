@@ -62,7 +62,7 @@
         <th>Action</th>
     </tr>
     <tr>
-        <td><kbd>MENU</kbd> + <kbd>POWER</kbd> <sup>During 3 seconds</sup></td>
+        <td><kbd>MENU</kbd> + <kbd>POWER</kbd> <sup>3 seconds</sup></td>
         <td>Force exit the current game (useful in case of crash/freeze)</td>
     </tr>
     <tr>
@@ -99,15 +99,11 @@
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
-        <td>Toggle FPS (Frame per second) display</td>
+        <td>Toggle FPS display (Frame per second)</td>
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>UP</kbd></td>
         <td>Triggers a Retroarch screenshot</td>
-    </tr>
-    <tr>
-        <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
-        <td>Toggle FPS display</td>
     </tr>
     <tr>
         <td colspan=2>
