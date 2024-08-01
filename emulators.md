@@ -820,6 +820,25 @@ Arcade emulators are integrated in CrossMix as follows:
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
+### **Nintendo 64**
+
+<table><td><br/>
+
+<img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/N64.png" align="right" width="240">
+
+- Alias: *N64*
+- Emulator: **ParaLLEl N64**, lr-Mupen64Plus, Mupen64Plus (glide64mk2 & Rice)
+- Rom Folder: `N64`
+- Extensions: `.zip` `.7z` `.n64` `.z64` `.v64`
+- Bios: None
+
+> **Notes**  
+> [N64 Game Compatibility List](https://docs.google.com/spreadsheets/d/19Q8hlohoAv1tmU7egPgluUMTvC9Bn1ypywFfA8kh9n4/edit?gid=0) by [2Bane](https://github.com/cizia64/CrossMix-OS/issues/62)] 
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+
 
 ### **Nintendo Entertainment System (NES)**
 
