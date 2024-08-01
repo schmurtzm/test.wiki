@@ -60,6 +60,7 @@
 ## ⌨️ [Shortcuts](./shortcuts)
 
 ## 🔧 [Advanced](./Advanced)
+<details><summary>Guides</summary>
 
 - <details><summary>Advanced USers</summary>
 
@@ -82,7 +83,9 @@
     * [System Tools](apps#system-tools)
     * [SSH](apps#ssh)
     * [FTP](apps#ftp) 
-    
+
   </details>
+
+</details>
 
 
