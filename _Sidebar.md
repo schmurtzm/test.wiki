@@ -28,7 +28,7 @@
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/logo.svg" width="26"> [PortMaster](./portmaster)
+## <img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/logo.svg" width="22"> [PortMaster](./portmaster)
 
 ## :iphone: [Apps](./apps)
 
