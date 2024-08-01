@@ -18,22 +18,25 @@
 
 ## 🎮 [Apps](./apps)
 
-* [System Tools](apps#system-tools)
-* [SSH](apps#ssh)
-* [FTP](apps#ftp)
-* [HTTP file server](apps#http-file-server)
-* [SAMBA file server](apps#samba-file-server)
-* [Telnet](apps#telnet)
-* [Scraper](apps#scraper)
-* [EmuCleaner](apps#emucleaner)
-* [Bootlogo](apps#bootlogo)
-* [Screen Recorder](apps#screen-recorder)
-* [Moonlight](apps#moonlight)
-* [PortMaster](apps#portmaster)
-* [USB Storage Mount](apps#usb-storage-mount)
-* [Random Game Picker](apps#random-game-picker)
-* [Video &amp; Music player](apps#video--music-player)
+* <details><summary>Apps list</summary>
 
+    * [System Tools](apps#system-tools)
+    * [SSH](apps#ssh)
+    * [FTP](apps#ftp)
+    * [HTTP file server](apps#http-file-server)
+    * [SAMBA file server](apps#samba-file-server)
+    * [Telnet](apps#telnet)
+    * [Scraper](apps#scraper)
+    * [EmuCleaner](apps#emucleaner)
+    * [Bootlogo](apps#bootlogo)
+    * [Screen Recorder](apps#screen-recorder)
+    * [Moonlight](apps#moonlight)
+    * [PortMaster](apps#portmaster)
+    * [USB Storage Mount](apps#usb-storage-mount)
+    * [Random Game Picker](apps#random-game-picker)
+    * [Video &amp; Music player](apps#video--music-player)
+
+</details>
 
 
 
