@@ -7,7 +7,7 @@ Here you will find applications and tools included in CrossMix-OS.
 
 System Tools is the core app of CrossMix-OS, enabling you to customize your OS to match your personal preferences.
 
-### Emulators
+## Emulators
 
 - **Auto load state**: Resume your game systematically where you left off.
 - **Resume at boot**: Quit and power off completely with the POWER button. Resume where you left off on the next boot.
@@ -18,7 +18,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 - Configure default LED behavior (persistent after reboot).
 
-### Network
+## Network
 
 - Display current IP.
 - FTP and HTTP file server.
@@ -26,7 +26,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 - Telnet server
 - Syncthing server
 
-### Themes
+## Themes
 
 - Icon collection selector.
 - Background collection selector.
@@ -34,7 +34,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 - Hide the top-left logo.
 - Sort Themes alphabetically 
 
-### Tools
+## Tools
 
 - Force CPU to max speed until the next reboot.
 - **Cue generator**: Create `.cue` files for PSX `.bin` files.
@@ -42,7 +42,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 - **M3U**: Playlist creator for PSX games.
 - **UDISK format**: Utilize 6GB internal storage (for advanced users only).
 
-### User Interface
+## User Interface
 
 - **Best Collection**: Improve look & feel of the best collection, including icons and platform renaming.
 - **Start Tab**: Select the default tab at boot (Best, Game, Favorite, etc.).
@@ -56,12 +56,12 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 ![SSHBanner](https://github.com/OnionUI/Onion/assets/47260768/903ea3ab-00fb-4c01-857a-ca5b5ae24f08)
 
-### Overview
+## Overview
 SSH provides a secure command line method to communicate with your TrimUI Smart Pro.
 
 SFTP provides a secure file transfer method
 
-### Features
+## Features
 
   > Virtual password auth. 
 
@@ -82,21 +82,21 @@ You can however disable / enable it:
 Go in `System Tools` -> `NETWORK` -> `SSH` -> `SSH - enable`
 
 
-# Logging in
+## Logging in
 Once you've activated your SSH server in Tweaks you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
 
 
 
-# Authentication help
+## Authentication help
 
   > The default username will be `root`
 
   > The default password will be `tina` 
 
 
-# Security
+## Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. SSH/SFTP is the most secure of the services Onion offers to communicate with your device but it is not advisable to leave SSH enabled while using public/open WIFI unless you're activley using it. 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
@@ -105,38 +105,38 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![banner FTP](https://github.com/user-attachments/assets/c026d6dd-7a3b-4cb0-937a-d362282b7bb7)
 
-# Overview
+## Overview
 Much like the HTTP server, FTP provides a method of transferring files between your TrimUI Smart Pro and other devices such as a PC/Phone/Tablet. You'll need an FTP client installed on the second device.
 
-# Features
+## Features
   > File transfer
 
   > Debugging and troubleshooting
 
-# Activating
+## Activating
 
 Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
 
-# Logging in
+## Logging in
 Once you've activated your FTP server in Tweaks you'll now be able to connect using software such as Filezilla, CuteFTP, WinSCP, FireFTP. You'll also be able to use an SFTP client to transfer files securely if SSH is also enabled.
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
 
-# Authentication help
+## Authentication help
 
   > The default username will be `trimui`
 
   > The default password will be `trimui` 
 
 
-# Notes
+## Notes
 On some FTP clients you may need to alter settings or bin files will become damaged when they're transferred, filezilla for example may need to the below setting changing `(Transfer -> Transfer type -> Binary)`
 
 ![FZTT](https://github.com/OnionUI/Onion/assets/47260768/62d13812-883c-466d-954a-5ce00b8306f4)
 
 
-# Security
+## Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It is not recommended you use FTP on an insecure WIFI network that is open or public as traffic is unencrypted, for this reason we strongly recommend you toggle FTP off when you're on the move!
 
 
@@ -147,10 +147,10 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![banner SFTP](https://github.com/user-attachments/assets/db69e9ae-c1c2-4463-b248-40c989e23b92)
 
-# Overview
+## Overview
 The built-in HTTP fileserver will allow you to manage your files through a web browser on your phone, a PC or a tablet. Think of it as a website, hosted by your TrimUI Smart Pro.
 
-# Features
+## Features
 
 <img src="https://github.com/user-attachments/assets/95866233-b6e0-446d-92ea-e4051cb5799e" width="300">
 
@@ -162,10 +162,10 @@ The built-in HTTP fileserver will allow you to manage your files through a web b
 
 
 
-# Activating
+## Activating
 Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
 
-# Logging in
+## Logging in
 Once you've activated SFTPGo in System Tools you'll now be able to browse to the IP address of your device. The default port is 8080.
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
@@ -175,7 +175,7 @@ You can simply use "TSP" as target network address otheriwse you'll need the IP 
 Open up your favourite web browser and browse to  http://TSP:8080 !
 You can login with the default username of `admin` and password of `admin`
 
-# Security
+## Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It may not be advisable to use the fileserver on Public/Open WIFI!
 
 
@@ -185,11 +185,11 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![banner SMB](https://github.com/user-attachments/assets/c9bcdd82-c2a0-453c-a652-5879cd11ddb3)
 
-# Overview
+## Overview
 The Samba is a file sharing protocol that provides integrated sharing of files and directories between your TrimUI Smart Pro and your PC (Windows/Unix/Linux). It enables easy access, allowing you to share, access, and modify files as if they were stored locally on your PC. 
 
 
-# Features
+## Features
 
 > File transfer
 
@@ -199,7 +199,7 @@ The Samba is a file sharing protocol that provides integrated sharing of files a
 
 > Customisable share folders
 
-# Activating
+## Activating
 
 For easy use we recommend to use SMB without authentification:
 Go in `System Tools` -> `NETWORK` -> `SMB` -> `SMB Server - enable`
@@ -209,7 +209,7 @@ If you want a secure access to your network shares:
 Go in `System Tools` -> `NETWORK` -> `SMB` -> `SMB Server (secure) - enable`
 
 
-# Authentication help
+## Authentication help
 
 When `SMB Server (secure)` is enabled:
 
@@ -218,7 +218,7 @@ When `SMB Server (secure)` is enabled:
   > The default password will be `trimui` 
 
 
-# Usage
+## Usage
 Samba will provide you a streamlined method of transferring files across to your Miyoo Mini Plus. The folders you can access will be hosted by the device, and will be accessible through your file browser within Windows/Linux.
 
 Once you've enabled Samba within tweaks, it will instantly activate. 
@@ -248,7 +248,7 @@ To browse to your shared folders within windows:
 > The subfolders can also be mapped as network shares by right clicking on "This PC" or "My Computer" and clicking "Map network drive" - Bare in mind you will have the map to a share directory instead of the root; for example: `\\192.168.1.215\screenshots` - Give it a drive letter and it's ready!
 
 
-# Security
+## Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It is not recommended you use SMB on an insecure WIFI network that is open or public, for this reason we strongly recommend you toggle SMB off when you're on the move!
 
 
@@ -261,10 +261,10 @@ Although we've taken every precaution to offer as much security as possible, rem
 ![TelnetBanner](https://github.com/OnionUI/Onion/assets/47260768/62ee0d6c-1cce-43a4-976a-c8212850bf2f)
 
 
-# Overview
+## Overview
 Telnet provides a simple and unencrypted command line method to communicate with your TrimUI Smart Pro.
 
-# Features
+## Features
 
   > Command-Line Interface
 
@@ -272,13 +272,13 @@ Telnet provides a simple and unencrypted command line method to communicate with
 
   > Debugging and troubleshooting
 
-# Activating
+## Activating
 
 Go in `System Tools` -> `NETWORK` -> `SMB` -> `TELNET Server - enable`
 
 
 
-# Logging in
+## Logging in
 Once you've activated your telnet server in Tweaks you'll now be able to connect 
 
 On Windows without any client you can run a cmd and type `telnet TSP` however using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client will give better results.
@@ -286,13 +286,13 @@ On Windows without any client you can run a cmd and type `telnet TSP` however us
 If "TSP" doesn't work as target address, you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
 
-# Authentication help
+## Authentication help
 
   > The default username will be `root`
 
   > The default password will be `tina` 
 
-# Security
+## Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It is not recommended you use telnet on an insecure WIFI network that is open or public as traffic is unencrypted and transported in plain text, for this reason we strongly recommend you toggle telnet off when you're on the move!
 
 
