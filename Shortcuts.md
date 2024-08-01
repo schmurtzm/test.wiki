@@ -189,7 +189,7 @@
 # In-game
 
 <table align="center" width="100%">
-<tr><td colspan=3>                                                                                                                                                                                                                                           </td></tr>
+<tr><td colspan=3></td></tr>
 <thead>
 <tr>
 <th width="33%">Button combination</th>
@@ -208,7 +208,7 @@
 <p>&nbsp;</p>
 
 <table align="center" width="100%">
-<tr><td colspan=3>                                                                                                                                                                                                                                           </td></tr>
+<tr><td colspan=3></td></tr>
 <thead>
 <tr>
 <th width="33%">Column 1</th>
