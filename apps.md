@@ -1,8 +1,7 @@
 Here you will find applications and tools included in CrossMix-OS.
 
-# <h1 align="center">System Tools</h1>
-
 # System Tools
+<p align="center">System Tools</p>
 
 ![banner system tools](https://github.com/user-attachments/assets/a55a1991-9b24-4efe-b7e7-aeb85c93e14f)
 
@@ -53,7 +52,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 
 
-# <h1 align="center">SSH</h1>
+<h1 align="center">SSH</h1>
 
 
 ![SSHBanner](https://github.com/OnionUI/Onion/assets/47260768/903ea3ab-00fb-4c01-857a-ca5b5ae24f08)
@@ -103,7 +102,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-# <h1 align="center">FTP</h1>
+<h1 align="center">FTP</h1>
 
 ![banner FTP](https://github.com/user-attachments/assets/c026d6dd-7a3b-4cb0-937a-d362282b7bb7)
 
@@ -145,7 +144,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-# <h1 align="center">HTTP file server</h1>
+<h1 align="center">HTTP file server</h1>
 
 ![banner SFTP](https://github.com/user-attachments/assets/db69e9ae-c1c2-4463-b248-40c989e23b92)
 
@@ -183,7 +182,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-# <h1 align="center">SAMBA file server</h1>
+<h1 align="center">SAMBA file server</h1>
 
 ![banner SMB](https://github.com/user-attachments/assets/c9bcdd82-c2a0-453c-a652-5879cd11ddb3)
 
@@ -258,7 +257,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-# <h1 align="center">Telnet</h1>
+<h1 align="center">Telnet</h1>
 
 ![TelnetBanner](https://github.com/OnionUI/Onion/assets/47260768/62ee0d6c-1cce-43a4-976a-c8212850bf2f)
 
@@ -302,7 +301,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
-# <h1 align="center">Scraper</h1>
+<h1 align="center">Scraper</h1>
 
 ![banner scraper](https://github.com/user-attachments/assets/2d9a943d-aeac-4125-8acb-bc5e1244b77b)
 
@@ -425,8 +424,6 @@ To complete:
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-* [System Tools](#system-tools)
 
-* [System Tools](#system-tools-1)
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
