@@ -1,5 +1,3 @@
-![Apps](https://user-images.githubusercontent.com/98862735/178884500-8188e34c-b140-4c8e-83d1-44ec4c3b5112.png)
-
 Here you will find applications and tools included in CrossMix-OS.
 
 
