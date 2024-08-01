@@ -23,6 +23,28 @@ https://github.com/s0ckz/trimui-smart-pro-toolchain
 https://portmaster.games/docker.html#64-bit-arm
 
 
+## Steps to add a new emulator in CrossMix-OS
+
+- Add the core lib file (.so)
+- Add the  core info file (.info)
+- Create Emulators launcher
+- Create Rom folder
+- Create the Imgs folder
+- Create a core override (with max-ratio overlay)
+- Generate the overlays config files (/RetroArch/.retroarch/overlay/_overlays_generator.sh)
+- Add the corresponding overlays (i.e. RetroArch/.retroarch/overlay/DAPHNE_max-ratio.png)
+- Add Emu icons for each icon pack
+- check if the corresponding logo exists in Icons\Default\Logos (will be used for scraper emulator images and for folders images on free games)
+- Add backgrounds for each background pack
+- Update core_folders.csv with core config path (will be used to find "directory override" in subolfolders (FolderOverrideFinder.sh))
+- Update emulator database: SDCARD\System\usr\trimui\scripts\emulators_list.db (will be used to rename emu labels in System Tools)
+- run _assets\scripts\gitkeep_generator.ps1 (to keep empty folders in Github)
+- Document this new emulator in wiki (in table and in detailed description below)
+
+
+
+
+
 
 <h1 align="center">Content creators</h1>
 

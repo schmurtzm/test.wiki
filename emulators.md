@@ -833,7 +833,7 @@ Arcade emulators are integrated in CrossMix as follows:
 - Bios: None
 
 > **Notes**  
-> [N64 Game Compatibility List](https://docs.google.com/spreadsheets/d/19Q8hlohoAv1tmU7egPgluUMTvC9Bn1ypywFfA8kh9n4/edit?gid=0) by [2Bane](https://github.com/cizia64/CrossMix-OS/issues/62)] 
+> [N64 Game Compatibility List](https://docs.google.com/spreadsheets/d/19Q8hlohoAv1tmU7egPgluUMTvC9Bn1ypywFfA8kh9n4/edit?gid=0) by [2Bane](https://github.com/cizia64/CrossMix-OS/issues/62)
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
