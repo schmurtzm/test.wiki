@@ -27,16 +27,16 @@
 ## TrimUI Smart Pro toolchains
 
 **Official TrimUI Toolchain:**
-https://github.com/trimui/toolchain_sdk_smartpro/releases
+- https://github.com/trimui/toolchain_sdk_smartpro/releases
 
 **Shaun (minUI) Toolchain:**
-https://github.com/shauninman/union-tg5040-toolchain
+- https://github.com/shauninman/union-tg5040-toolchain
 
 **s0ckz toolchain:**
-https://github.com/s0ckz/trimui-smart-pro-toolchain
+- https://github.com/s0ckz/trimui-smart-pro-toolchain
 
 **PortMaster toolchain:**
-https://portmaster.games/docker.html#64-bit-arm
+- https://portmaster.games/docker.html#64-bit-arm
 
 
 ## Steps to add a new emulator in CrossMix-OS
@@ -88,7 +88,7 @@ A Theme Pack is a selection of:
 - an emulabels: choose if you want to display Emulators labels or not (option not available currently)
 
 
-How to create a new Theme Pack:
+### How to create a new Theme Pack:
 
 Theme Packs are very easy to create: just create a new .sh file into `SDCARD/Apps/SystemTools/Menu/THEME##THEME PACK SELECTOR/` with the variables mentioned below.
 
