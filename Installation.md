@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 
----
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 # Remarks about the required firmware
 
@@ -24,7 +24,8 @@ Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the
 
 Prepare your SD card to receive CrossMix-OS:
 
----
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
 ## Formatting an SD card in FAT 32
 
 ### Windows
@@ -69,7 +70,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 ![image](https://github.com/OnionUI/Onion/assets/13628128/38c1eb17-3cfb-40ce-86a9-9f4a59b8f054)
 ![image](https://github.com/OnionUI/Onion/assets/13628128/8a82f6b8-ebaa-4cd7-89ca-76e71542a8ca)
 
----
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## CrossMix installation
 
@@ -79,6 +80,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 - Copy your own ROMs into the `Roms` folder (or copy the `Roms` folder from stock SD card, rom path changes : PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO)
 - Insert your SD card into your TrimUI Smart Pro and boot the console.
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 # **To update from a previous CrossMix Version**
 - Run chkdsk/fsck on your SD card first (as there are many bad SD cards, it's always a good idea to check for errors) (use a genuine, name-brand SD card and not the stock one sold with your console)
@@ -105,6 +107,9 @@ The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied fr
 
 After an update, it is recommended to keep this "_Updates" folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete this "_update" directory to free up storage space on your SD card.
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
 # **To migrate from an another OS version (Stock/Tomato)**
 
 You can't just override the files to have a good result. Do not use the stock SD card (otherwise you'll have corruption of filesystem very often and loosing files). 
@@ -128,7 +133,7 @@ For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into 
 
 
 
---------------------------------------------------------------------------------
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 
