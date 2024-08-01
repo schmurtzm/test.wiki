@@ -99,12 +99,11 @@
 # In-game
 
 <table align="center">
-<tr><td colspan=3><hr/></td></tr>
+<tr><td colspan=2><hr/></td></tr>
 <thead>
 <tr>
 <th>Button combination</th>
 <th>Action</th>
-<th><em>Active...</em></th>
 </tr>
 </thead>
 <tr>
