@@ -56,12 +56,12 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 ![SSHBanner](https://github.com/OnionUI/Onion/assets/47260768/903ea3ab-00fb-4c01-857a-ca5b5ae24f08)
 
-# Overview
+### Overview
 SSH provides a secure command line method to communicate with your TrimUI Smart Pro.
 
 SFTP provides a secure file transfer method
 
-# Features
+### Features
 
   > Virtual password auth. 
 
@@ -73,7 +73,7 @@ SFTP provides a secure file transfer method
 
   > Encrypted
 
-# Activating
+## Activating
 
 By default SSH is enabled on CrossMix-OS. 
 
@@ -145,7 +145,6 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 <h1 align="center">HTTP file server</h1>
 
-![image](https://github.com/user-attachments/assets/a67afb1a-da23-4f8b-a232-575631d3bdfd)
 ![banner SFTP](https://github.com/user-attachments/assets/db69e9ae-c1c2-4463-b248-40c989e23b92)
 
 # Overview
