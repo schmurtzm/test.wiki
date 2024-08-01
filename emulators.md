@@ -93,6 +93,66 @@ Sony | Playstation minis<br><img src="https://raw.githubusercontent.com/cizia64/
 Sony | PSP<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSP.png" width="60"> | `PSP` | video | <details><summary>ext. list</summary> `img,pbp,bin,iso,cue,cso`</details> | None
 Watara | Watara Supervision<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUPERVISION.png" width="60"> | `SUPERVISION` | video | <details><summary>ext. list</summary> `sv,bin`</details> | None
 
+## Arcade
+
+Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
+-- | -- | -- | -- | -- | --
+Arcade | Atomiswave<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATOMISWAVE.png" width="60"> | `ATOMISWAVE` | video | <details><summary>ext. list</summary> `chd`</details> | None
+Sega | Out Run<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CANNONBALL.png" width="60"> | `CANNONBALL` | video | <details><summary>ext. list</summary> `game,88`</details> | None
+Capcom | Capcom Play System<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS1.png" width="60"> | `CPS1` | video | <details><summary>ext. list</summary> `chd`</details> | None
+Capcom | Capcom Play System 2<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS2.png" width="60"> | `CPS2` | video | <details><summary>ext. list</summary> `chd`</details> | None
+Capcom | Capcom Play System 3<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS3.png" width="60"> | `CPS3` | video | <details><summary>ext. list</summary> `ccd,chd,img,sub`</details> | None
+SNK | Neo-Geo MVS<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FBNEO.png" width="60"> | `FBNEO` | video | <details><summary>ext. list</summary> `chd`</details> | None
+SEGA | Naomi<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NAOMI.png" width="60"> | `NAOMI` | video | <details><summary>ext. list</summary> `chd,bin,gdi,raw`</details> | None
+IGS | IGS<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PGM.png" width="60"> | `PGM` | video | <details><summary>ext. list</summary> `chd`</details> | None
+Arcade | MAME<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME.png" width="60"> | `MAME` | video | <details><summary>ext. list</summary> ``</details> | None
+Arcade | ARC. MAME<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2003PLUS.png" width="60"> | `MAME2003PLUS` | video | <details><summary>ext. list</summary> `.zip`</details> | <details><summary>Bios list</summary> pgm.zip (for PGM games only like Knights of Valour and DoDonPachi)</details>
+Arcade | MAME2010<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2010.png" width="60"> | `MAME2010` | video | <details><summary>ext. list</summary> ``</details> | None
+Arcade | Daphne<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DAPHNE.png" width="60"> | `DAPHNE` | video | <details><summary>ext. list</summary> `daphne(m2v|ogg)`</details> | None
+
+
+
+## Ports
+
+Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
+-- | -- | -- | -- | -- | --
+Themaister | Dinothawr<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DINOTHAWR.png" width="60"> | `DINOTHAWR` | video | <details><summary>ext. list</summary> `game`</details> | None
+id Software | DOOM<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DOOM.png" width="60"> | `DOOM` | video | <details><summary>ext. list</summary> ``</details> | None
+Delphine Software | Flashback<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FLASHBACK.png" width="60"> | `FLASHBACK` | video | <details><summary>ext. list</summary> `map,aba,seq,lev`</details> | None
+ID Software | Quake<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TYRQUAKE.png" width="60"> | `TYRQUAKE` | video | <details><summary>ext. list</summary> ``</details> | None
+Core Design | Rick Dangerous<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/XRICK.png" width="60"> | `XRICK` | video | <details><summary>ext. list</summary> ``</details> | None
+Daisuke "Pixel" Amaya | Cave Story<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CAVESTORY.png" width="60"> | `CAVESTORY` | video | <details><summary>ext. list</summary> `exe`</details> | None
+
+
+## Virtual Machines
+
+Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
+-- | -- | -- | -- | -- | --
+Virtual | ChaiLove<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CHAILOVE.png" width="60"> | `CHAILOVE` | video | <details><summary>ext. list</summary> `chailove, chai`</details> | None
+Virtual | EasyRPG<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/EASYRPG.png" width="60"> | `EASYRPG` | video | <details><summary>ext. list</summary> `ini`</details> | None
+Virtual | LowRes NX<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LOWRESNX.png" width="60"> | `LOWRESNX` | video | <details><summary>ext. list</summary> `nx`</details> | None
+Virtual | Lutro<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LUTRO.png" width="60"> | `LUTRO` | video | <details><summary>ext. list</summary> `lutro, lua`</details> | None
+Virtual | OpenBOR<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/OPENBOR.png" width="60"> | `OPENBOR` | video | <details><summary>ext. list</summary> `pak`</details> | None
+Virtual | Pico-8<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PICO.png" width="60"> | `PICO` | video | <details><summary>ext. list</summary> `p8, png`</details> | None
+Virtual | ScummVM<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SCUMMVM.png" width="60"> | `SCUMMVM` | video | <details><summary>ext. list</summary> `svm, scummvm(scummvm), residualvm(residualvm)`</details> | <details><summary>Bios infos</summary>scummvm folder (included in CrossMix)</details>
+Virtual | TIC-80<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TIC.png" width="60"> | `TIC` | video | <details><summary>ext. list</summary> `tic`</details> | None
+
+
+
+
+## Accessories
+
+Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
+-- | -- | -- | -- | -- | --
+Nintendo | Super Game Boy<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SGB.png" width="60"> | `SGB` | video | <details><summary>ext. list</summary> ``</details> | <details><summary>Bios infos</summary> `sgb_bios.bin`</details>
+Bandai | Sufami Turbo<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUFAMI.png" width="60"> | `SUFAMI` | video | <details><summary>ext. list</summary> `sfc, st, smc`</details> | <details><summary>Bios infos</summary> `STBIOS.bin`</details>
+
+
+
+
+--------------------------
+
+
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
