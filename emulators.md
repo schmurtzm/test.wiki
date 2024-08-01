@@ -2,7 +2,7 @@
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-## Computers
+<h1 align="center">Computers</h1>
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
@@ -32,11 +32,7 @@ Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/c
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-## Consoles
-
-![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
-
-<h1 align="center">Arcade Systems</h1>
+<h1 align="center">Consoles</h1>
 
 ![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
 
@@ -78,7 +74,7 @@ Sony | [Playstation](#Playstation)<br><img src="https://raw.githubusercontent.co
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-## Handhelds
+<h1 align="center">Handhelds</h1>
 
 ![Handhelds](https://user-images.githubusercontent.com/98862735/177056405-7ccd6fb5-0a49-4ec8-b8da-5dcb280c17f4.png)
 
@@ -105,7 +101,7 @@ Watara | [Watara Supervision](#Watara-Supervision)<br><img src="https://raw.gith
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-## Arcade
+<h1 align="center">Arcade</h1>
 
 ![Arcade](https://user-images.githubusercontent.com/98862735/177056379-3680d239-5ee7-4db7-b15d-ea484dcbf93e.png)
 
@@ -126,7 +122,7 @@ Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia6
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-## Ports
+<h1 align="center">Ports</h1>
 
 ![Ports](https://user-images.githubusercontent.com/98862735/177056415-02a5f05e-7e95-4184-900a-c0e7945d9207.png)
 
@@ -141,7 +137,7 @@ Daisuke "Pixel" Amaya | [Cave Story](#Cave-Story)<br><img src="https://raw.githu
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-## Virtual Machines
+<h1 align="center">Virtual Machines</h1>
 
 ![Miscellaneous](https://user-images.githubusercontent.com/98862735/188297284-06920728-6a26-414f-832c-2a8f196576e4.png)
 
@@ -159,7 +155,7 @@ Virtual | [TIC-80](#TIC-80)<br><img src="https://raw.githubusercontent.com/cizia
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
-## Accessories
+<h1 align="center">Accessories</h1>
 
 ![ADD-ONS-PERIPHERALS](https://user-images.githubusercontent.com/98862735/188319678-b0e38782-ecff-4ac0-b9e8-3ed025c59d1d.png)
 
