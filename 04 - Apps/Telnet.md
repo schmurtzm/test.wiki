@@ -3,7 +3,7 @@
 
 
 # Overview
-Telnet provides an unencrypted command line method to communicate with your Miyoo Mini+.
+Telnet provides an unencrypted command line method to communicate with your TrimUI Smart Pro.
 
 # Features
 ![telnethello](https://github.com/OnionUI/Onion/assets/47260768/64e1bf60-3670-4e84-b0f8-89f3575cc378)
