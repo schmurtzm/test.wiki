@@ -62,19 +62,27 @@
 ## 🔧 [Advanced](./Advanced)
 
 - <details><summary>Advanced USers</summary>
-  * [System Tools](apps#system-tools)
-  * [SSH](apps#ssh)
-  * [FTP](apps#ftp)
+
+    * [System Tools](apps#system-tools)
+    * [SSH](apps#ssh)
+    * [FTP](apps#ftp)
+
   </details>
+
 - <details><summary>Devs</summary>
-  * [System Tools](apps#system-tools)
-  * [SSH](apps#ssh)
-  * [FTP](apps#ftp)
+
+    * [System Tools](apps#system-tools)
+    * [SSH](apps#ssh)
+    * [FTP](apps#ftp)
+
   </details>
+
 - <details><summary>Content creators</summary>
-  * [System Tools](apps#system-tools)
-  * [SSH](apps#ssh)
-  * [FTP](apps#ftp)
+
+    * [System Tools](apps#system-tools)
+    * [SSH](apps#ssh)
+    * [FTP](apps#ftp) 
+    
   </details>
 
 
