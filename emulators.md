@@ -333,7 +333,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 >
 > Check out the [MAME overview video](https://www.youtube.com/watch?v=-0riylHkJis) by *RetroBreeze*.
 
-<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
 
@@ -1467,9 +1467,9 @@ button in the bottom left corner of the play window and choose â€˜save link asâ€
 - Rom Folder: `SCUMMVM`
 - Extensions: `.scummvm`
 
-> **Notes**
+
 > How to use ScummVM on CrossMix-OS :
-> --------------------------------------------
+> -----------------------------------
 > - Add each game in a separate directory under "Roms/SCUMMVM/GAMES" (the name of the directory will be the name of the game in MainUI)
 > - Go in emulators list, press Menu button and select "Edit"
 > - Select ScummVM emulator in the checklist
