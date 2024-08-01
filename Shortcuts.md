@@ -106,48 +106,49 @@
 <tr>
 <td><kbd>MENU</kbd> + <kbd>POWER</kbd></td>
 <td>Take screenshot</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><b>MM:</b> <kbd>SELECT</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd><br/><b>MMP:</b> <kbd>MENU</kbd> + <kbd>VOL</kbd></td>
 <td>Adjust brightness</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><kbd>START</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd></td>
 <td>Adjust volume boost</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><kbd>START</kbd> + <kbd>L2</kbd> + <kbd>R2</kbd></td>
 <td>Reset volume boost</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><b>MMP:</b> <kbd>VOL+</kbd> + <kbd>VOL-</kbd></td>
 <td>Toggle mute</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><kbd>POWER</kbd></td>
 <td>Sleep mode</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><kbd>POWER</kbd> <sup>hold</sup></td>
 <td>Save and turn off</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><kbd>POWER</kbd> <sup>hold 5s</sup></td>
 <td>Force shutdown</td>
-<td><em>Always</em></td>
+
 </tr>
 <tr>
 <td><b>MMP:</b> <kbd>POWER</kbd> <sup>hold 10s</sup></td>
 <td>Cut off power (on regular MM you need to disconnect the battery)</td>
-<td><em>Always</em></td>
+
 </tr>
+<tr><td colspan=2>                                                                                                                                                                                                </td></tr>
 </tbody>
 </table>
 
