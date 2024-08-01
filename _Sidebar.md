@@ -91,28 +91,3 @@
 </details>
 
 
-
-
-<details><summary>test</summary>
-
-  * [Windows](./Installation#Windows)
-  * [Mac-OS](./Installation#mac-os)
-
-</details>
-
-<details><summary>Installation</summary>
-
-  * [Windows](./Installation#Windows)
-  * [Mac-OS](./Installation#mac-os)
-
-</details>
-
-
-
-<details><summary>Emulators</summary>
-
-  * [Windows](./Installation#Windows)
-  * [Mac-OS](./Installation#mac-os)
-
-</details>
-
