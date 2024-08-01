@@ -14,7 +14,6 @@ SSH provides a secure command line method to communicate with your TrimUI Smart 
 SFTP provides a secure file transfer method
 
 # Features
-![SSHhello](https://github.com/OnionUI/Onion/assets/47260768/64e1bf60-3670-4e84-b0f8-89f3575cc378)
 
   > Virtual password auth. 
 
@@ -36,7 +35,7 @@ Go in `System Tools` -> `NETWORK` -> `SSH` -> `SSH - enable`
 
 
 # Logging in
-Once you've activated your SSH server in Tweaks you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md)] client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
+Once you've activated your SSH server in Tweaks you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
 
@@ -73,7 +72,7 @@ Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
 # Logging in
 Once you've activated your FTP server in Tweaks you'll now be able to connect using software such as Filezilla, CuteFTP, WinSCP, FireFTP. You'll also be able to use an SFTP client to transfer files securely if SSH is also enabled.
 
-You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
+You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
 
 # Authentication help
@@ -121,7 +120,7 @@ Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
 # Logging in
 Once you've activated SFTPGo in System Tools you'll now be able to browse to the IP address of your device. The default port is 8080.
 
-You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
+You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
 
 
@@ -208,6 +207,49 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 
 -------------------------------------------------------------------------------------------------
+<h1 align="center">Telnet</h1>
+
+![TelnetBanner](https://github.com/OnionUI/Onion/assets/47260768/62ee0d6c-1cce-43a4-976a-c8212850bf2f)
+
+
+# Overview
+Telnet provides a simple and unencrypted command line method to communicate with your TrimUI Smart Pro.
+
+# Features
+
+  > Command-Line Interface
+
+  > Scripting and automation
+
+  > Debugging and troubleshooting
+
+# Activating
+
+Go in `System Tools` -> `NETWORK` -> `SMB` -> `TELNET Server - enable`
+
+
+
+# Logging in
+Once you've activated your telnet server in Tweaks you'll now be able to connect 
+
+On Windows without any client you can run a cmd and type `telnet TSP` however using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client will give better results.
+
+If "TSP" doesn't work as target address, you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
+
+
+# Authentication help
+
+  > The default username will be `root`
+
+  > The default password will be `tina` 
+
+# Security
+Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It is not recommended you use telnet on an insecure WIFI network that is open or public as traffic is unencrypted and transported in plain text, for this reason we strongly recommend you toggle telnet off when you're on the move!
+
+
+
+-------------------------------------------------------------------------------------------------
+
 
 <h1 align="center">Scraper</h1>
 
