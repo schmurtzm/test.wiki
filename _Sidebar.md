@@ -18,7 +18,7 @@
 
 ## 🎮 [Apps](./apps)
 
-* <details><summary>Apps list</summary>
+* <details><summary>App list</summary>
 
     * [System Tools](apps#system-tools)
     * [SSH](apps#ssh)
