@@ -160,8 +160,10 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 -------------------------------------------------------------------------------------------------
 
+<h1 align="center">Scraper</h1>
 
-# Scraper
+![image](https://github.com/user-attachments/assets/74a4ae70-34da-4ca9-8ab3-38b7a745961c)
+
 
 A missing illustration in your game list? CrossMix Scraper can solve that!
 
