@@ -3,10 +3,15 @@
 ![All Systems](https://user-images.githubusercontent.com/98862735/177056342-dbdd3c7f-30de-4669-945a-d5e5d330b7ab.png)
 
 
+![image](https://github.com/user-attachments/assets/35cdd88b-10c7-4b03-b8ac-141518979ea9)
+
+
+
+## Computers
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
-Amstrad | [Amiga](#CPC))<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPC.png" width="60"> | `CPC` | video | <details><summary>ext. list</summary> `bin,cpr,dsk,cpc`</details> | None
+Amstrad | [Amiga](#CPC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPC.png" width="60"> | `CPC` | video | <details><summary>ext. list</summary> `bin,cpr,dsk,cpc`</details> | None
 Apple | [Mac OS](#Mac-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VMAC.png" width="60"> | `VMAC` | video | <details><summary>ext. list</summary> `img,rom`</details> | None
 Atari | [8bit](#Atari-8bit)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI800.png" width="60"> | `ATARI800` | video | <details><summary>ext. list</summary> `a52,asm,atr,atr.gz,atx,bas,bin, car,cas,com,dcm,rom,xex,xfd, xfd.gz,zip`</details> | <details><summary>Bios list</summary> ATARIOSA.ROM<br>ATARIOSB.ROM<br>ATARIBAS.ROM</details>
 Atari | [ST](#Atari-ST)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARIST.png" width="60"> | `ATARIST` | video | <details><summary>ext. list</summary> `st,stx,ipf,ctr,img,raw,rom, msa,dim`</details> | <details><summary>Bios list</summary> tos.img</details>
