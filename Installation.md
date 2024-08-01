@@ -1,5 +1,6 @@
 
 ![banner CrossMix](https://github.com/user-attachments/assets/a096881e-ae76-45f1-a7ea-39dab07d6422)
+![banner CrossMix](https://github.com/user-attachments/assets/00ecd69a-c928-4109-9f4f-873afcd2d8e4)
 
 <p>&nbsp;</p>
 
