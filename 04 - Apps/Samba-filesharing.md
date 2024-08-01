@@ -3,10 +3,8 @@ DRAFT
 
 
 # Overview
-The Samba is a file sharing protocol that provides integrated sharing of files and directories between your Miyoo Mini plus and your PC (Windows/Unix/Linux). It enables easy access, allowing you to share, access, and modify files as if they were stored locally on your PC. 
+The Samba is a file sharing protocol that provides integrated sharing of files and directories between your TrimUI Smart Pro and your PC (Windows/Unix/Linux). It enables easy access, allowing you to share, access, and modify files as if they were stored locally on your PC. 
 
-
-If the folder you try to access does not exist locally on the device you will get an error.
 
 # Features
 
@@ -19,14 +17,23 @@ If the folder you try to access does not exist locally on the device you will ge
 > Customisable share folders
 
 # Activating
-You'll find it in Tweaks -> Network -> Samba 
 
-<img src="https://github.com/OnionUI/Onion/assets/6023076/5ddbac5b-127d-44ea-8409-d3b931c8b1ca" width="400" height="300">
+For easy use we recommend to use SMB without authentification:
+Go in `System Tools` -> `NETWORK` -> `SMB` -> `SMB Server - enable`
+> It is not recommended you let SMB without password enabled on an insecure WIFI network that is open or public.
+
+If you want a secure access to your network shares:
+Go in `System Tools` -> `NETWORK` -> `SMB` -> `SMB Server (secure) - enable`
 
 
-Make a note of the IP address at the top here, you'll need it for the next steps!
+# Authentication help
 
-> The default username and password is currently onion:onion
+When `SMB Server (secure)` is enabled:
+
+  > The default username will be `root`
+
+  > The default password will be `trimui` 
+
 
 # Usage
 Samba will provide you a streamlined method of transferring files across to your Miyoo Mini Plus. The folders you can access will be hosted by the device, and will be accessible through your file browser within Windows/Linux.
@@ -57,24 +64,9 @@ To browse to your shared folders within windows:
 
 > The subfolders can also be mapped as network shares by right clicking on "This PC" or "My Computer" and clicking "Map network drive" - Bare in mind you will have the map to a share directory instead of the root; for example: `\\192.168.1.215\screenshots` - Give it a drive letter and it's ready!
 
-# Share control
-
-We've made controlling shares as easy as possible; from the "Samba: Network file share..." menu item, press A. You'll now be met with a list of shares, these can be instantly toggled on or off.
-
-![image](https://github.com/OnionUI/Onion/assets/47260768/1cf85fc9-1583-4c1f-bce6-b441645e1cde)
-
-# Adding more shares (or removing them!)
-It's your Onion.. So let's get you setup with more (or less!) shares. We'll need to edit a file called smb.conf which is found in `/mnt/SDCARD/.tmp_update/config/smb.conf`. 
-
-As always, there's many ways to access this file. You can use [FTP](https://github.com/OnionUI/Onion/wiki/FTP)/[HTTP](https://github.com/OnionUI/Onion/wiki/HTTP-fileserver) or pull out the SD card and do it the manual way. 
-
-To add a share folder, just make a copy of and existing entry and modify the path/name, restart Samba in tweaks and you're ready to go - it'll automatically appear in your Samba menu in tweaks and be ready to access.
 
 # Security
-
-> Samba offers auth at a unix user level. The current username and password is onion:onion
-
-> You'll see there's a share in `smb.conf` called "__sdcard"; this should be left disabled unless you're absolutely sure you want to share the whole SD folder structure.
+Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It is not recommended you use SMB on an insecure WIFI network that is open or public, for this reason we strongly recommend you toggle SMB off when you're on the move!
 
 
 
