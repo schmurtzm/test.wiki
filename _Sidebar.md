@@ -52,7 +52,7 @@
 
 ## ❔ [FAQ](./faq)
 
-## ⌨️ [Shortcuts](./shoortcuts)
+## ⌨️ [Shortcuts](./shortcuts)
 
 ## 🔧 [Advanced](./Advanced)
 
