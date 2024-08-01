@@ -7,6 +7,24 @@
 ![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
 
 
+## Creating a TrimUI "Best" collection
+
+MainUI offers the possibility to create a kind of collections of games called "Best".
+
+CrossMix includes "Best Demo Collection" which is a perfect example to create your own multisystem Best collection. 
+
+It includes an universal script which will find the right emulator depending the sub-folder where is located the rom.
+
+This universal script also supports rom shortcuts: you can create a simple text file containing a target rom path. [VB Racing](https://github.com/cizia64/CrossMix-OS/blob/main/Best/Free%20Games%20Collection/Roms/VB/VB%20Racing%20-%20shortcut%20example.txt)] in "Best Demo Collection" is a good illustration.
+
+You can easily use the "Best Demo Collection" folder as template to create your own collection:
+- Duplicate the `SDCARD/Best/Free Games Collection` folder and rename it (in this example we'll take "My Best Games")
+- Edit the label in `SDCARD/Best/My Best Games/config.json` with "My Best Games"
+- Put your Roms in `SDCARD/Best/My Best Games/Roms/[SYSTEM]` where `SYSTEM` is the same name as the official rom folder corresponding to this rom. (for SNES for example it will be `SFC`). It's key sensitive and the folder name will be use to determin which emulator should be used.
+- If you don't want to duplicate existing roms from your Roms folder then you can use shortcuts as mentioned above.
+- Restart your device or MainUI
+
+
 
 ## Converting CD games to CHD
 
@@ -84,7 +102,7 @@ Here you'll find a description of the different fonts used in the `config.json` 
 - The bmp file must be in 24 bit depth to avoid bootlogo corruption
 - Run the "BootLogo" application.
 
-Example of .bmp file in 24 bit depth when saved with paint.net:
+> Example of .bmp file in 24 bit depth when saved with paint.net:
 
 <a href="https://github.com/user-attachments/assets/a4c8e0d9-5c6b-4f34-a16f-9fcf10e0104d" target="_blank">
   <img src="https://github.com/user-attachments/assets/a4c8e0d9-5c6b-4f34-a16f-9fcf10e0104d" width="350">
