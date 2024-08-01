@@ -186,17 +186,16 @@
 
 <table align="center" width="100%">
 <tr><td colspan=2>                                                                                                                                   </td></tr>
+<tr>
+<td><kbd>L2</kbd> / <kbd>R2</kbd></td>
+<td>Change color palette</td>
+</tr>
 <thead>
 <tr>
 <th width="33%">Button combination</th>
 <th width="33%">Action</th>
 </tr>
 </thead>
-<tr>
-<td><kbd>L2</kbd> / <kbd>R2</kbd></td>
-<td>Change color palette</td>
-</tr>
-</tbody>
 </table>
 
 <p>&nbsp;</p>
