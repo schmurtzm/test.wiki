@@ -14,10 +14,6 @@
   * [Migrate from another OS](./Installation#Windows)
 
 
-## ⌨️ [Shortcuts](./shoortcuts)
-  
-
-
 ## 🎮 [Emulators](./emulators)
 
 <details><summary>Emu list</summary>
@@ -56,6 +52,7 @@
 
 ## ❔ [FAQ](./faq)
 
+## ⌨️ [Shortcuts](./shoortcuts)
 
 ## 🔧 [Advanced](./Advanced)
 
