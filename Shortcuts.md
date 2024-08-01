@@ -76,7 +76,6 @@
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>L</kbd></td>
         <td>Toggle rewind (if available)</td>
-
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>R</kbd></td>
@@ -89,37 +88,30 @@
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>L2</kbd></td>
         <td>Load state</td>
-
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>R2</kbd></td>
         <td>Save state</td>
-
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd></td>
         <td>Select save slot</td>
-
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
         <td>Toggle FPS (Frame per second) display</td>
-
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>UP</kbd></td>
         <td>Triggers a Retroarch screenshot</td>
-
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
         <td>Toggle FPS display</td>
-
     </tr>
     <tr>
         <td colspan=2>
                                                                                                                                                                                                   
         </td>
     </tr>
-    </tbody>
 </table>
