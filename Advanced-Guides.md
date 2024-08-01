@@ -1,12 +1,23 @@
-![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
-
 
 
 
 <h1 align="center">Advanced USers</h1>
+![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
 
+
+
+## Converting CD games to CHD
+
+
+1. Extract [chdman 0.251](https://github.com/anzz1/DotUI-X/files/11522389/chdman.zip) anywhere.
+2. Put your CUE/BIN images to the "chdman" folder.
+3. Click on "cue2chd" and wait for it to finish.
+4. Copy the resulting .chd files to the rom folder.
+
+<p>&nbsp;</p>
 
 <h1 align="center">Devs</h1>
+
 ![development](https://user-images.githubusercontent.com/7110113/184558441-dc2783c1-0447-489d-9bde-b99d63b6d4b7.png)
 
 ## TrimUI Smart Pro toolchains
@@ -130,12 +141,3 @@ emulabels="No names"
 
 <p>&nbsp;</p>
 
-## Converting CD games to CHD
-
-
-1. Extract [chdman 0.251](https://github.com/anzz1/DotUI-X/files/11522389/chdman.zip) anywhere.
-2. Put your CUE/BIN images to the "chdman" folder.
-3. Click on "cue2chd" and wait for it to finish.
-4. Copy the resulting .chd files to the rom folder.
-
-<p>&nbsp;</p>
