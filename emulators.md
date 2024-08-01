@@ -205,8 +205,8 @@ Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubuserconten
 
 
 [Arcade Systems](#arcade-systems)
-<p>&nbsp;</p>•&nbsp; [Consoles and PC Systems](#consoles-and-pc-systems)
-<p>&nbsp;</p>•&nbsp; [Handheld Systems](#handheld-systems)
+• [Consoles and PC Systems](#consoles-and-pc-systems)
+• [Handheld Systems](#handheld-systems)
 <p>&nbsp;</p>•&nbsp; [Add-ons and Peripherals](#add-ons-and-peripherals)
 <p>&nbsp;</p>•&nbsp; [Miscellaneous](#miscellaneous)
 <p>&nbsp;</p>•&nbsp; [Rom Folders - Quick Reference](#rom-folders---quick-reference)
