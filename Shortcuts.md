@@ -11,7 +11,6 @@
 <tr>
 <th>Button combination</th>
 <th>Action</th>
-<th><em>Active...</em></th>
 </tr>
 </thead>
 <tbody>
