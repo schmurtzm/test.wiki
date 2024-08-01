@@ -51,7 +51,7 @@ You can simply use "TSP" as target network address otheriwse you'll need the IP 
 # Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. SSH/SFTP is the most secure of the services Onion offers to communicate with your device but it is not advisable to leave SSH enabled while using public/open WIFI unless you're activley using it. 
 
-------------------------------------------------------------------------------------------
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 <h1 align="center">FTP</h1>
 
@@ -93,7 +93,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 
 
--------------------------------------------------------------------------------------------------
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 <h1 align="center">HTTP file server</h1>
 
@@ -103,7 +103,6 @@ Although we've taken every precaution to offer as much security as possible, rem
 The built-in HTTP fileserver will allow you to manage your files through a web browser on your phone, a PC or a tablet. Think of it as a website, hosted by your TrimUI Smart Pro.
 
 # Features
-![image](https://github.com/user-attachments/assets/95866233-b6e0-446d-92ea-e4051cb5799e)
 
 <img src="https://github.com/user-attachments/assets/95866233-b6e0-446d-92ea-e4051cb5799e" width="300">
 
@@ -132,7 +131,7 @@ You can login with the default username of `admin` and password of `admin`
 Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It may not be advisable to use the fileserver on Public/Open WIFI!
 
 
--------------------------------------------------------------------------------------------------
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 <h1 align="center">SAMBA file server</h1>
 
@@ -207,7 +206,8 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 
 
--------------------------------------------------------------------------------------------------
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
 <h1 align="center">Telnet</h1>
 
 ![TelnetBanner](https://github.com/OnionUI/Onion/assets/47260768/62ee0d6c-1cce-43a4-976a-c8212850bf2f)
@@ -249,7 +249,7 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 
 
--------------------------------------------------------------------------------------------------
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 <h1 align="center">Scraper</h1>
@@ -341,7 +341,8 @@ For example:
 
 
 
---------------------------------------------------------------------------------
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 ## Better Wifi Tools for MMP
