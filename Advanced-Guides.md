@@ -7,6 +7,7 @@
 
 
 <h1 align="center">Devs</h1>
+![development](https://user-images.githubusercontent.com/7110113/184558441-dc2783c1-0447-489d-9bde-b99d63b6d4b7.png)
 
 ## TrimUI Smart Pro toolchains
 
@@ -39,7 +40,7 @@ https://portmaster.games/docker.html#64-bit-arm
 - Update core_folders.csv with core config path (will be used to find "directory override" in subolfolders (FolderOverrideFinder.sh))
 - Update emulator database: SDCARD\System\usr\trimui\scripts\emulators_list.db (will be used to rename emu labels in System Tools)
 - run _assets\scripts\gitkeep_generator.ps1 (to keep empty folders in Github)
-- Document this new emulator in wiki (in table and in detailed description below)
+- Document this new emulator in wiki emulators section (in table and in detailed description below)
 
 
 
@@ -131,6 +132,10 @@ emulabels="No names"
 
 ## Converting CD games to CHD
 
-[Read here](chdman)
+
+1. Extract [chdman 0.251](https://github.com/anzz1/DotUI-X/files/11522389/chdman.zip) anywhere.
+2. Put your CUE/BIN images to the "chdman" folder.
+3. Click on "cue2chd" and wait for it to finish.
+4. Copy the resulting .chd files to the rom folder.
 
 <p>&nbsp;</p>
