@@ -1,4 +1,4 @@
-## 🏠[Home](./Installatio)
+## 🏠[Home](./Home)
 
 
 ## 🛠️ [Installation](./Installation)
