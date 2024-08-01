@@ -1,4 +1,4 @@
-# From MainUI
+## From MainUI
 
 
 <table align="center">
@@ -30,7 +30,7 @@
     </tbody>
 </table>
 
-# General Controls
+## General Controls
 
 
 <table align="center">
@@ -54,7 +54,7 @@
     </tbody>
 </table>
 
-# In-game
+## In-game
 
 <table align="center">
     <tr>
