@@ -124,6 +124,8 @@ Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia6
 
 ## Ports
 
+![Ports](https://user-images.githubusercontent.com/98862735/177056415-02a5f05e-7e95-4184-900a-c0e7945d9207.png)
+
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
 Themaister | [Dinothawr](#Dinothawr)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DINOTHAWR.png" width="60"> | `DINOTHAWR` | video | <details><summary>ext. list</summary> `game`</details> | None
