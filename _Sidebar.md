@@ -38,7 +38,7 @@
 
 </details>
 
-## 🎮 [FAQ](./faq)
+## ❔ [FAQ](./faq)
 
 <details><summary>test</summary>
 
