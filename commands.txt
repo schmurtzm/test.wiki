@@ -24,7 +24,7 @@ git add .
 git commit -m "new files"
 git push
 
-git add . & git commit -m "new files"
+git add . & git commit -m "new files" & git push
 git push
 
 git add .
@@ -85,3 +85,5 @@ doskey /history > commands.txt
 
 
 java -jar ..\gollum.war -S gollum C:\Temp\wiki
+
+git add . & git commit -m "new files" & git push
