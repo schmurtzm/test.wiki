@@ -97,12 +97,6 @@
 
 <table align="center">
 <tr><td colspan=2><hr/></td></tr>
-<thead>
-<tr>
-<th>Button combination</th>
-<th>Action</th>
-</tr>
-</thead>
 <tr>
 <td><kbd>MENU</kbd> + <kbd>POWER</kbd></td>
 <td>Take screenshot</td>
