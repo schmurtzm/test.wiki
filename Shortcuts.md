@@ -22,7 +22,7 @@
 <td><kbd>MENU</kbd> <sup>(during boot sequence)</sup></td>
 <td>Cancel resume at boot (press until the 3 blue LED flashes)</td>
 </tr>
-<tr><td colspan=2>                                                                                                                                                                                           </td>
+<tr><td colspan=2>                                                                                                                                                                                      </td>
 </tr>
 </tbody>
 </table>
