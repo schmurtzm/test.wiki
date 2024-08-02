@@ -4,11 +4,11 @@
 ## 🛠️ [Installation](./Installation)
   <details><summary>Format SD card</summary>
 
-    * [New install](./Installation#Windows)
-      * [Windows](./Installation#Windows)
-      * [Mac-OS](./Installation#mac-os)
-    * [Update CrossMix](./Installation#Windows)
-    * [Migrate from another OS](./Installation#Windows)
+  * [New install](./Installation#Windows)
+    * [Windows](./Installation#Windows)
+    * [Mac-OS](./Installation#mac-os)
+  * [Update CrossMix](./Installation#Windows)
+  * [Migrate from another OS](./Installation#Windows)
 
 
   </details>
