@@ -33,6 +33,9 @@
 
 <h1 align="center">Computers</h1>
 
+![banner computers](https://github.com/user-attachments/assets/d40e4fb9-afe8-415f-8927-275262cc01ef)
+
+
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
 Amstrad | [Amiga](#CPC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPC.png" width="60"> | `CPC` | video | <details><summary>ext. list</summary> `bin,cpr,dsk,cpc`</details> | None

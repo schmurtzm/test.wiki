@@ -94,7 +94,7 @@
 
   * [CrossMix Team](About#Core-team)
   * [Acknowledgements](About#Community-Credits---Acknowledgements)
-  * [Handhelds](About#Contact-Us)
+  * [Contact us](About#Contact-Us)
   * [Arcade](About#Arcade)
 
 
