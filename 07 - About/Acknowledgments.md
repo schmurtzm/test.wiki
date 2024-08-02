@@ -3,34 +3,18 @@
 ## Credits & Acknowledgements
 
 ### Core team
+- **Cizia** - *CrossMix Creator & Lead Developer - Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration...*
+- **Cobalt** & **Nevrdid** - *Technical Research & Development - Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, all the wide mods, YabaSanshiro, mGBA... ). They also support the community and participate to other aspect of CrossMix-OS*
 
-- **Aemiii91** - *Lead Developer - tremendous work reorganizing the github, automations and workflow. Actively working to improve the binaries, build structure and implement amazing new features such as Tweaks, Search/Filter and a simplified installation process.*
-- **Schmurtz** - *Technical Research & Development - Contributes greatly to Onion features like Ports, the Favorite Collection Manager, Easy Logotweak & new keymon features. He is also constantly finding ways to improve the RetroArch experience and enhance the available cores.*
-- **Olywa123** - *Documentation Management & Support - Amazing help to hundreds of Onion users, he made a lot of contributions like various documents/wiki/tutorials that eased the user experience tremendously.*
-- **DiMo** - *UI/UX Design - A lot of contributions, he made the default Onion theme and helped to improve theme capabilities, charging animations.*
-- **Totofaki**/**Sichroteph** - *Previous Lead Developer - Responsible for the Onion binaries and the general Onion structure build up until V3. Because of a lack of free time, he had to step back from the project, with great peace in mind considering the amazing and talented people working on it.*
 
 ### Contributors
-- **jimgray** - *the original creator of Onion, without him the Onion community wouldn't have existed!*
-- **eggs** - *His retroarch port and tools are incredible. We are so gifted to have him working on this handheld. He also made the background onion process (keymon) that we still use in a modified form.*
-- **[Shaun Inman](http://shauninman.com/)** - *Inspiration, miyoo mini and mainUI hacks, commander port*
-- **[Introkun](https://github.com/introkun)** - *Improving apps (Clock, infoPanel/Screenshot Viewer), various optimisations, debugging & code reviews*
-- **[StupidHoroscope](https://github.com/StupidHoroscope)** - *For his excellent build of ScummVM and ports/engines such as NBlood, Rednukem & PCExhumed*
-- **[marchiore](https://github.com/marchiore)** - *Created the random game app for V4.1*
-- **DJM** - *For his awesome work and insights on the emulators settings and cores*
-- **[PixelShift](https://discord.com/users/725161245048832003)** - *Endless aesthetic and invaluable input (and wiki teamwork)*
-- **StubbornPixel** - *Lightbox photos and shoutouts: https://brbgaming.simplecast.com/*
-- **e1000** - *Newly compiled cores for most systems*
-- **TheDewd** - *For his awesome HTML Onion theme viewer*
-- **MirruTatep** - *For his amazing onion pixel art used in the v3 installer*
-- **TechDevangelist** - *For the excellent 'GMU' Music Player port*
-- **Gaspacho** - *High Noon RTC App*
-- **Triforce Team** - *Translated instructions and english update ([link to guide](https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini#firmware-update-guide))*
-- **Boiler** - *Port of Powder (Licensed under a deprecated [CC license](https://creativecommons.org/licenses/sampling+/1.0/))*
-- **Team Ruka** - *Various July 2021 cores compiled for RK3128 ([link](https://github.com/Ruka-CFW/rk3128-cfw))*
-- **Simple30 team** - *for their PSX core: [link](https://retrogamecorps.com/2021/02/13/introducing-simple30-an-optimized-pocketgo-s30-firmware/#BIOS)*
-- **Lucario** - *Expert mode icons ([link](https://github.com/DogWav3/Lucario_libretro_Miyoo_icons))*
-- **Christian Haitian** - *for letting us steal a bunch of his wiki*
-- **Razole** - *for his awesome work managing themes*
-- *Our incredible theme creators!*
-- *All our amazing testers: Andrez, cardsaysmoops, Deletable_Man, diimdeep, jeltron, kalamer, TadMSTER, TheDewd, HYJINX187, Jutleys, jmaroeder, JDewitz, Tshroom, Sezuko, therecanonlybeoneandrew, NexLevel and so many more!*
+- **tomato**, **flgr**, **kx230** : For their daily advices and contributions.
+- **Djware**: Many [TrimUI apps](https://github.com/djware/TrimUITools).
+- **Schmurtz** - *Thanks for his tools, Schmurtz helped me discover how to turn MainUI into System Tools, which was the first major component of CrossMix-OS! He also made the Screenscraper version of Scraper which has been integrated in CrossMix*
+- **Christian_Haitian**: For all his work on aarch64 architecture, ports, and cores. Many of his cores are used in CrossMix-OS.
+- **PortMaster project and his great Team (Kloptops & Cebion)**: For the TrimUI version and [their efforts](https://github.com/PortsMaster/PortMaster-New/pull/540) to improve the compatibility with the TSP.
+- **Djware**: Many [TrimUI apps](https://github.com/djware/TrimUITools).
+- **TenLevels & Skylance**: For their work on themes.
+- **Onion Team**:  For their work on Onion-OS, a real source of inspiration for CrossMix-OS, including this documentation, which contains many elements from their awesome work.
+- **TrimUI Community**: contributions from many members of the TrimUI community, all our amazing testers and so many more!
+
