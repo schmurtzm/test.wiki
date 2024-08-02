@@ -34,6 +34,10 @@ We are also present on *Retro Handhelds* discord server.
 
 ## Reddit
 
+<img src="https://styles.redditmedia.com/t5_7252q2/styles/communityIcon_1vy0oo7u4urc1.png" width="60">
+
+
+
 You'll probably also be able to find us in the comments on [r/trimui](https://www.reddit.com/r/trimui/).
 
 <p>&nbsp;</p>
