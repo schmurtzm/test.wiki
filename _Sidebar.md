@@ -2,7 +2,7 @@
 
 
 ## 🛠️ [Installation](./Installation)
-  * <details><summary>Format SD card</summary>
+  <details><summary>Format SD card</summary>
 
     * [New install](./Installation#Windows)
       * [Windows](./Installation#Windows)
