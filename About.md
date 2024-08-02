@@ -14,7 +14,7 @@
 
 
 
-<h1 align="center">Credits & Acknowledgements</h1>
+<h1 align="center">Community Credits & Acknowledgements</h1>
 
 ![banner TrimUI Community](https://github.com/user-attachments/assets/28b648f7-fe68-46f4-bd19-1f273d652f15)
 
