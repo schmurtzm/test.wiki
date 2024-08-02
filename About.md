@@ -1,16 +1,24 @@
+
+<h1 align="center">Core team</h1>
+
 ![Credits](https://user-images.githubusercontent.com/98862735/179129117-5343b6d6-f4c7-4ae2-8ceb-a93aae65a90f.png)
 
 
-## Core team
 - **Cizia** - *CrossMix Creator & Lead Developer - Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration...*
 - **Cobalt** & **Nevrdid** - *Technical Research & Development - Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, all the wide mods, YabaSanshiro, mGBA... ). They also support the community and participate to many technical aspect of CrossMix-OS*
 
 
-![banner TrimUI Community](https://github.com/user-attachments/assets/2d1b5bed-3e2e-45da-bdc2-d2927b0b3780)
 
-## Credits & Acknowledgements
 
-### Contributors
+
+
+
+
+<h1 align="center">Credits & Acknowledgements</h1>
+
+![banner TrimUI Community](https://github.com/user-attachments/assets/28b648f7-fe68-46f4-bd19-1f273d652f15)
+
+
 - **tomato**, **flgr**, **kx230** : For their daily advices and contributions.
 - **Djware**: Many [TrimUI apps](https://github.com/djware/TrimUITools).
 - **Christian_Haitian**: For all his work on aarch64 architecture, ports, and cores. Many of his cores are used in CrossMix-OS.
@@ -24,7 +32,13 @@
 
 
 
-![Credits](https://user-images.githubusercontent.com/98862735/179129117-5343b6d6-f4c7-4ae2-8ceb-a93aae65a90f.png)
+
+
+
+
+<h1 align="center">Contact us</h1>
+
+![banner contact us](https://github.com/user-attachments/assets/ae91aa17-9368-4db8-968a-118f6d62a819)
 
 <p>&nbsp;</p>
 
