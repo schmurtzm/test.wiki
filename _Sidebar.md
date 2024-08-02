@@ -54,9 +54,9 @@
 
 </details>
 
-## ❔ [FAQ](./faq)
-
 ## ⌨️ [Shortcuts](./shortcuts)
+
+## ❔ [FAQ](./faq)
 
 ## 🔧 [Advanced](./Advanced)
 <details><summary>Guides</summary>
