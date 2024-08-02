@@ -9,7 +9,7 @@
 
 The best way to get in touch is via the *Retro Game Handhelds* discord server.
 
-1. <a href="https://discord.com/invite/wurh4WM">Click here</a> to join *Retro Game Handhelds* server.
+1. <a href="https://discord.com/invite/wurh4WM">Click here</a> to join "*Retro Game Handhelds*" server.
 
 2. Then, come find us in the <a href="https://discord.com/channels/529983248114122762/1054333456928219167"><i>"smart-pro" channel</i></a>
 
@@ -24,7 +24,7 @@ The best way to get in touch is via the *Retro Game Handhelds* discord server.
 
 We are also present on *Retro Handhelds* discord server. 
 
-1. <a href="https://discord.com/invite/RetroHandhelds">Click here</a> to join *Retro Handhelds* server.
+1. <a href="https://discord.com/invite/RetroHandhelds">Click here</a> to join "*Retro Handhelds*" server.
 
 2. Then, come find us in the <a href="https://discord.com/channels/741895796315914271/1177336131457646722"><i>"trimui" channel</i></a>
 
