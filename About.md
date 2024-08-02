@@ -6,6 +6,7 @@
 - **Cobalt** & **Nevrdid** - *Technical Research & Development - Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, all the wide mods, YabaSanshiro, mGBA... ). They also support the community and participate to many technical aspect of CrossMix-OS*
 
 
+![banner TrimUI Community](https://github.com/user-attachments/assets/2d1b5bed-3e2e-45da-bdc2-d2927b0b3780)
 
 ## Credits & Acknowledgements
 
