@@ -102,6 +102,23 @@ Here you'll find a description of the different fonts used in the `config.json` 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
+
+
+## Create a new icon pack
+
+Adding a new icon pack in CrossMix it's really simple : add your icon folder and refresh "System Tools" menu, that's all ;)
+
+Detailed steps:
+
+- Create a new subolder in "Icons" folder, for example you'll have `SDCARD/Icons/My new icon pack/Emus`
+- Copy all your new icons in it and create a `preview.png` in `SDCARD/Icons/My new icon pack`
+- Then go in `System Tools` -> `USER INTERFACE` -> `Refresh System Tools Menu`
+- You'll find your new pack in  `System Tools` -> `THEME` -> `ADVANCED SETTINGS` -> `ICONS`
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+
 ## Create a new bootlogo
 
 - Create a new .bmp file in SDCARD/Apps/BootLogo/Images
@@ -170,25 +187,3 @@ emulabels="No names"
 ``````
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-
-
-<p>&nbsp;</p>
-
-## AdvanceMENU - *an alternative frontend with video previews*
-
-[Read here](advancemenu)
-
-<p>&nbsp;</p>
-
-## Scraping box artwork for games 
-
-[Read here](Scraping-artwork-for-games)
-
-<p>&nbsp;</p>
-
-## Combining different systems/cores
-
-[Read here](Combining-different-systems-or-cores)
-
-<p>&nbsp;</p>
-
