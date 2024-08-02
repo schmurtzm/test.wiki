@@ -99,3 +99,18 @@
 
 
 </details>
+
+
+
+
+## 🎁 [Contributing](./Contributing)
+
+<details><summary>Contribute ways</summary>
+
+  * [CrossMix Team](About#Core-team)
+  * [Acknowledgements](About#Community-Credits---Acknowledgements)
+  * [Contact us](About#Contact-Us)
+  * [Support CrossMix](About#Arcade)
+
+
+</details>
