@@ -250,6 +250,21 @@ If you experience slower (or faster) gameplay than usual for some games followin
 <p>&nbsp;</p>
 </details>
 
+### I am stuck in a <u>frozen game/app</u>, how can I get back into CrossMix?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+<kbd>MENU</kbd> + <kbd>POWER</kbd> during 3 seconds to force exit the game/app.
+
+You can also press <kbd>POWER</kbd> during 10 seconds to force a brutal shutdown of your device.
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+<p>&nbsp;</p>
+</details>
+
 
 ### I am stuck in a <u>black screen boot-loop</u>, how can I get back into CrossMix?
 
@@ -450,6 +465,33 @@ It is also possible to configure RetroAchievements for PPSSPP but for now it mus
 <p>&nbsp;</p>
 </details>
 
+
+### How can I <u>disable overlays</u>?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+You can disable overlays in one click for all platforms thans to System Tool app, go to:
+
+`System Tools` app -> `Emulators` -> `OVERLAYS` 
+
+Then select your desired type of overlay.
+
+To change it for only one particular game/platform:
+
+- Launch a game and press <kbd>MENU</kbd> -> `Advanced Menu` to go into the RetroArch menu.  
+- Press in the "Quick Menu" list, select `On Screen Overlay` › `Display Overlay` › Toggle OFF
+- Then save your change: `Quick Menu` > `Overrides`  > `Game Override` to save the ratio just for this game, `Quick Menu` > `Overrides`  > `Directory Override` to apply this ratio to all the games of the current platform.
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+<p>&nbsp;</p>
+</details>
+
+
+
 ### How can I change a game's <u>scaling or make it fullscreen</u>?
 
 <details>
@@ -472,6 +514,28 @@ To change it for one particular game:
       - `Keep Aspect Ratio` - **enabled:** fit to screen, **disabled:** stretch.  
       - Make `Quick Menu` > `Overrides`  > `Game Override` to save the ratio just for this game, `Quick Menu` > `Overrides`  > `Directory Override` to apply this ratio to all the games of the current platform.
 
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+<p>&nbsp;</p>
+</details>
+
+
+
+
+### My <u>PSX controls don't work as expected</u>, what's wrong ?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+If you have no controls at all on games like abe's odyssey, check that you have the required bios files.
+
+IF your problem is related to the sticks which are not detected as analogic / Dual Shock (so for example when you use the sticks the movements of your character is not progressive) then this problem is related to RetroPad configuration in RetroArch. Fortunately, CrossMix includes a tool to configure retroarch controls for all your PSX games in one time:
+
+`System Tools` app -> `Emulators` -> `PSX Analog Detector` 
+
+Once completed, it will mention how many games have been configured, you can launch you game again and test controls.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
