@@ -87,3 +87,15 @@
 </details>
 
 
+
+## 🛈 [About](./About)
+
+<details><summary>About content</summary>
+
+  * [CrossMix Team](About#Core-team)
+  * [Acknowledgements](About#Community-Credits---Acknowledgements)
+  * [Handhelds](About#Contact-Us)
+  * [Arcade](About#Arcade)
+
+
+</details>

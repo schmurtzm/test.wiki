@@ -36,7 +36,7 @@
 
 
 
-<h1 align="center">Contact us</h1>
+<h1 align="center">Contact Us</h1>
 
 ![banner contact us](https://github.com/user-attachments/assets/ae91aa17-9368-4db8-968a-118f6d62a819)
 
