@@ -10,7 +10,7 @@
 
 
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 
@@ -32,7 +32,7 @@
 
 
 
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 
@@ -55,7 +55,7 @@ The best way to get in touch is via the "*Retro Game Handhelds*" discord server.
 
 <p>&nbsp;</p>
 
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+---
 
 
 ## Discord *Retro Handhelds*
@@ -68,8 +68,9 @@ We are also present on "*Retro Handhelds*" discord server.
 
 2. Then, come find us in the <a href="https://discord.com/channels/741895796315914271/1177336131457646722"><i>"trimui" channel</i></a>
 
+<p>&nbsp;</p>
 
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+---
 
 
 ## Reddit
@@ -81,3 +82,5 @@ We are also present on "*Retro Handhelds*" discord server.
 You'll probably also be able to find us in the comments on [r/trimui](https://www.reddit.com/r/trimui/).
 
 <p>&nbsp;</p>
+
+---
