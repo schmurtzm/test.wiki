@@ -1,16 +1,20 @@
 Table of Contents
 =================
 
-* [TrimUI "Best" collection](#trimui-best-collection)
-  * [To create your own best collection](#to-create-your-own-best-collection)
-* [Converting CD games to CHD](#converting-cd-games-to-chd)
-* [TrimUI Smart Pro toolchains](#trimui-smart-pro-toolchains)
-* [Steps to add a new emulator in CrossMix\-OS](#steps-to-add-a-new-emulator-in-crossmix-os)
-* [Help on theme creation](#help-on-theme-creation)
-* [Create a new icon pack](#create-a-new-icon-pack)
-* [Create a new bootlogo](#create-a-new-bootlogo)
-* [Themes packs](#themes-packs)
-  * [How to create a new Theme Pack:](#how-to-create-a-new-theme-pack)
+* [Table of Contents](#table-of-contents)
+* [Advanced USers](#advanced-users)
+  * [TrimUI "Best" collection](#trimui-best-collection)
+    * [To create your own best collection](#to-create-your-own-best-collection)
+  * [Converting CD games to CHD](#converting-cd-games-to-chd)
+* [Devs](#devs-1)
+  * [TrimUI Smart Pro toolchains](#trimui-smart-pro-toolchains)
+  * [Steps to add a new emulator in CrossMix\-OS](#steps-to-add-a-new-emulator-in-crossmix-os)
+* [Content creators](#content-creators-1)
+  * [Help on theme creation](#help-on-theme-creation)
+  * [Create a new icon pack](#create-a-new-icon-pack)
+  * [Create a new bootlogo](#create-a-new-bootlogo)
+  * [Themes packs](#themes-packs)
+    * [How to create a new Theme Pack:](#how-to-create-a-new-theme-pack)
 
 
 
