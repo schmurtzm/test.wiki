@@ -71,7 +71,7 @@
 - <details><summary>Devs</summary>
 
     * [TrimUI Smart Pro toolchains](#trimui-smart-pro-toolchains)
-    * [Steps to add a new emulator in CrossMix\-OS](#steps-to-add-a-new-emulator-in-crossmix-os)
+    * [Steps to add a new emulator](#steps-to-add-a-new-emulator-in-crossmix-os)
 
   </details>
 

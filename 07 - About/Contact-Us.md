@@ -7,7 +7,7 @@
 <img src="https://yt3.googleusercontent.com/vdJrwR6ziNY_Qb-wRM2al1dObkS1FhJ-3jv3DS7RzbOSIeHSfQpx7Qk8Sj_CGsBbDsIf8xbb6g=s160-c-k-c0x00ffffff-no-rj" width="60">
 
 
-The best way to get in touch is via the *Retro Game Handhelds* discord server.
+The best way to get in touch is via the "*Retro Game Handhelds*" discord server.
 
 1. <a href="https://discord.com/invite/wurh4WM">Click here</a> to join "*Retro Game Handhelds*" server.
 
@@ -22,7 +22,7 @@ The best way to get in touch is via the *Retro Game Handhelds* discord server.
 
 <img src="https://yt3.googleusercontent.com/1JeFImWY5BRkNeDfPxKjyed8KrUZ9VVvBp6b_FYordbZUQgdiblGveEUEkcYp2mEQf5HGAMRfA=s160-c-k-c0x00ffffff-no-rj" width="60">
 
-We are also present on *Retro Handhelds* discord server. 
+We are also present on "*Retro Handhelds*" discord server. 
 
 1. <a href="https://discord.com/invite/RetroHandhelds">Click here</a> to join "*Retro Handhelds*" server.
 
