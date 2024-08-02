@@ -1,15 +1,14 @@
 Table of Contents
 =================
 
-* [Table of Contents](#table-of-contents)
 * [Advanced USers](#advanced-users)
   * [TrimUI "Best" collection](#trimui-best-collection)
     * [To create your own best collection](#to-create-your-own-best-collection)
   * [Converting CD games to CHD](#converting-cd-games-to-chd)
-* [Devs](#devs-1)
+* [Devs](#devs)
   * [TrimUI Smart Pro toolchains](#trimui-smart-pro-toolchains)
   * [Steps to add a new emulator in CrossMix\-OS](#steps-to-add-a-new-emulator-in-crossmix-os)
-* [Content creators](#content-creators-1)
+* [Content creators](#content-creators)
   * [Help on theme creation](#help-on-theme-creation)
   * [Create a new icon pack](#create-a-new-icon-pack)
   * [Create a new bootlogo](#create-a-new-bootlogo)
