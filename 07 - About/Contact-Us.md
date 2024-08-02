@@ -34,7 +34,7 @@ We are also present on *Retro Handhelds* discord server.
 
 ## Reddit
 
-<img src="https://styles.redditmedia.com/t5_7252q2/styles/communityIcon_1vy0oo7u4urc1.png" width="60">
+<img src="https://pbs.twimg.com/profile_images/1729909787029078016/dBjB3Fnr_200x200.jpg" width="60">
 
 
 
