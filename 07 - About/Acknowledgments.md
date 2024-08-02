@@ -1,11 +1,13 @@
 ![Credits](https://user-images.githubusercontent.com/98862735/179129117-5343b6d6-f4c7-4ae2-8ceb-a93aae65a90f.png)
 
-## Credits & Acknowledgements
 
-### Core team
+## Core team
 - **Cizia** - *CrossMix Creator & Lead Developer - Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration...*
 - **Cobalt** & **Nevrdid** - *Technical Research & Development - Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, all the wide mods, YabaSanshiro, mGBA... ). They also support the community and participate to many technical aspect of CrossMix-OS*
 
+
+
+## Credits & Acknowledgements
 
 ### Contributors
 - **tomato**, **flgr**, **kx230** : For their daily advices and contributions.
@@ -17,4 +19,7 @@
 - **TenLevels & Skylance**: For their work on themes.
 - **Onion Team**:  For their work on Onion-OS, a real source of inspiration for CrossMix-OS, including this documentation, which contains many elements from their awesome work.
 - **TrimUI Community**: contributions from many members of the TrimUI community, all our amazing testers and so many more!
+
+
+
 
