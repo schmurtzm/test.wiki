@@ -63,24 +63,24 @@
 
 - <details><summary>Advanced USers</summary>
 
-    * [TrimUI "Best" collection](#trimui-best-collection)
-    * [Converting CD games to CHD](#converting-cd-games-to-chd)
+    * [TrimUI "Best" collection](Advanced#trimui-best-collection)
+    * [Converting CD games to CHD](Advanced#converting-cd-games-to-chd)
 
   </details>
 
 - <details><summary>Devs</summary>
 
-    * [TrimUI Smart Pro toolchains](#trimui-smart-pro-toolchains)
-    * [Steps to add a new emulator](#steps-to-add-a-new-emulator-in-crossmix-os)
+    * [TrimUI Smart Pro toolchains](Advanced#trimui-smart-pro-toolchains)
+    * [Steps to add a new emulator](Advanced#steps-to-add-a-new-emulator-in-crossmix-os)
 
   </details>
 
 - <details><summary>Content creators</summary>
 
-    * [Help on theme creation](#help-on-theme-creation)
-    * [Create a new icon pack](#create-a-new-icon-pack)
-    * [Create a new bootlogo](#create-a-new-bootlogo)
-    * [Themes packs](#themes-packs)
+    * [Help on theme creation](Advanced#help-on-theme-creation)
+    * [Create a new icon pack](Advanced#create-a-new-icon-pack)
+    * [Create a new bootlogo](Advanced#create-a-new-bootlogo)
+    * [Themes packs](Advanced#themes-packs)
 
   </details>
 
