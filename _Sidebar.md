@@ -58,29 +58,29 @@
 
 ## ❔ [FAQ](./faq)
 
-## 🔧 [Advanced](./Advanced)
+## 🔧 [Advanced Guides](./Advanced-Guides)
 <details><summary>Guides</summary>
 
 - <details><summary>Advanced USers</summary>
 
-    * [TrimUI "Best" collection](Advanced#trimui-best-collection)
-    * [Converting CD games to CHD](Advanced#converting-cd-games-to-chd)
+    * [TrimUI "Best" collection](Advanced-Guides#trimui-best-collection)
+    * [Converting CD games to CHD](Advanced-Guides#converting-cd-games-to-chd)
 
   </details>
 
 - <details><summary>Devs</summary>
 
-    * [TrimUI Smart Pro toolchains](Advanced#trimui-smart-pro-toolchains)
-    * [Steps to add a new emulator](Advanced#steps-to-add-a-new-emulator-in-crossmix-os)
+    * [TrimUI Smart Pro toolchains](Advanced-Guides#trimui-smart-pro-toolchains)
+    * [Steps to add a new emulator](Advanced-Guides#steps-to-add-a-new-emulator-in-crossmix-os)
 
   </details>
 
 - <details><summary>Content creators</summary>
 
-    * [Help on theme creation](Advanced#help-on-theme-creation)
-    * [Create a new icon pack](Advanced#create-a-new-icon-pack)
-    * [Create a new bootlogo](Advanced#create-a-new-bootlogo)
-    * [Themes packs](Advanced#themes-packs)
+    * [Help on theme creation](Advanced-Guides#help-on-theme-creation)
+    * [Create a new icon pack](Advanced-Guides#create-a-new-icon-pack)
+    * [Create a new bootlogo](Advanced-Guides#create-a-new-bootlogo)
+    * [Themes packs](Advanced-Guides#themes-packs)
 
   </details>
 
