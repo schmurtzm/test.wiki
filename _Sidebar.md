@@ -64,25 +64,24 @@
 
 - <details><summary>Advanced USers</summary>
 
-    * [System Tools](apps#system-tools)
-    * [SSH](apps#ssh)
-    * [FTP](apps#ftp)
+    * [TrimUI "Best" collection](#trimui-best-collection)
+    * [Converting CD games to CHD](#converting-cd-games-to-chd)
 
   </details>
 
 - <details><summary>Devs</summary>
 
-    * [System Tools](apps#system-tools)
-    * [SSH](apps#ssh)
-    * [FTP](apps#ftp)
+    * [TrimUI Smart Pro toolchains](#trimui-smart-pro-toolchains)
+    * [Steps to add a new emulator in CrossMix\-OS](#steps-to-add-a-new-emulator-in-crossmix-os)
 
   </details>
 
 - <details><summary>Content creators</summary>
 
-    * [System Tools](apps#system-tools)
-    * [SSH](apps#ssh)
-    * [FTP](apps#ftp) 
+    * [Help on theme creation](#help-on-theme-creation)
+    * [Create a new icon pack](#create-a-new-icon-pack)
+    * [Create a new bootlogo](#create-a-new-bootlogo)
+    * [Themes packs](#themes-packs)
 
   </details>
 
