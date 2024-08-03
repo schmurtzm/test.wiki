@@ -25,9 +25,6 @@ As a completely free and open-source platform, CrossMix-OS invites you to explor
 Welcome to the CrossMix wiki! Take a look in the sidebar to navigate!
 
 
-
-## 🏠[Home](./Home)
-
 ## 🛠️ [Installation](./Installation)
 
 ## 🎮 [Emulators](./Emulators)
