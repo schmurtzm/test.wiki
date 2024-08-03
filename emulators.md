@@ -134,7 +134,7 @@ IGS | [IGS](#IGS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMi
 Arcade | [MAME](#MAME)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME.png" width="60"> | `MAME` | - | <details><summary>ext. list</summary> ``</details> | None
 Arcade | [ARC. MAME](#ARC.-MAME)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2003PLUS.png" width="60"> | `MAME2003PLUS` | - | <details><summary>ext. list</summary> `.zip`</details> | <details><summary>Bios list</summary> pgm.zip (for PGM games only like Knights of Valour and DoDonPachi)</details>
 Arcade | [MAME2010](#MAME2010)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2010.png" width="60"> | `MAME2010` | - | <details><summary>ext. list</summary> ``</details> | None
-Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DAPHNE.png" width="60"> | `DAPHNE` | - | <details><summary>ext. list</summary> `daphne(m2v|ogg)`</details> | None
+Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DAPHNE.png" width="60"> | `DAPHNE` | - | <details><summary>ext. list</summary> `daphne,m2v,ogg`</details> | None
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
@@ -169,7 +169,7 @@ Sharp | [X68000](#Sharp-X68000)<br><img src="https://raw.githubusercontent.com/c
 Sinclair | [ZX Spectrum](#ZX-Spectrum)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ZXS.png" width="60"> | `ZXS` | - | <details><summary>ext. list</summary> `csw,dsk,fdi,img,ipf,mgt,rom, rzx,scl,slt,sp,tap,trd,tzx, scl,slt,sna,szx,udi,z80`</details> | None
 Texas Instruments | [TI-83](#TI-83)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TI83.png" width="60"> | `TI83` | - | <details><summary>ext. list</summary> `bin,c,dsk,g,ctg`</details> | <details><summary>Bios list</summary> ti83se.rom<br>ti83plus.rom<br>ti83.rom</details>
 Thomson | [MO/TO](#Thomson-MO/TO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/THOMSON.png" width="60"> | `THOMSON` | - | <details><summary>ext. list</summary> `fd,k7,m7,qd,sap,m5,wav`</details> | None
-Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOTON.png" width="60"> | `VIDEOTON` | - | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Videoton TVC BIOS</a></details>
+Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOTON.png" width="60"> | `VIDEOTON` | - |  |<details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Videoton TVC BIOS</a></details>
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
