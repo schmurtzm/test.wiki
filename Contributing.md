@@ -55,3 +55,10 @@ CrossMix will always stay free, without paywall and open souce.
 Donation are a much-appreciated gesture ❤️, a source of motivation and will allows to invest in dev devices and some technical architecture costs.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+| Previous: [[About]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 |                 
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
