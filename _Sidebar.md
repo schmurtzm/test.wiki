@@ -112,12 +112,12 @@
 
 <details><summary>Contribute ways</summary>
 
-  * [Help the community](#help-the-community)
-  * [Be demanding\!](#be-demanding)
-  * [Make feature requests](#make-feature-requests)
-  * [Make pull request](#make-pull-request)
-  * [Improve CrossMix Wiki](#improve-crossmix-wiki)
-  * [Contribute by making a donation](#contribute-by-making-a-donation)
+  * [Help the community](Contributing#help-the-community)
+  * [Be demanding\!](Contributing#be-demanding)
+  * [Make feature requests](Contributing#make-feature-requests)
+  * [Make pull request](Contributing#make-pull-request)
+  * [Improve CrossMix Wiki](Contributing#improve-crossmix-wiki)
+  * [Contribute by making a donation](Contributing#contribute-by-making-a-donation)
 
 
 </details>
