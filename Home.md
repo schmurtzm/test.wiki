@@ -254,9 +254,6 @@ Simply copy this folder when you want to backup your data.
 
 <p>&nbsp;</p>
 
-<p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: [[Installation]]<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
-
-
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
 |                    |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | >Next up: [[Installation]]
