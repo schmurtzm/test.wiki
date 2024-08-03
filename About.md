@@ -5,21 +5,21 @@
 ![Credits](https://user-images.githubusercontent.com/98862735/179129117-5343b6d6-f4c7-4ae2-8ceb-a93aae65a90f.png)
 
 
-- **Cizia** - *CrossMix Creator & Lead Developer* - 
+- <img src="https://avatars.githubusercontent.com/cizia64?size=32"> **Cizia** - *CrossMix Creator & Lead Developer* - 
 <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="18" height="18" style="border-radius: 50%;"></a>
 <a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
 <a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
 
 > Actively working on enhancing features, optimizing binaries, build structure, simplifying installations, documentation, configuring RetroArch, supporting the community, and guiding project direction.*
 
-- **Cobalt** - *Technical Research & Development* - 
+- <img src="https://avatars.githubusercontent.com/u/65132371" width="30"> **Cobalt** - *Technical Research & Development* - 
 <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="18" height="18" style="border-radius: 50%;"></a>
 <a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
 <a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
 
 > Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
 
-- **Nevrdid** - *Technical Research & Development* - 
+- <img src="https://cdn.discordapp.com/avatars/931144337616670720/5ab1ec249a48124fd4d69efd5b81ab1c.webp?size=32"> **Nevrdid** - *Technical Research & Development* - 
 <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="18" height="18" style="border-radius: 50%;"></a>
 <a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
 <a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
@@ -53,7 +53,7 @@ Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extension
 - **TrimUI Community**: *contributions from many members of the TrimUI community, all our amazing testers and so many more!*
 
 
-
+&nbsp;<br/>
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
