@@ -1,4 +1,4 @@
-![CrossMix logo](https://github.com/user-attachments/assets/2339e8fd-cdac-4d2b-938b-edae23facb82)
+<img src="https://github.com/user-attachments/assets/2339e8fd-cdac-4d2b-938b-edae23facb82" width="200"> 
 
 ## 🏠[Home](./Home)
 
