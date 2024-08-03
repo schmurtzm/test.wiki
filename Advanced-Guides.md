@@ -223,7 +223,7 @@ CrossMix-OS still has many overlays to implement. This tutorial will explain how
 - make a screenshot of your running game: `/mnt/SDCARD/System/bin/fb2png -p /mnt/SDCARD/$(date +'%Y%m%d-%Hh%M-%S').png`
 - Create your overlay, thanks to the screenshot you can see if the screen displayed by the core fits with your overlay.
 - copy your overlay to `SDCARD/RetroArch/.retroarch/overlay` and name it "[Rom Directory]_max-ratio.png"
-- test it by enabling the "_max-ratio.cfg" in retroarch menu or just apply "overlays - max ratio" from System Tools` app -> `EMULATORS` -> `OVERLAYS`
+- test it by enabling the "_max-ratio.cfg" in retroarch menu or just apply "overlays - max ratio" from `System Tools` app -> `EMULATORS` -> `OVERLAYS`
 
 
 > Note
