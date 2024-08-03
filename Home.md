@@ -252,4 +252,4 @@ Simply copy this folder when you want to backup your data.
 
 <p>&nbsp;</p>
 
-<p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: [[Frequently Asked Questions (FAQ)]]<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
+<p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: [[Installation]]<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>

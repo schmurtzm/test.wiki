@@ -109,8 +109,6 @@
   * [CrossMix Team](About#Core-team)
   * [Acknowledgements](About#Community-Credits---Acknowledgements)
   * [Contact us](About#Contact-Us)
-  * [Arcade](About#Arcade)
-
 
 </details>
 
