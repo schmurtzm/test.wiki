@@ -21,17 +21,20 @@ Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extension
 **Cizia** | <img src="https://avatars.githubusercontent.com/u/65132371" width="30">| *CrossMix Creator & Lead Developer* | `Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration, community support, ...` | - | <details><summary>ext. list</summary> `a26,bin,rom`</details>
 
 
+
 <div style="display: flex; justify-content: space-around; align-items: center;">
   <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">
-    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="30" height="30">
+    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="30" height="30" >
   </a>
   <a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">
-    <img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="30" height="30" style="border-radius: 50%;">
+    <img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="30" height="30" ">
   </a>
   <a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">
-    <img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="30" height="30" style="border-radius: 50%;">
+    <img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="30" height="30">
   </a>
 </div>
+
+
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
