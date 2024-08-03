@@ -1592,6 +1592,6 @@ button in the bottom left corner of the play window and choose ‘save link as�
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>
 
-| Previous: [[PortMaster]] |                                           <sup><a href="#page-top">Back to top</a></sup>                                              | Next up: [[PortMaster]]
+| Previous: [[PortMaster]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[PortMaster]]
 |---------------------------|---------------------------|---------------------------|
 
