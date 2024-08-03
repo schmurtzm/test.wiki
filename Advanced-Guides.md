@@ -235,3 +235,11 @@ CrossMix-OS still has many overlays to implement. This tutorial will explain how
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+| Previous: [[Advanced Guides]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[About]]
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;

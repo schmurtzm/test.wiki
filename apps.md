@@ -428,3 +428,11 @@ To complete:
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+| Previous: [[Apps]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Shortcuts]]
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;

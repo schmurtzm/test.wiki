@@ -85,3 +85,11 @@ You'll probably also be able to find us in the comments on [r/trimui](https://ww
 <p>&nbsp;</p>
 
 ---
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+| Previous: [[About]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Contributing]]
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;

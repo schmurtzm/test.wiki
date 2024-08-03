@@ -619,3 +619,11 @@ To do this, launch a game from the system to want to change.
 
 <p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: <a href="Advanced">Advanced</a><br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
 
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+| Previous: [[Shortcuts]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Advanced Guides]]
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
