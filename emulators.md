@@ -1596,10 +1596,10 @@ button in the bottom left corner of the play window and choose â€˜save link asâ€
 
 <p align="left" style="display:inline;">Previous: [[PortMaster]]</p><p align="right" style="display:inline;">Next up: [[PortMaster]]</p>
 
-<table style="width: 100%;">
+<table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <td align="left">Previous: [[PortMaster]]</td>
-    <td align="right">Next up: [[PortMaster]]</td>
+    <td align="left" style="border: none;">Previous: [[PortMaster]]</td>
+    <td align="right" style="border: none;">Next up: [[PortMaster]]</td>
   </tr>
 </table>
 
