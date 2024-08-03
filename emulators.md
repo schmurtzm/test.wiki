@@ -1591,22 +1591,6 @@ button in the bottom left corner of the play window and choose ‘save link as�
 </td></table>
 
 
-&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/><p align="left" style="display:inline;">Previous: [[PortMaster]]</p><p align="right" style="display:inline;">Next up: [[PortMaster]]</p><br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
-
-
-<p align="left" style="display:inline;">Previous: [[PortMaster]]</p><p align="right" style="display:inline;">Next up: [[PortMaster]]</p>
-
-<table style="width: 100%; border-collapse: collapse;">
-  <tr>
-    <td align="left" style="border: none;">Previous: [[PortMaster]]</td>
-    <td align="right" style="border: none;">Next up: [[PortMaster]]</td>
-  </tr>
-</table>
-
-
-
-
-
-| Previous: [[PortMaster]] |                                           <sup><a href="#page-top">Back to top</a></sup>                                              | Next up: [[PortMaster]] |
+| Previous: [[PortMaster]] |                                           <sup><a href="#page-top">Back to top</a></sup>                                              | Next up: [[PortMaster]]
 |---------------------------|---------------------------|---------------------------|
 
