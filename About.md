@@ -6,7 +6,9 @@
 
 
 - **Cizia** - *CrossMix Creator & Lead Developer - Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration, community support, ...*
-- <img src="https://avatars.githubusercontent.com/u/65132371" width="20"> **Cobalt** - *Technical Research & Development - Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
+- <img src="https://avatars.githubusercontent.com/u/65132371" width="20"> 
+**Cobalt** - *Technical Research & Development
+> Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
 - **Nevrdid** - *Technical Research & Development - polyvalent, Nevrdid improves the quality of binaries and features embedded in CrossMix. Thanks to his work, we have saving default core per game, mGBA standalone, Advance Mame and many other contributions.*
 
 *Cobalt and Nevrdid also support the community and participate to many technical aspect of CrossMix-OS.*
