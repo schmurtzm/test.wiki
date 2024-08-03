@@ -203,6 +203,32 @@ emulabels="No names"
 
 . /mnt/SDCARD/System/usr/trimui/scripts/themepack_apply.sh
 
-``````
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+
+
+
+### How to create a new Overlay
+
+CrossMix-OS still has many overlays to implement. This tutorial will explain how to add overlays for a platform:
+
+- Find a platform where overlays are missing
+ - To do this, go into `SDCARD/RetroArch/.retroarch/overlay` folder
+ - Find a .cfg file where the corresponding .png files (with the same name) is missing
+ - For example if you SEGA32X_max-ratio.cfg but no SEGA32X_max-ratio.png it means that this overlay is missing.
+- run a game, if you have choosen a file suffixed with "_max-ratio.cfg" then integer scale must be OFF (you can toggle it in RetroArch menu: `Settings` -> `video` -> `Scaling`)
+- make a screenshot of your running game: `/mnt/SDCARD/System/bin/fb2png -p /mnt/SDCARD/$(date +'%Y%m%d-%Hh%M-%S').png`
+- Create your overlay, thanks to the screenshot you can see if the screen displayed by the core fits with your overlay.
+- copy your overlay to `SDCARD/RetroArch/.retroarch/overlay` and name it "[Rom Directory]_max-ratio.png"
+- test it by enabling the "_max-ratio.cfg" in retroarch menu or just apply "overlays - max ratio" from System Tools` app -> `EMULATORS` -> `OVERLAYS`
+
+
+> Note
+>
+> If you don't see the .cfg file in overlay folder for your target emulator, then run a game on this emulator, make a new "Directory Override" and then run this script: 
+> `/mnt/SDCARD/RetroArch/.retroarch/overlay/_overlays_generator.sh` from SSH. It will generate automatically the .cfg files for this emulator.
+
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)

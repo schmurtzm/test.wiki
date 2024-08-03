@@ -25,11 +25,14 @@ You can submit them on **[Discord](https://discord.gg/Jd2azKX)** or on **[Github
 
 ### Make pull request
 
-Contribute to this repo by making a Pull Request. 
+If you are a developer wishing to support the project by getting involved, or if you have a specific feature you would like to implement yourself, please feel free to reach out.
 
 [Guides for devs](https://github.com/schmurtzm/test/wiki/Advanced-Guides#devs) and [Guides for Content creators](https://github.com/schmurtzm/test/wiki/Advanced-Guides#content-creators) are available in this wiki ! These are a good way to learn how to participate and improve CrossMix project!
 
+If you don't have any specific ideas but still want to participate, we also have a to do list from which you can choose a task.
+
 If you have an improvement to propose and don't know how to use GitHub, [send me a message](https://github.com/schmurtzm/test/wiki/About#Contact-Us)!
+
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
