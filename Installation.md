@@ -137,5 +137,9 @@ For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into 
 
 
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-<p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: [[Emulators]]<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
+| Previous: [[Home]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Emulators]]
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
