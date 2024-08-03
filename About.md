@@ -8,6 +8,7 @@
 - **Cizia** - *CrossMix Creator & Lead Developer*
 > Actively working on enhancing features, optimizing binaries, build structure, simplifying installations, documentation, configuring RetroArch, supporting the community, and guiding project direction.*
 - <img src="https://avatars.githubusercontent.com/u/65132371" width="20" style="border-radius: 50%;"> 
+<img src="https://avatars.githubusercontent.com/u/65132371" alt="GitHub" width="25" height="25" style="border-radius: 50%;">
 **Cobalt** - *Technical Research & Development*
 > Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
 - **Nevrdid** - *Technical Research & Development*
