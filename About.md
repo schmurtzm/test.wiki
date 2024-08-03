@@ -12,17 +12,17 @@
 
 > Actively working on enhancing features, optimizing binaries, build structure, simplifying installations, documentation, configuring RetroArch, supporting the community, and guiding project direction.*
 
-**Cobalt** - *Technical Research & Development*
-<a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="25" height="25" style="border-radius: 50%;"></a>
-<a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="20" height="20"></a>
-<a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="20" height="20"></a>
+- **Cobalt** - *Technical Research & Development* - 
+<a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="18" height="18" style="border-radius: 50%;"></a>
+<a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
+<a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
 
 > Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
 
-- **Nevrdid** - *Technical Research & Development*
-<a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="25" height="25" style="border-radius: 50%;"></a>
-<a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="20" height="20"></a>
-<a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="20" height="20"></a>
+- **Nevrdid** - *Technical Research & Development* - 
+<a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="18" height="18" style="border-radius: 50%;"></a>
+<a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
+<a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
 
 > polyvalent, Nevrdid improves the quality of binaries and features embedded in CrossMix. Thanks to his work, we have saving default core per game, mGBA standalone, Advance Mame and many other contributions.
 
