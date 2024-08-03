@@ -6,6 +6,10 @@
 
 
 - **Cizia** - *CrossMix Creator & Lead Developer*
+<a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="25" height="25" style="border-radius: 50%;"></a>
+<a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="20" height="20"></a>
+<a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="20" height="20"></a>
+
 > Actively working on enhancing features, optimizing binaries, build structure, simplifying installations, documentation, configuring RetroArch, supporting the community, and guiding project direction.*
 - <img src="https://avatars.githubusercontent.com/u/65132371" width="20" style="border-radius: 50%;"> 
 <img src="https://avatars.githubusercontent.com/u/65132371" alt="GitHub" width="25" height="25" style="border-radius: 50%;">
@@ -22,9 +26,7 @@ Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extension
 -- | -- | -- | -- | -- | --
 **Cizia** | <img src="https://avatars.githubusercontent.com/u/65132371" width="30">| *CrossMix Creator & Lead Developer* | `Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration, community support, ...` | - | <details><summary>ext. list</summary> `a26,bin,rom`</details>
 
-<a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="25" height="25" style="border-radius: 50%;"></a>
-<a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="20" height="20"></a>
-<a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="20" height="20"></a>
+
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
