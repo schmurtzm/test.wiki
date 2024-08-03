@@ -219,11 +219,11 @@ CrossMix-OS still has many overlays to implement. This tutorial will explain how
  - To do this, go into `SDCARD/RetroArch/.retroarch/overlay` folder
  - Find a .cfg file where the corresponding .png files (with the same name) is missing
  - For example if you SEGA32X_max-ratio.cfg but no SEGA32X_max-ratio.png it means that this overlay is missing.
-- run a game, if you have choosen a file suffixed with "_max-ratio.cfg" then integer scale must be OFF (you can toggle it in RetroArch menu: `Settings` -> `video` -> `Scaling`)
-- make a screenshot of your running game: `/mnt/SDCARD/System/bin/fb2png -p /mnt/SDCARD/$(date +'%Y%m%d-%Hh%M-%S').png`
+- Run a game, if you have choosen a file suffixed with "_max-ratio.cfg" then integer scale must be OFF (you can toggle it in RetroArch menu: `Settings` -> `video` -> `Scaling`)
+- Make a screenshot of your running game: `/mnt/SDCARD/System/bin/fb2png -p /mnt/SDCARD/$(date +'%Y%m%d-%Hh%M-%S').png`
 - Create your overlay, thanks to the screenshot you can see if the screen displayed by the core fits with your overlay.
-- copy your overlay to `SDCARD/RetroArch/.retroarch/overlay` and name it "[Rom Directory]_max-ratio.png"
-- test it by enabling the "_max-ratio.cfg" in retroarch menu or just apply "overlays - max ratio" from `System Tools` app -> `EMULATORS` -> `OVERLAYS`
+- Copy your overlay to `SDCARD/RetroArch/.retroarch/overlay` and name it `[Rom Directory]_max-ratio.png`
+- Test it by enabling the "_max-ratio.cfg" in retroarch menu or just apply "overlays - max ratio" from `System Tools` app -> `EMULATORS` -> `OVERLAYS`
 
 
 > Note
