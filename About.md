@@ -31,7 +31,7 @@ Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extension
 -- | -- | -- | -- | -- | --
 **Cizia** | <img src="https://avatars.githubusercontent.com/u/65132371" width="30">| *CrossMix Creator & Lead Developer* | `Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration, community support, ...` | - | <details><summary>ext. list</summary> `a26,bin,rom`</details>
 
-
+&nbsp;<br/>
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
