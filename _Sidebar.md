@@ -62,36 +62,12 @@
 
 ## ❔ [FAQ](./faq)
 
-<details><summary>App list</summary>
+<details><summary>FAQ sections</summary>
 
 * [Organizing games](#organizing-games)
-  * [How can I add box art or screenshot images for my games?](#how-can-i-add-box-art-or-screenshot-images-for-my-games)
-  * [How can I use a gamelist\.xml to customise game names?](#how-can-i-use-a-gamelistxml-to-customise-game-names)
-  * [I have added new roms to my SD card, why are the games not showing up?](#i-have-added-new-roms-to-my-sd-card-why-are-the-games-not-showing-up)
-  * [How do I add game cheats?](#how-do-i-add-game-cheats)
-  * [What is the optimal way to organize multi\-disk games?](#what-is-the-optimal-way-to-organize-multi-disk-games)
-  * [How can I rename or rearrange consoles or systems?](#how-can-i-rename-or-rearrange-consoles-or-systems)
 * [Troubleshooting](#troubleshooting)
-  * [I just installed CrossMix\-OS, why do some games no longer launch?](#i-just-installed-crossmix-os-why-do-some-games-no-longer-launch)
-  * [Why can't I see my PSX games with \.bin extension ?](#why-cant-i-see-my-psx-games-with-bin-extension-)
-  * [I have upgraded to a newer version of CrossMix and some games are running slower or too fast?](#i-have-upgraded-to-a-newer-version-of-crossmix-and-some-games-are-running-slower-or-too-fast)
-  * [I am stuck in a frozen game/app, how can I get back into CrossMix?](#i-am-stuck-in-a-frozen-gameapp-how-can-i-get-back-into-crossmix)
-  * [I am stuck in a black screen boot\-loop, how can I get back into CrossMix?](#i-am-stuck-in-a-black-screen-boot-loop-how-can-i-get-back-into-crossmix)
-  * [How do I enable logging in RetroArch?](#how-do-i-enable-logging-in-retroarch)
-  * [My WiFi won't connect as it contains special characters, what do I do?](#my-wifi-wont-connect-as-it-contains-special-characters-what-do-i-do)
 * [Saves](#saves)
-  * [How do I add game saves?](#how-do-i-add-game-saves)
-  * [How do I delete save states?](#how-do-i-delete-save-states)
-  * [How do I disable auto\-load save states?](#how-do-i-disable-auto-load-save-states)
-  * [Why does my state slot number get so high? Does it take up a lot of space on my SD?](#why-does-my-state-slot-number-get-so-high-does-it-take-up-a-lot-of-space-on-my-sd)
 * [Emulator settings](#emulator-settings)
-  * [How to configure RetroAchievements?](#how-to-configure-retroachievements)
-  * [How can I disable overlays?](#how-can-i-disable-overlays)
-  * [How can I change a game's scaling or make it fullscreen?](#how-can-i-change-a-games-scaling-or-make-it-fullscreen)
-  * [My PSX controls don't work as expected, what's wrong ?](#my-psx-controls-dont-work-as-expected-whats-wrong-)
-  * [How do I save RetroArch settings?](#how-do-i-save-retroarch-settings)
-  * [How do I reset RetroArch settings to the CrossMix defaults?](#how-do-i-reset-retroarch-settings-to-the-crossmix-defaults)
-  * [How do I remap in\-game controls?](#how-do-i-remap-in-game-controls)
 
 </details>
 
