@@ -22,18 +22,20 @@ Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extension
 
 
 
-<div style="display: flex; justify-content: space-around; align-items: center;">
+
 
 <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">
 <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="30" height="30" ></a>
+
 <a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">
 <img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="30" height="30">
 </a>
+
 <a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">
 <img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="30" height="30">
 </a>
 
-</div>
+
 
 
 
