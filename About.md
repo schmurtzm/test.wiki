@@ -5,7 +5,7 @@
 ![Credits](https://user-images.githubusercontent.com/98862735/179129117-5343b6d6-f4c7-4ae2-8ceb-a93aae65a90f.png)
 
 
-- **Cizia** - *CrossMix Creator & Lead Developer*
+- **Cizia** - *CrossMix Creator & Lead Developer* - 
 <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="18" height="18" style="border-radius: 50%;"></a>
 <a href="https://discord.com/yourserver" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
 <a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
