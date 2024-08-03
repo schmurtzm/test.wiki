@@ -30,40 +30,6 @@
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-
-<h1 align="center">Computers</h1>
-
-![banner computers](https://github.com/user-attachments/assets/d40e4fb9-afe8-415f-8927-275262cc01ef)
-
-
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Amstrad | [Amiga](#CPC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPC.png" width="60"> | `CPC` | video | <details><summary>ext. list</summary> `bin,cpr,dsk,cpc`</details> | None
-Apple | [Mac OS](#Mac-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VMAC.png" width="60"> | `VMAC` | video | <details><summary>ext. list</summary> `img,rom`</details> | None
-Atari | [8bit](#Atari-8bit)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI800.png" width="60"> | `ATARI800` | video | <details><summary>ext. list</summary> `a52,asm,atr,atr.gz,atx,bas,bin, car,cas,com,dcm,rom,xex,xfd, xfd.gz,zip`</details> | <details><summary>Bios list</summary> ATARIOSA.ROM<br>ATARIOSB.ROM<br>ATARIBAS.ROM</details>
-Atari | [ST](#Atari-ST)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARIST.png" width="60"> | `ATARIST` | video | <details><summary>ext. list</summary> `st,stx,ipf,ctr,img,raw,rom, msa,dim`</details> | <details><summary>Bios list</summary> tos.img</details>
-Commodore | [Amiga](#Amiga)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGA.png" width="60"> | `AMIGA` | video | <details><summary>ext. list</summary> `adf,adz,ipf,uae,hdf,hdz,dms, exe,cpio,rom,lha,m3u,zip`</details> | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details>
-Commodore | [Amiga CDTV](#Amiga-CDTV)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGACDTV.png" width="60"> | `AMIGACDTV` | video | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso,wav`</details> | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details>
-Commodore | [Commodore 64](#Commodore-64)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/C64.png" width="60"> | `C64` | video | <details><summary>ext. list</summary> `arc,ark,bin,c64,crt,d64,d71,d81, dmp,g64,lnx,nbz,nib,p00,prg, reu,sda,sfx,t64,tap,z64`</details> | None
-Commodore | [PET](#PET)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPET.png" width="60"> | `CPET` | video | <details><summary>ext. list</summary> `a0,b0,crt,d64,d81,prg,tap,t64`</details> | None
-Commodore | [Plus/4](#Plus-4)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPLUS4.png" width="60"> | `CPLUS4` | video | <details><summary>ext. list</summary> `crt,d64,g64,lnx,prg,tap,z64`</details> | None
-Commodore | [Vic-20](#Vic-20)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIC20.png" width="60"> | `VIC20` | video | <details><summary>ext. list</summary> `crt,d64,prg,t64,tap,d81`</details> | None
-Intelligent Software | [Enterprise 128](#Enterprise-128)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ENTERPRISE.png" width="60"> | `ENTERPRISE` | video | <details><summary>ext. list</summary> `img,dsk,tap,dtf,cas,wav,tvcwav, cdt,tzx,bas,com,trn,128,.`</details> | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Enterprise BIOS</a></details>
-Microsoft | [MSX](#MSX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX.png" width="60"> | `MSX` | video | <details><summary>ext. list</summary> `mx1,rom,dsk,col,cas`</details> | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>
-Microsoft | [MSX2](#MSX2)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX2.png" width="60"> | `MSX2` | video | <details><summary>ext. list</summary> `mx2,rom,cas,dsk`</details> | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>
-Microsoft | [Dos](#PC-Dos)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DOS.png" width="60"> | `DOS` | video | <details><summary>ext. list</summary> `pc(exe|com|iso|bin|mdf|ima| img|gog|dsk|z5|z8|bas|dat), dos(exe|com|iso|bin|mdf|ima| img|gog|dsk|z5|z8|bas|dat), wad,game,zip`</details> | None
-NEC | [PC-8801](#NEC-PC-8801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC88.png" width="60"> | `PC88` | video | <details><summary>ext. list</summary> `d88,88d,m3u`</details> | None
-NEC | [PC-9801](#NEC-PC-9801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC98.png" width="60"> | `PC98` | video | <details><summary>ext. list</summary> `d98,98d,fdi,fdd,2hd,tfd,d88, 88d,hdm,xdf,dup,cmd,hdi, thd,nhd,hdd,hdn`</details> | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/neko_project_ii_kai/#bios">PC98 BIOS</a><br>IMPORTANT: Contrary to the link, the Bios files must be placed in BIOS/np2 NOT in BIOS/np2kai</details>
-Palm | [Palm OS](#Palm-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PALMOS.png" width="60"> | `PALMOS` | video | <details><summary>ext. list</summary> `prc,pdb,pqa,img`</details> | None
-Sharp | [X1](#Sharp-X1)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X1.png" width="60"> | `X1` | video | <details><summary>ext. list</summary> `dx1,2d,2hd,tfd,d88,88d,hdm, xdf,dup,cmd`</details> | <details><summary>Bios list</summary> IPLROM.X1<br>IPLROM.X1T (need to be placed in a folder named xmil within the BIOS folder)</details>
-Sharp | [X68000](#Sharp-X68000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X68000.png" width="60"> | `X68000` | video | <details><summary>ext. list</summary> `dim,img,d88,88d,hdm,dup,2hd, xdf,hdf,cmd,m3u,zip,7z`</details> | <details><summary>Bios list</summary> iplrom.dat<br>cgrom.dat<br>iplrom30.dat (optional)<br>iplromco.dat (optional)<br>iplromxv.dat (optional)<br>(need to be placed in a folder named keropi within the BIOS folder)</details>
-Sinclair | [ZX Spectrum](#ZX-Spectrum)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ZXS.png" width="60"> | `ZXS` | video | <details><summary>ext. list</summary> `csw,dsk,fdi,img,ipf,mgt,rom, rzx,scl,slt,sp,tap,trd,tzx, scl,slt,sna,szx,udi,z80`</details> | None
-Texas Instruments | [TI-83](#TI-83)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TI83.png" width="60"> | `TI83` | video | <details><summary>ext. list</summary> `bin,c,dsk,g,ctg`</details> | <details><summary>Bios list</summary> ti83se.rom<br>ti83plus.rom<br>ti83.rom</details>
-Thomson | [MO/TO](#Thomson-MO/TO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/THOMSON.png" width="60"> | `THOMSON` | video | <details><summary>ext. list</summary> `fd,k7,m7,qd,sap,m5,wav`</details> | None
-Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOTON.png" width="60"> | `VIDEOTON` | video | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Videoton TVC BIOS</a></details>
-
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-
 <h1 align="center">Consoles</h1>
 
 ![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
@@ -103,6 +69,24 @@ SEGA | [SG-1000](#SG-1000)<br><img src="https://raw.githubusercontent.com/cizia6
 SNK | [Neo-Geo](#Neo-Geo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NEOGEO.png" width="60"> | `NEOGEO` | video | <details><summary>ext. list</summary> `chd`</details> | <details><summary>Bios list</summary> neogeo.zip</details>
 SNK | [Neo-Geo-CD](#Neo-Geo-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NEOCD.png" width="60"> | `NEOCD` | video | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso`</details> | <details><summary>Bios list</summary> (000-lo.lo or ng-lo.rom)<br>and (neocd_f.rom or neocd.bin or uni-bioscd.rom)<br>placed in a folder named neocd within the bios folder</details>
 Sony | [Playstation](#Playstation)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PS.png" width="60"> | `PS` | video | <details><summary>ext. list</summary> `iso,bin,ccd,cue,pbp,cbn,img,mdf,m3u,toc,znx,chd`</details> | <details><summary>Bios list</summary> PSXONPSP660.bin<br>scph101.bin<br>scph7001.bin<br>scph5501.bin<br>scph1001.bin</details>
+
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+<h1 align="center">Accessories</h1>
+
+![ADD-ONS-PERIPHERALS](https://user-images.githubusercontent.com/98862735/188319678-b0e38782-ecff-4ac0-b9e8-3ed025c59d1d.png)
+
+Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
+-- | -- | -- | -- | -- | --
+Nintendo | [Super Game Boy](#Super-Game-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SGB.png" width="60"> | `SGB` | video | <details><summary>ext. list</summary> ``</details> | <details><summary>Bios infos</summary> `sgb_bios.bin`</details>
+Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUFAMI.png" width="60"> | `SUFAMI` | video | <details><summary>ext. list</summary> `sfc, st, smc`</details> | <details><summary>Bios infos</summary> `STBIOS.bin`</details>
+
+
+
+
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
@@ -152,6 +136,42 @@ Arcade | [ARC. MAME](#ARC.-MAME)<br><img src="https://raw.githubusercontent.com/
 Arcade | [MAME2010](#MAME2010)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2010.png" width="60"> | `MAME2010` | video | <details><summary>ext. list</summary> ``</details> | None
 Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DAPHNE.png" width="60"> | `DAPHNE` | video | <details><summary>ext. list</summary> `daphne(m2v|ogg)`</details> | None
 
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+<h1 align="center">Computers</h1>
+
+![banner computers](https://github.com/user-attachments/assets/d40e4fb9-afe8-415f-8927-275262cc01ef)
+
+
+Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
+-- | -- | -- | -- | -- | --
+Amstrad | [Amiga](#CPC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPC.png" width="60"> | `CPC` | video | <details><summary>ext. list</summary> `bin,cpr,dsk,cpc`</details> | None
+Apple | [Mac OS](#Mac-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VMAC.png" width="60"> | `VMAC` | video | <details><summary>ext. list</summary> `img,rom`</details> | None
+Atari | [8bit](#Atari-8bit)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI800.png" width="60"> | `ATARI800` | video | <details><summary>ext. list</summary> `a52,asm,atr,atr.gz,atx,bas,bin, car,cas,com,dcm,rom,xex,xfd, xfd.gz,zip`</details> | <details><summary>Bios list</summary> ATARIOSA.ROM<br>ATARIOSB.ROM<br>ATARIBAS.ROM</details>
+Atari | [ST](#Atari-ST)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARIST.png" width="60"> | `ATARIST` | video | <details><summary>ext. list</summary> `st,stx,ipf,ctr,img,raw,rom, msa,dim`</details> | <details><summary>Bios list</summary> tos.img</details>
+Commodore | [Amiga](#Amiga)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGA.png" width="60"> | `AMIGA` | video | <details><summary>ext. list</summary> `adf,adz,ipf,uae,hdf,hdz,dms, exe,cpio,rom,lha,m3u,zip`</details> | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details>
+Commodore | [Amiga CDTV](#Amiga-CDTV)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGACDTV.png" width="60"> | `AMIGACDTV` | video | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso,wav`</details> | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details>
+Commodore | [Commodore 64](#Commodore-64)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/C64.png" width="60"> | `C64` | video | <details><summary>ext. list</summary> `arc,ark,bin,c64,crt,d64,d71,d81, dmp,g64,lnx,nbz,nib,p00,prg, reu,sda,sfx,t64,tap,z64`</details> | None
+Commodore | [PET](#PET)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPET.png" width="60"> | `CPET` | video | <details><summary>ext. list</summary> `a0,b0,crt,d64,d81,prg,tap,t64`</details> | None
+Commodore | [Plus/4](#Plus-4)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPLUS4.png" width="60"> | `CPLUS4` | video | <details><summary>ext. list</summary> `crt,d64,g64,lnx,prg,tap,z64`</details> | None
+Commodore | [Vic-20](#Vic-20)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIC20.png" width="60"> | `VIC20` | video | <details><summary>ext. list</summary> `crt,d64,prg,t64,tap,d81`</details> | None
+Intelligent Software | [Enterprise 128](#Enterprise-128)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ENTERPRISE.png" width="60"> | `ENTERPRISE` | video | <details><summary>ext. list</summary> `img,dsk,tap,dtf,cas,wav,tvcwav, cdt,tzx,bas,com,trn,128,.`</details> | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Enterprise BIOS</a></details>
+Microsoft | [MSX](#MSX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX.png" width="60"> | `MSX` | video | <details><summary>ext. list</summary> `mx1,rom,dsk,col,cas`</details> | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>
+Microsoft | [MSX2](#MSX2)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX2.png" width="60"> | `MSX2` | video | <details><summary>ext. list</summary> `mx2,rom,cas,dsk`</details> | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>
+Microsoft | [Dos](#PC-Dos)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DOS.png" width="60"> | `DOS` | video | <details><summary>ext. list</summary> `pc(exe|com|iso|bin|mdf|ima| img|gog|dsk|z5|z8|bas|dat), dos(exe|com|iso|bin|mdf|ima| img|gog|dsk|z5|z8|bas|dat), wad,game,zip`</details> | None
+NEC | [PC-8801](#NEC-PC-8801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC88.png" width="60"> | `PC88` | video | <details><summary>ext. list</summary> `d88,88d,m3u`</details> | None
+NEC | [PC-9801](#NEC-PC-9801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC98.png" width="60"> | `PC98` | video | <details><summary>ext. list</summary> `d98,98d,fdi,fdd,2hd,tfd,d88, 88d,hdm,xdf,dup,cmd,hdi, thd,nhd,hdd,hdn`</details> | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/neko_project_ii_kai/#bios">PC98 BIOS</a><br>IMPORTANT: Contrary to the link, the Bios files must be placed in BIOS/np2 NOT in BIOS/np2kai</details>
+Palm | [Palm OS](#Palm-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PALMOS.png" width="60"> | `PALMOS` | video | <details><summary>ext. list</summary> `prc,pdb,pqa,img`</details> | None
+Sharp | [X1](#Sharp-X1)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X1.png" width="60"> | `X1` | video | <details><summary>ext. list</summary> `dx1,2d,2hd,tfd,d88,88d,hdm, xdf,dup,cmd`</details> | <details><summary>Bios list</summary> IPLROM.X1<br>IPLROM.X1T (need to be placed in a folder named xmil within the BIOS folder)</details>
+Sharp | [X68000](#Sharp-X68000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X68000.png" width="60"> | `X68000` | video | <details><summary>ext. list</summary> `dim,img,d88,88d,hdm,dup,2hd, xdf,hdf,cmd,m3u,zip,7z`</details> | <details><summary>Bios list</summary> iplrom.dat<br>cgrom.dat<br>iplrom30.dat (optional)<br>iplromco.dat (optional)<br>iplromxv.dat (optional)<br>(need to be placed in a folder named keropi within the BIOS folder)</details>
+Sinclair | [ZX Spectrum](#ZX-Spectrum)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ZXS.png" width="60"> | `ZXS` | video | <details><summary>ext. list</summary> `csw,dsk,fdi,img,ipf,mgt,rom, rzx,scl,slt,sp,tap,trd,tzx, scl,slt,sna,szx,udi,z80`</details> | None
+Texas Instruments | [TI-83](#TI-83)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TI83.png" width="60"> | `TI83` | video | <details><summary>ext. list</summary> `bin,c,dsk,g,ctg`</details> | <details><summary>Bios list</summary> ti83se.rom<br>ti83plus.rom<br>ti83.rom</details>
+Thomson | [MO/TO](#Thomson-MO/TO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/THOMSON.png" width="60"> | `THOMSON` | video | <details><summary>ext. list</summary> `fd,k7,m7,qd,sap,m5,wav`</details> | None
+Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOTON.png" width="60"> | `VIDEOTON` | video | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Videoton TVC BIOS</a></details>
+
+
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 <h1 align="center">Ports</h1>
@@ -183,20 +203,6 @@ Virtual | [OpenBOR](#OpenBOR)<br><img src="https://raw.githubusercontent.com/ciz
 Virtual | [Pico-8](#Pico-8)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PICO.png" width="60"> | `PICO` | video | <details><summary>ext. list</summary> `p8, png`</details> | None
 Virtual | [ScummVM](#ScummVM)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SCUMMVM.png" width="60"> | `SCUMMVM` | video | <details><summary>ext. list</summary> `svm, scummvm(scummvm), residualvm(residualvm)`</details> | <details><summary>Bios infos</summary>scummvm folder (included in CrossMix)</details>
 Virtual | [TIC-80](#TIC-80)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TIC.png" width="60"> | `TIC` | video | <details><summary>ext. list</summary> `tic`</details> | None
-
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-
-
-<h1 align="center">Accessories</h1>
-
-![ADD-ONS-PERIPHERALS](https://user-images.githubusercontent.com/98862735/188319678-b0e38782-ecff-4ac0-b9e8-3ed025c59d1d.png)
-
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Nintendo | [Super Game Boy](#Super-Game-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SGB.png" width="60"> | `SGB` | video | <details><summary>ext. list</summary> ``</details> | <details><summary>Bios infos</summary> `sgb_bios.bin`</details>
-Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUFAMI.png" width="60"> | `SUFAMI` | video | <details><summary>ext. list</summary> `sfc, st, smc`</details> | <details><summary>Bios infos</summary> `STBIOS.bin`</details>
-
-
 
 --------------------------
 

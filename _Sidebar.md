@@ -24,13 +24,13 @@
 
 <details><summary>Emu list</summary>
 
-  * [Computers](emulators#Computers)
   * [Consoles](emulators#Consoles)
+  * [Accessories](emulators#Accessories)
   * [Handhelds](emulators#Handhelds)
   * [Arcade](emulators#Arcade)
+  * [Computers](emulators#Computers)
   * [Ports](emulators#Ports)
   * [Virtual Machines](emulators#Virtual-Machines)
-  * [Accessories](emulators#Accessories)
 
 </details>
 
