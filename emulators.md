@@ -1590,8 +1590,9 @@ button in the bottom left corner of the play window and choose ‘save link as�
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
-&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
 | Previous: [[PortMaster]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[PortMaster]]
 |---------------------------|---------------------------|---------------------------|
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
