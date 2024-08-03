@@ -26,9 +26,6 @@
 
 > polyvalent, Nevrdid improves the quality of binaries and features embedded in CrossMix. Thanks to his work, we have saving default core per game, mGBA standalone, Advance Mame and many other contributions.
 
-*Cobalt and Nevrdid also support the community and participate to many technical aspect of CrossMix-OS.*
-
-
 
 Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
 -- | -- | -- | -- | -- | --
