@@ -143,3 +143,6 @@ For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into 
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+
+<p align="center"><sup><a href="#page-top">Back to top</a></sup></p>
