@@ -117,7 +117,7 @@
   * [Make feature requests](Contributing#make-feature-requests)
   * [Make pull request](Contributing#make-pull-request)
   * [Improve CrossMix Wiki](Contributing#improve-crossmix-wiki)
-  * [Contribute by making a donation](Contributing#contribute-by-making-a-donation)
+  * [Donation](Contributing#contribute-by-making-a-donation)
 
 
 </details>
