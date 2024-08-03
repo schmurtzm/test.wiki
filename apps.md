@@ -16,7 +16,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 - **Overlays selector**: Configure your default display for all platforms.
 - **PSX Analog detector**: Detects PSX games compatible with analog sticks and sets the right controller configuration.
 
-### LEDs Section
+## LEDs Section
 
 - Configure default LED behavior (persistent after reboot).
 
@@ -388,39 +388,39 @@ For example:
 ---------------------------------------------------------------------------------------------------------------------------------------------
 To complete:
 
-# EmuCleaner
+## EmuCleaner
 
 - Automatically displays emulators with present ROMs and hides others.
 - Run EmuClean after adding a pack of games to update emulator visibility.
 
-# Bootlogo
+## Bootlogo
 
 - Choose and flash your own boot logo with basic verification (file size, format, resolution).
 - Add your own logos to `SDCARD/Apps/BootLogo/Images`.  
 
 **Note: this is not compatible with firmwares after 1.0.4 hotfix 6**
 
-# Screen Recorder
+## Screen Recorder
 
 - Capture your screen by launching the app. Launch again to stop recording.
 
-# Moonlight
+## Moonlight
 
 - Stream your PC screen to your TrimUI Smart Pro.
 
-# PortMaster
+## PortMaster
 
 - Manage and install new ports.
 
-# USB Storage Mount
+## USB Storage Mount
 
 - Access your SD card without removing it from your TrimUI Smart Pro by connecting it via USB.
 
-# Random Game Picker
+## Random Game Picker
 
 - Will choose a random game for you (Press A to launch, X to skip, B to quit)
 
-# Video & Music player
+## Video & Music player
 
 
 
