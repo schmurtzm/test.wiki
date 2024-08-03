@@ -31,10 +31,8 @@
 
 > polyvalent, Nevrdid improves the quality of binaries and features embedded in CrossMix. Thanks to his work, we have saving default core per game, mGBA standalone, Advance Mame and many other contributions.
 
+---
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-**Cizia** | <img src="https://avatars.githubusercontent.com/u/65132371" width="30">| *CrossMix Creator & Lead Developer* | `Actively working to create new features, improve the binaries, build structure, create a simplified installation process, documentation, retroarch configuration, community support, ...` | - | <details><summary>ext. list</summary> `a26,bin,rom`</details>
 
 &nbsp;<br/>
 
