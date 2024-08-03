@@ -1591,7 +1591,7 @@ button in the bottom left corner of the play window and choose â€˜save link asâ€
 </td></table>
 
 
-&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/><p align="left" style="display:inline;">Previous: [[PortMaster]]</p><p align="right" style="display:inline;">Next up: [[PortMaster]]<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/><p align="left" style="display:inline;">Previous: [[PortMaster]]</p><p align="right" style="display:inline;">Next up: [[PortMaster]]</p><br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
 
 <p align="center"><sup><a href="#page-top">Back to top</a></sup></p>
