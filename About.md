@@ -22,7 +22,7 @@ Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extension
 
 
 
-<div style="display: flex; justify-content: space-around; align-items: center;">
+<div style="display: flex;  align-items: center;">
   <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">
     <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="30" height="30" >
   </a>
