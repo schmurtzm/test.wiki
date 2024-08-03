@@ -45,3 +45,20 @@ Welcome to the CrossMix wiki! Take a look in the sidebar to navigate!
 ## 🛈 [About](./About)
 
 ## 🎁 [Contributing](./Contributing)
+
+
+
+
+
+
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|                      |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Installation]]
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+
+<p align="center"><sup><a href="Installation#page-top">Back to top</a></sup></p>
