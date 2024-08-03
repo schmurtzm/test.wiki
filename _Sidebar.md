@@ -62,7 +62,7 @@
 
 ## ❔ [FAQ](./faq)
 
-
+<details><summary>App list</summary>
 
 * [Organizing games](#organizing-games)
   * [How can I add box art or screenshot images for my games?](#how-can-i-add-box-art-or-screenshot-images-for-my-games)
@@ -85,9 +85,15 @@
   * [How do I disable auto\-load save states?](#how-do-i-disable-auto-load-save-states)
   * [Why does my state slot number get so high? Does it take up a lot of space on my SD?](#why-does-my-state-slot-number-get-so-high-does-it-take-up-a-lot-of-space-on-my-sd)
 * [Emulator settings](#emulator-settings)
+  * [How to configure RetroAchievements?](#how-to-configure-retroachievements)
+  * [How can I disable overlays?](#how-can-i-disable-overlays)
+  * [How can I change a game's scaling or make it fullscreen?](#how-can-i-change-a-games-scaling-or-make-it-fullscreen)
+  * [My PSX controls don't work as expected, what's wrong ?](#my-psx-controls-dont-work-as-expected-whats-wrong-)
+  * [How do I save RetroArch settings?](#how-do-i-save-retroarch-settings)
+  * [How do I reset RetroArch settings to the CrossMix defaults?](#how-do-i-reset-retroarch-settings-to-the-crossmix-defaults)
+  * [How do I remap in\-game controls?](#how-do-i-remap-in-game-controls)
 
-
-
+</details>
 
 ## 🔧 [Advanced Guides](./Advanced-Guides)
 <details><summary>Guides</summary>
