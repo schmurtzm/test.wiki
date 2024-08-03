@@ -42,7 +42,7 @@ Helping CrossMix project can also be made by improving the CrossMix's Wiki: only
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-### Contribute
+### Contribute by making a donation
 
 If you enjoy CrossMix work and want to support the countless hours/days invested, here are CrossMix sponsors:
 

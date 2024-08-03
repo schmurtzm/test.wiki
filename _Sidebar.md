@@ -112,10 +112,12 @@
 
 <details><summary>Contribute ways</summary>
 
-  * [CrossMix Team](About#Core-team)
-  * [Acknowledgements](About#Community-Credits---Acknowledgements)
-  * [Contact us](About#Contact-Us)
-  * [Support CrossMix](About#Arcade)
+  * [Help the community](#help-the-community)
+  * [Be demanding\!](#be-demanding)
+  * [Make feature requests](#make-feature-requests)
+  * [Make pull request](#make-pull-request)
+  * [Improve CrossMix Wiki](#improve-crossmix-wiki)
+  * [Contribute by making a donation](#contribute-by-making-a-donation)
 
 
 </details>
