@@ -1592,7 +1592,7 @@ button in the bottom left corner of the play window and choose ‘save link as�
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[PortMaster]] |                                              <sup><a href="Emulators#page-top">Back to top</a></sup>                                                 | Next up: [[PortMaster]]
+| Previous: [[Installation]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[PortMaster]]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
