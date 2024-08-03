@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 
 <h1 align="center">Core team</h1>
 
