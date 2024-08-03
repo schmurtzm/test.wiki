@@ -259,7 +259,7 @@ Simply copy this folder when you want to backup your data.
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-|                    |                                              <sup><a href="wiki#page-top">Back to top</a></sup>                                                 | >Next up: [[Installation]]
+|                    |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | >Next up: [[Installation]]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
