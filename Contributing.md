@@ -51,6 +51,6 @@ If you enjoy CrossMix work and want to support the countless hours/days invested
 - [![ko-fi](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/_assets/readme/ko-fi.png)](https://ko-fi.com/H2H7YPH3H)
 
 CrossMix will always stay free, without paywall and open souce. 
-Donation are a much-appreciated gesture, a source of motivation and will allows to invest in dev devices and some technical architecture costs.
+Donation are a much-appreciated gesture ❤️, a source of motivation and will allows to invest in dev devices and some technical architecture costs.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
