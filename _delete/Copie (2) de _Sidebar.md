@@ -59,7 +59,7 @@
 
 </details>
 
-## ❔ [FAQ](./faq)
+## ❔ [FAQ](./FAQ)
 
 ## ⌨️ [Shortcuts](./shortcuts)
 

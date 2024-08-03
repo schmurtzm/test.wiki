@@ -60,7 +60,7 @@
 
 ## ⌨️ [Shortcuts](./shortcuts)
 
-## ❔ [FAQ](./faq)
+## ❔ [FAQ](./FAQ)
 
 <details><summary>FAQ sections</summary>
 
