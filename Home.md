@@ -261,3 +261,5 @@ Simply copy this folder when you want to backup your data.
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+<a href="#page-top">Back to top</a>
