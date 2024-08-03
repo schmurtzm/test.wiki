@@ -20,21 +20,21 @@
 
 
 
-## 🎮 [Emulators](./emulators)
+## 🎮 [Emulators](./Emulators)
 
 <details><summary>Emu list</summary>
 
-  * [Consoles](emulators#Consoles)
-  * [Accessories](emulators#Accessories)
-  * [Handhelds](emulators#Handhelds)
-  * [Arcade](emulators#Arcade)
-  * [Computers](emulators#Computers)
-  * [Ports](emulators#Ports)
-  * [Virtual Machines](emulators#Virtual-Machines)
+  * [Consoles](Emulators#Consoles)
+  * [Accessories](Emulators#Accessories)
+  * [Handhelds](Emulators#Handhelds)
+  * [Arcade](Emulators#Arcade)
+  * [Computers](Emulators#Computers)
+  * [Ports](Emulators#Ports)
+  * [Virtual Machines](Emulators#Virtual-Machines)
 
 </details>
 
-## <img src="https://avatars.githubusercontent.com/u/96267164?s=200&v=4" width="20"> [PortMaster](./portmaster)
+## <img src="https://avatars.githubusercontent.com/u/96267164?s=200&v=4" width="20"> [PortMaster](./PortMaster)
 
 ## :iphone: [Apps](./apps)
 
@@ -51,7 +51,7 @@
   * [Bootlogo](apps#bootlogo)
   * [Screen Recorder](apps#screen-recorder)
   * [Moonlight](apps#moonlight)
-  * [PortMaster](apps#portmaster)
+  * [PortMaster](apps#PortMaster)
   * [USB Storage Mount](apps#usb-storage-mount)
   * [Random Game Picker](apps#random-game-picker)
   * [Video &amp; Music player](apps#video--music-player)
