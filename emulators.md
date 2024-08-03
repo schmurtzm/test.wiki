@@ -1607,4 +1607,10 @@ button in the bottom left corner of the play window and choose â€˜save link asâ€
 <p align="center"><sup><a href="#page-top">Back to top</a></sup></p>
 
 
-Previous: [[PortMaster]]<p align="right" style="float:right;">Next up: [[PortMaster]]</p>
+<table width="100%">
+  <tr>
+    <td>Previous: [[PortMaster]]</td>
+    <td align="right">Next up: [[PortMaster]]</td>
+  </tr>
+</table>
+
