@@ -72,7 +72,9 @@
 
 <img src="https://avatars.githubusercontent.com/u/9919?s=60" alt="GitHub">
 
-A perfect way to mention something about CrossMix-OS project, it can be a bug or a feature request. If you need help and your problem is more about support, then prioritize one of the channels listed below.
+A perfect way to mention something about CrossMix-OS project, it can be a bug or a feature request. 
+
+⚠ If you need help and your problem is more about support, then prioritize one of the channels listed below.
 
 1. Login to Github, then got to [CrossMix issues page](https://github.com/cizia64/CrossMix-OS/issues)
 
