@@ -53,20 +53,19 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 ## User Interface
 
-- **Best Collection**: Improve look & feel of best collections by adding platform folder icons and platform renaming.
+- **Best Collection**: Improve look & feel of Best collections by adding platform folder icons and platform renaming.
 - **Start Tab**: Select the default tab at boot (Best, Game, Favorite, etc.).
 - **Refresh System Tools Menu**: To refresh System Tools Menu (will detect new scripts, new wallpaper/icon packs).
 
 
 # SSH
 
-
 ![SSHBanner](https://github.com/OnionUI/Onion/assets/47260768/903ea3ab-00fb-4c01-857a-ca5b5ae24f08)
 
 ## Overview
 SSH provides a secure command line method to communicate with your TrimUI Smart Pro.
 
-SFTP provides a secure file transfer method
+SFTP is included and provides a secure file transfer method
 
 ## Features
 
@@ -90,13 +89,13 @@ Go in `System Tools` -> `NETWORK` -> `SSH` -> `SSH - enable`
 
 
 ## Logging in
-Once you've activated your SSH server in Tweaks you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
+Once you've activated your SSH server in "System Tools" you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
 
 
 
-## Authentication help
+## Authentication
 
   > The default username will be `root`
 
@@ -125,9 +124,9 @@ Much like the HTTP server, FTP provides a method of transferring files between y
 Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
 
 ## Logging in
-Once you've activated your FTP server in Tweaks you'll now be able to connect using software such as Filezilla, CuteFTP, WinSCP, FireFTP. You'll also be able to use an SFTP client to transfer files securely if SSH is also enabled.
+Once you've activated your FTP server in "System Tools" you'll now be able to connect using software such as Filezilla, CuteFTP, WinSCP, FireFTP. You'll also be able to use an SFTP client to transfer files securely if SSH is also enabled.
 
-You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
+You can simply use "TSP" as target network address otherwise you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
 
 ## Authentication help
@@ -177,10 +176,14 @@ Once you've activated SFTPGo in System Tools you'll now be able to browse to the
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
-
-
 Open up your favourite web browser and browse to  http://TSP:8080 !
-You can login with the default username of `admin` and password of `admin`
+
+## Authentication help
+
+  > The default username will be `admin`
+
+  > The default password will be `admin` 
+
 
 ## Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It may not be advisable to use the fileserver on Public/Open WIFI!
@@ -287,7 +290,7 @@ Go in `System Tools` -> `NETWORK` -> `SMB` -> `TELNET Server - enable`
 
 
 ## Logging in
-Once you've activated your telnet server in Tweaks you'll now be able to connect 
+Once you've activated your telnet server in "System Tools" you'll now be able to connect 
 
 On Windows without any client you can run a cmd and type `telnet TSP` however using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client will give better results.
 
