@@ -259,7 +259,7 @@ CrossMix-OS still has many overlays to implement. This tutorial will explain how
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[Advanced Guides]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[About]]
+| Previous: [[FAQ]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[About]]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
