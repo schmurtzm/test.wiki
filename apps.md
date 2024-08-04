@@ -408,7 +408,7 @@ For example:
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-To complete:
+*To complete:*
 ---
 
 
@@ -426,7 +426,7 @@ To complete:
 
 ## Screen Recorder
 
-- Capture your screen by launching the app. Launch again to stop recording.
+- Capture your screen by launching the app. Press L1 + R1 to stop recording or launch the app again.
 
 ## Moonlight
 
@@ -446,7 +446,25 @@ To complete:
 
 ## Video & Music player
 
+- CrossMix includes its own Music and Video players based on mpv 0.32.0 (This version is a little old, itdoesn't support lua scripts).
+music player supports playlists, wav, mp3, flac ,ogg,m3u...
+Pressing X allows to have a kind of visual equalizer, credits : https://blog.fraggod.net/2018/04/12/mpv-audio-visualization.html
+Libretro ffmpeg cores is slow for videos, the visual for music is fun (but in low resolution)
+mpv can read 1080p video really well
+mpv has been configured to resume video at the same time position
 
+mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (credits: PortMaster)
+
+> *Controls :*
+> ```
+> A/B/Start = play pause
+> up = seek 1 minute forward
+> down = seek 1 minute backward
+> left = seek 5 seconds backward
+> right = seek 5 seconds forward
+> l1/r1 = prev / next track
+> Menu = exit
+> ```
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
