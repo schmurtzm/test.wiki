@@ -20,7 +20,7 @@
 <a href="https://discordapp.com/users/1141823829753200650" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
 <a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
 
-> Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
+> *Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
 
 ---
 
@@ -29,7 +29,7 @@
 <a href="https://discordapp.com/users/931144337616670720" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
 <a href="https://www.reddit.com/user/Nevrdiid/" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
 
-> polyvalent, Nevrdid improves the quality of binaries and features embedded in CrossMix. Thanks to his work, we have saving default core per game, mGBA standalone, Advance Mame and many other contributions.
+> *Polyvalent, Nevrdid improves the quality of binaries and features embedded in CrossMix. Thanks to his work, we have saving default core per game, mGBA standalone, Advance Mame and many other contributions.
 
 ---
 
