@@ -89,7 +89,7 @@ Go in `System Tools` -> `NETWORK` -> `SSH` -> `SSH - enable`
 
 
 ## Logging in
-Once you've activated your SSH server in "System Tools" you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
+Once you've activated your SSH server in "System Tools" you'll now be able to connect using software such as [PuTTY](https://www.putty.org/), SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
 
@@ -232,7 +232,7 @@ When `SMB Server (secure)` is enabled:
 
 Samba will provide you a streamlined method of transferring files across to your device. The folders you can access will be hosted by the device, and will be accessible through your file browser within Windows/Linux.
 
-Once you've enabled Samba within tweaks, it will instantly activate. 
+Once you've enabled Samba within "System Tools", it will instantly activate. 
 
 To browse to your shared folders within windows:
 
@@ -292,7 +292,7 @@ Go in `System Tools` -> `NETWORK` -> `SMB` -> `TELNET Server - enable`
 ## Logging in
 Once you've activated your telnet server in "System Tools" you'll now be able to connect 
 
-On Windows without any client you can run a cmd and type `telnet TSP` however using software such as PuTTY, SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client will give better results.
+On Windows without any client you can run a cmd and type `telnet TSP` however using software such as [PuTTY](https://www.putty.org/), SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client will give better results.
 
 If "TSP" doesn't work as target address, you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
