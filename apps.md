@@ -97,9 +97,9 @@ You can simply use "TSP" as target network address otheriwse you'll need the IP 
 
 ## Authentication
 
-  > The default username will be `root`
+  > Default username: `root`
 
-  > The default password will be `tina` 
+  > Default password: `tina` 
 
 
 ## Security
@@ -131,9 +131,9 @@ You can simply use "TSP" as target network address otherwise you'll need the IP 
 
 ## Authentication help
 
-  > The default username will be `trimui`
+  > Default username: `trimui`
 
-  > The default password will be `trimui` 
+  > Default password: `trimui` 
 
 
 ## Notes
@@ -180,9 +180,9 @@ Open up your favourite web browser and browse to  http://TSP:8080 !
 
 ## Authentication help
 
-  > The default username will be `admin`
+  > Default username: `admin`
 
-  > The default password will be `admin` 
+  > Default password: `admin` 
 
 
 ## Security
@@ -223,9 +223,9 @@ Go in `System Tools` -> `NETWORK` -> `SMB` -> `SMB Server (secure) - enable`
 
 When `SMB Server (secure)` is enabled:
 
-  > The default username will be `root`
+  > Default username: `root`
 
-  > The default password will be `trimui` 
+  > Default password: `trimui` 
 
 
 ## Usage
@@ -299,9 +299,9 @@ If "TSP" doesn't work as target address, you'll need the IP of the device, found
 
 ## Authentication help
 
-  > The default username will be `root`
+  > Default username: `root`
 
-  > The default password will be `tina` 
+  > Default password: `tina` 
 
 ## Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your CrossMix safe. It is not recommended you use telnet on an insecure WIFI network that is open or public as traffic is unencrypted and transported in plain text, for this reason we strongly recommend you toggle telnet off when you're on the move!
