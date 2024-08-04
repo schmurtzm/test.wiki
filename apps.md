@@ -386,7 +386,7 @@ Allows to download covers in background, which means that you can use your TrimU
 
 ### ScreenScraper: account settings
 
-Having a screenscraper account set allows faster scraping and less errors. You can set it by editing the file sdcard/System/etc/scraper.json then fill the following fields: screenscraper_username & screenscraper_password
+Having a screenscraper account set allows faster scraping and less errors. You can set it by editing the file `sdcard/System/etc/scraper.json` then fill the following fields: `screenscraper_username` & `screenscraper_password`
 
 
 For example:
