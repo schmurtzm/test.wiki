@@ -26,7 +26,7 @@ As a completely free and open-source platform, CrossMix-OS invites you to explor
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-&nbsp;<br/>&nbsp;<br/>
+&nbsp;<br/>
 
 # Getting Started
 
@@ -36,7 +36,7 @@ Welcome to the CrossMix wiki! Take a look in the sidebar to navigate or just bel
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-&nbsp;<br/>&nbsp;<br/>
+&nbsp;<br/>
 
 # Table of contents
 
