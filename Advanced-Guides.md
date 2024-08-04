@@ -96,7 +96,7 @@ You can easily use the "Best Demo Collection" folder as template to create your 
 - Update core_folders.csv with core config path (will be used to find "directory override" in subolfolders (FolderOverrideFinder.sh))
 - Update emulator database: SDCARD\System\usr\trimui\scripts\emulators_list.db (will be used to rename emu labels in System Tools)
 - run _assets\scripts\gitkeep_generator.ps1 (to keep empty folders in Github)
-- Document this new emulator in wiki emulators section (in table and in detailed description below)
+- Document this new emulator in wiki emulators section (in table and in detailed description below the tables)
 
 
 

@@ -10,7 +10,7 @@
 
 # Introduction
 
-Welcome to CrossMix-OS, the OS which elevates your TrimUI Smart Pro to new heights. 
+CrossMix-OS, the OS which elevates your TrimUI Smart Pro to new heights. 
 
 CrossMix-OS uses stock user interface with refined configurations, new features, new emulators and new apps.
 
@@ -25,23 +25,18 @@ As a completely free and open-source platform, CrossMix-OS invites you to explor
 Welcome to the CrossMix wiki! Take a look in the sidebar to navigate!
 
 
-## 🛠️ [Installation](./Installation)
+Table of contents
 
-## 🎮 [Emulators](./Emulators)
 
-## <img src="https://avatars.githubusercontent.com/u/96267164?s=200&v=4" width="20"> [PortMaster](./PortMaster)
-
-## :iphone: [Apps](./apps)
-
-## ⌨️ [Shortcuts](./shortcuts)
-
-## ❔ [FAQ](./FAQ)
-
-## 🔧 [Advanced Guides](./Advanced-Guides)
-
-## 🛈 [About](./About)
-
-## 🎁 [Contributing](./Contributing)
+ 🛠️ [Installation](./Installation)
+ 🎮 [Emulators](./Emulators)
+ <img src="https://avatars.githubusercontent.com/u/96267164?s=200&v=4" width="20"> [PortMaster](./PortMaster)
+ :iphone: [Apps](./apps)
+ ⌨️ [Shortcuts](./shortcuts)
+ ❔ [FAQ](./FAQ)
+ 🔧 [Advanced Guides](./Advanced-Guides)
+ 🛈 [About](./About)
+ 🎁 [Contributing](./Contributing)
 
 
 
