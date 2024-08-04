@@ -82,28 +82,28 @@ It can take a couple of minutes depending on the size and speed of the card and 
 
 # **To update from a previous CrossMix Version**
 - Run chkdsk/fsck on your SD card first (as there are many bad SD cards, it's always a good idea to check for errors) (use a genuine, name-brand SD card and not the stock one sold with your console)
-- Copy the archive "CrossMix-OS_v1.x.x.zip" (⚠not extracted⚠) on SD card root
+- Copy the archive "CrossMix-OS_v1.x.x.zip" (⚠ archive not extracted ⚠) on SD card root
 - ⚠ Update the file `_FirmwareCheck.sh` located in `System/starts` with the new version from the archive "CrossMix-OS_v1.x.x.zip" or [from here](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/System/starts/_FirmwareCheck.sh)⚠.
 - At reboot the update will be automatically installed
 
-### Notes about the automatic update:
-
-The decompression time is around 4 minutes with a good SD card (it can be longer depending the SD quality).
-
-The following folders are not modified during the update: 
-```
-- SDCARD/Data
-- SDCARD/BIOS
-- SDCARD/Best
-- SDCARD/Imgs
-- SDCARD/Roms
-```
-
-The automatic update process will move your previous files in "SDCARD/_Updates" folder. You'll also find the migration log in this directory.
-
-The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied from the backup to the new installation.
-
-After an update, it is recommended to keep this "_Updates" folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete this "_update" directory to free up storage space on your SD card.
+> ### Notes about the automatic update:
+> 
+> The decompression time is around 4 minutes with a good SD card (it can be longer depending the SD quality).
+> 
+> The following folders are not modified during the update: 
+> ```
+> - SDCARD/Data
+> - SDCARD/BIOS
+> - SDCARD/Best
+> - SDCARD/Imgs
+> - SDCARD/Roms
+> ```
+> 
+> The automatic update process will move your previous files in "SDCARD/_Updates" folder. You'll also find the migration log in this directory.
+> 
+> The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied from the backup to the new installation.
+> 
+> After an update, it is recommended to keep this "_Updates" folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete > this "_update" directory to free up storage space on your SD card.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
