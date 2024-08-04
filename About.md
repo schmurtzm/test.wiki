@@ -74,7 +74,7 @@
 
 A perfect way to mention something about CrossMix-OS project, it can be a bug or a feature request. 
 
-⚠ If you need help and your problem is more about support, then prioritize one of the channels listed below.
+⚠ If you need help and your problem is not related to the project itself but more about support, then prioritize one of the channels listed below.
 
 1. Login to Github, then got to [CrossMix issues page](https://github.com/cizia64/CrossMix-OS/issues)
 
