@@ -19,7 +19,7 @@ Table of Contents
 
 
 
-<h1 align="center">Advanced Us ers</h1>
+<h1 align="center">Advanced Users</h1>
 
 ![Advanced](https://user-images.githubusercontent.com/98862735/178853223-10d53d46-3d80-4d44-95d6-3cd345a730e1.png)
 
