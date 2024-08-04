@@ -103,7 +103,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 > 
 > The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied from the backup to the new installation.
 > 
-> After an update, it is recommended to keep this `_Updates` folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete > this `_update` directory to free up storage space on your SD card.
+> After an update, it is recommended to keep this `_Updates` folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete this `_update` directory to free up storage space on your SD card.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
