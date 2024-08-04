@@ -330,7 +330,9 @@ Using WiFi, this app allows you to download game covers without even touching yo
 - Find game match even if your rom is not well named thanks to ScreenScraper CRC search
 
 
-![](https://raw.githubusercontent.com/schmurtzm/TrimUI-Smart-Pro/main/_assets/scraper.webp)<br /> *Summary screen at end of the scraping*
+| <img src="https://raw.githubusercontent.com/schmurtzm/TrimUI-Smart-Pro/main/_assets/scraper.webp" width="300">|
+| ------------------------- |
+
 
 ## Usage
 
