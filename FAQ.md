@@ -35,14 +35,14 @@ If you want to scrape images from your PC, follow this guide initially done for 
 To create a gamelist.xml, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
 
 > Troubleshooting: 
-> After adding the miyoogamelist.xml to your rom folder you will need to `Refresh all roms` from the Games tab (press <kbd>SELECT</kbd> to open the context menu). 
+> After adding the gamelist.xml to your rom folder you will need to `Refresh all roms` from the Games tab (press <kbd>SELECT</kbd> to open the context menu). 
 > If the list is still not being loaded, ensure that the `extlist` in the `Emu/<systemname>/config.json` is populated with all appropriate rom extensions for your games (i.e. `"extlist":"zip|ZIP"`)
 
 > Important: 
 > The guide includes a "cleanup" script for use with [xmlstarlet](http://xmlstar.sourceforge.net/) but an issue with viewing PDF files in a browser means the script does not copy well. Either open the PDF in a reader application (i.e. Adobe Acrobat) or use [this batch file](https://github.com/OnionUI/Onion/files/9050636/gamelist.xml-to-miyoogamelist.xml-Clean-Up-Script.zip) to run the script
 
 
-**Note**: There is an **alternate method** of creating the '**miyoogamelist.xml**' file using a simple _PowerShell script_ which does not have any 3rd party dependencies other than Windows and PowerShell itself. There are _two versions_ of the script which are , depending on your preferences:
+**Note**: There is an **alternate method** of creating the '**gamelist.xml**' file using a simple _PowerShell script_ which does not have any 3rd party dependencies other than Windows and PowerShell itself. There are _two versions_ of the script which are , depending on your preferences:
 * [More human readable, less efficient](https://github.com/OnionUI/Onion/blob/main/files/20230617/New-MiyooGameListXmlFormatted.ps1).
 * [Less human readable, more efficient](https://github.com/OnionUI/Onion/blob/main/files/20230617/New-MiyooGameListXml.ps1).
 
@@ -66,7 +66,7 @@ Any time you add rom files to your SD Card you will need to 'refresh your roms' 
 * This will evoke the 'Refresh Roms' menu option, press <kbd>A</kbd> to confirm.   
   
 > If newly added games are still not appearing, ensure that you have placed them in the [correct rom folders](emulators).  
-> Rom folder names for each system must be capitalized and may differ from those on the stock Miyoo SD Card.   
+> Rom folder names for each system must be capitalized and may differ from those on the stock SD Card.   
 > Also review the [Emulators Section](emulators) to ensure you are using supported rom formats (with a supported file extension), as documented per system.   
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
@@ -89,9 +89,9 @@ Your first task is to find cheat files for your games (usually provided in `.cht
 
 1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
 2. Extract it and go into the `cht` directory (you will see cheats sorted by console),
-3. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
+3. Copy directories for consoles you want to your SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
 4. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
-5. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
+5. Eject your SD card from your computer and plug it into your device, then open up your favourite game (for which you have downloaded cheats),
 6. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
 7. Select one of them, then toggle the `Enabled` switch to enable it.
 
@@ -345,7 +345,7 @@ You can copy in-game save files from another device or emulator for use in Cross
 * If you have already launched the game prior to adding your saves then you will also need to go to the `RetroArch/.retroarch/states/[CORENAME]` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
 
 > `[CORENAME]` = The folder with name of the RA core for the particular emulator or system the save file(s) relates to.     
-> If copying saves from your Miyoo stock SD Card, or an early version of Onion, you will find your saves in `RetroArch/.retroarch/saves/[CORENAME]`
+> If copying saves from your stock SD Card or Tomato, you will find your saves in bulk in `RetroArch/.retroarch/saves/`.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
@@ -417,7 +417,7 @@ To manage your current Save State slot:
    - <kbd>SELECT</kbd>+<kbd>L2</kbd> to load from the slot you selected  
    - <kbd>SELECT</kbd>+<kbd>R2</kbd> to save to (and overwrite) the slot you selected  
 
-> Save state slot `-1` is reserved for Onion's Auto-Save feature.   
+> Save state slot `-1` is reserved for CrossMix's Auto-Save feature.   
 > Manual save states start counting from slot `0` upward. If your slot has reached a particularly high number and you would like to reduce it, you can manually change the slot in the RA Quick Menu menu. Switching back to slot '0' and making a manual save will mean it starts counting again incrementally from there.  
 
 > If you wish to forgo the advantages of incremental Save States mentioned above, you may disable them as follows:

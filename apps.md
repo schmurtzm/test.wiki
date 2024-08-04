@@ -221,7 +221,8 @@ When `SMB Server (secure)` is enabled:
 
 
 ## Usage
-Samba will provide you a streamlined method of transferring files across to your Miyoo Mini Plus. The folders you can access will be hosted by the device, and will be accessible through your file browser within Windows/Linux.
+
+Samba will provide you a streamlined method of transferring files across to your device. The folders you can access will be hosted by the device, and will be accessible through your file browser within Windows/Linux.
 
 Once you've enabled Samba within tweaks, it will instantly activate. 
 

@@ -19,7 +19,7 @@
 
 * All rom folder names are case sensitive
 * The roms on the included TrimUI SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
-* Rom folder names are case sensitive and differ in CrossMix-OS vs the Stock Miyoo SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the TrimUI SD card will not fully work).
+* Rom folder names are case sensitive and differ in CrossMix-OS vs the Stock TrimUI SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the TrimUI SD card will not fully work).
 * Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). 
 * Subfolders cannot have an apostrophe (`'`) in the name. 
 * If you add new roms to a system, highlight the system in the Games tab and press <kbd>MENU</kbd> › `Refresh Roms`. 

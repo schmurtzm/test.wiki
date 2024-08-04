@@ -21,7 +21,7 @@ CrossMix-OS use the firmware [1.0.4 hotfix 6 (20240413)](https://github.com/trim
 
 
 # **To make a fresh install**
-Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)*
+Format your SD card in FAT32. (⚠ use a genuine, name-brand SD card and not the stock one sold with your console)
 
 Prepare your SD card to receive CrossMix-OS:
 
@@ -44,11 +44,8 @@ Prepare your SD card to receive CrossMix-OS:
         | < 512 GB | 2048 |
         | < 1 TB | 4096 |
         | < 2 TB | 8192 |
-        | < 4 TB | 16384 |
-        | < 8 TB | 32768 |
-        | <= 16 TB | 65536 |
     - Volume label  
-        `MiyooMini`
+        `CrossMix`
     - Quick Format:  
         :heavy_check_mark: *Yes* 
 3. Press Start and wait for the process to finish.  
