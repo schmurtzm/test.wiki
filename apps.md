@@ -33,11 +33,11 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 ## Themes
 
 - Advanced settings:
-  - Background collection selector.
+  - Background collection selector (how to [create your own Icon Pack](Advanced-Guides#create-a-new-background-pack))
+  - Icon Pack selector (how to [create your own Icon Pack](Advanced-Guides#create-a-new-icon-pack))
   - Emulator labels
-  - Icon collection selector.
-  - Sound settings (enable/disable music and clicks).
   - Themes (a theme switcher similar to the stock one but with preview)
+  - Sound settings (enable/disable music and clicks).
   - Hide/show the top-left logo.
 - Theme Packs: Pheme Packs a combinations of a theme, a bootlogo, an icon pack, a background pack, emulators naming scheme and a style for crCrossMix messages (how to [create your own Theme Pack](Advanced-Guides#themes-packs))
 - Sort Themes alphabetically (for native MainUI selector)
