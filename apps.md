@@ -22,17 +22,22 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 ## Network
 
-- Display current IP.
-- FTP and HTTP file server.
-- SSH server.
-- Telnet server
+- SFTPGo: [FTP](FTP) and [HTTP](HTTP file server) file server.
+- [SMB](SAMBA file server): network shares file server
+- [SSH](SSH) server.
 - Syncthing server
+- [Telnet](Telnet) server
+- Display current IP.
+
 
 ## Themes
 
-- Icon collection selector.
-- Background collection selector.
-- Sound settings (enable/disable music and clicks).
+- Advanced settings:
+ - Background collection selector.
+ - Emulator labels
+ - Icon collection selector.
+ - Sound settings (enable/disable music and clicks).
+  - Themes (a theme switcher similar to the stock one but with preview)
 - Hide the top-left logo.
 - Sort Themes alphabetically 
 
