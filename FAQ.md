@@ -176,8 +176,6 @@ CrossMix System Tools app includes a way to rename all the emulators with pre-de
 However if you want to edit the name of each console or system independently, it is defined in `Emus/[systemname]/config.json` 
 You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
 
-To easily make bulk changes to your console or system names you can also use the python scripts below by Andrea922.
-Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-console-renamer) to download and follow the instructions detailed there.  
 
 > Notes:  
 > Systems in CrossMix-OS are displayed in alphabetical order so the name will determine where in your list it sits.   
