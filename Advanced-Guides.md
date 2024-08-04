@@ -125,18 +125,33 @@ Here you'll find a description of the different fonts used in the `config.json` 
 
 
 
-## Create a new icon pack
+## Create a new Icon Pack
 
-Adding a new icon pack in CrossMix it's really simple : add your icon folder and refresh "System Tools" menu, that's all ;)
+Adding a new Icon Pack in CrossMix it's really simple: add your icon folder and refresh "System Tools" menu, that's all ;)
 
 Detailed steps:
 
-- Create a new subolder in "Icons" folder, for example you'll have `SDCARD/Icons/My new icon pack/Emus`
-- Copy all your new icons in it and create a `preview.png` in `SDCARD/Icons/My new icon pack`
+- Create a new subolder in "Icons" folder, for example you'll have `SDCARD/Icons/My new Icon Pack/Emus`
+- Copy all your new icons in it and create a `preview.png` in `SDCARD/Icons/My new Icon Pack`
 - Then go in `System Tools` -> `USER INTERFACE` -> `Refresh System Tools Menu`
 - You'll find your new pack in  `System Tools` -> `THEME` -> `ADVANCED SETTINGS` -> `ICONS`
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+## Create a new Background Pack
+
+Adding a new Background Pack in CrossMix it's really simple: add your background folder and refresh "System Tools" menu, that's all ;)
+
+Detailed steps:
+
+- Create a new subolder in "Backgrounds" folder, for example you'll have `SDCARD/Backgrounds/My new Backgrounds Pack`
+- Copy all your new backgrounds in it (one per emulators in uppercase) and create a `preview.png` in `SDCARD/Backgrounds/My new Backgrounds Pack`
+- Then go in `System Tools` -> `USER INTERFACE` -> `Refresh System Tools Menu`
+- You'll find your new pack in  `System Tools` -> `THEME` -> `ADVANCED SETTINGS` -> `BACKGROUNDS`
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
 
 
 
