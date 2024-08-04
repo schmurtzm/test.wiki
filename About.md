@@ -18,7 +18,7 @@
 - <img src="https://avatars.githubusercontent.com/cobaltgit?size=32"> **Cobalt** - *Technical Research & Development* - 
 <a href="https://github.com/cobaltgit" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://avatars.githubusercontent.com/u/9919?s=20" alt="GitHub" width="18" height="18" style="border-radius: 50%;"></a>
 <a href="https://discordapp.com/users/1141823829753200650" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="Discord" width="18" height="18"></a>
-<a href="https://www.reddit.com/user/yourprofile" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
+<a href="https://www.reddit.com/user/cobaltonreddit" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;"><img src="https://www.redditinc.com/assets/images/site/reddit-logo.png" alt="Reddit" width="18" height="18"></a>
 
 > *Contribute greatly to CrossMix emulators by compiling new one and improving the existing one (like Flycast standalone, Mupen64Plus standalone, geolith core, the wide mods, YabaSanshiro, mGBA... ).*
 
