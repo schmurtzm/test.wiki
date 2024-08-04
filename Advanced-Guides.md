@@ -48,6 +48,9 @@ You can easily use the "Best Demo Collection" folder as template to create your 
 
 ## Converting CD games to CHD
 
+CHD are probably the best way to store your PSX games: this file format is compressed but not destructive. 
+
+This procedure explains hox to convert your cue + bin files to chd:
 
 1. Extract [chdman 0.251](https://github.com/anzz1/DotUI-X/files/11522389/chdman.zip) anywhere.
 2. Put your CUE/BIN images to the "chdman" folder.
