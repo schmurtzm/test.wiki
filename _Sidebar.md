@@ -52,7 +52,8 @@
   * [PortMaster](apps#PortMaster)
   * [USB Storage Mount](apps#usb-storage-mount)
   * [Random Game Picker](apps#random-game-picker)
-  * [Video &amp; Music player](apps#video--music-player)
+  * [Video player](apps#video-player)
+  * [Music player](apps#music-player)
 
 </details>
 
