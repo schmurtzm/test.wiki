@@ -45,7 +45,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 ## Tools
 
 - CPU - Max: Force CPU to max speed until the next reboot.
-- **Cue generator**: Create `.cue` files for PSX `.bin` files ([see FAQ for more details](FAQ#why-cant-i-see-my-psx-games-with-bin-extension-))
+- **Cue generator**: Create `.cue` files for PSX `.bin` files ([see FAQ: *Why can't I see my PSX games with .bin extension ?*](FAQ#why-cant-i-see-my-psx-games-with-bin-extension-))
 - **Dot Files cleaner**: this tool will delete all the dot files created by Mac-OS. These files can impact badly how CrossMix works
 - **Favorite - Sort**: Alphabetically sort favorites.
 - **M3U - Playlist Generator**: Playlist creator for multi-discs PSX games. ([see FAQ for more details](FAQ#what-is-the-optimal-way-to-organize-multi-disk-games))
