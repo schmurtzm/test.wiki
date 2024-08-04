@@ -447,7 +447,7 @@ For example:
 ## Video player
 
 - In addition to the Stock video player, CrossMix includes its own Video players based on mpv 0.32.0 (This version is a little old, it doesn't support lua scripts).
-Libretro ffmpeg core is also available but it's slow for videos.
+
 mpv can read 1080p video really well.
 mpv has been configured to resume video at the same time position.
 mpv is able to read streamed video on the web.
@@ -465,6 +465,9 @@ mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (cr
 > Menu = exit
 > ```
 
+> Note:
+> 
+> Libretro ffmpeg core is also available but it's slow for videos.
 
 ## Music player
 
