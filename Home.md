@@ -6,7 +6,10 @@
 
 <p>&nbsp;</p>
 
----
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+&nbsp;<br/>&nbsp;<br/>
+
 
 # Introduction
 
@@ -18,14 +21,24 @@ Designed with the community in mind, CrossMix-OS caters to developers and creato
 
 As a completely free and open-source platform, CrossMix-OS invites you to explore, contribute, and customize to your heart's content.
 
----
+&nbsp;<br/>&nbsp;<br/>
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+&nbsp;<br/>&nbsp;<br/>
 
 # Getting Started
 
-Welcome to the CrossMix wiki! Take a look in the sidebar to navigate!
+Welcome to the CrossMix wiki! Take a look in the sidebar to navigate or just below!
 
+&nbsp;<br/>
 
-Table of contents
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+&nbsp;<br/>&nbsp;<br/>
+
+# Table of contents
 
 
 ## 🛠️ [Installation](./Installation)
@@ -46,9 +59,9 @@ Table of contents
 
 ## 🎁 [Contributing](./Contributing)
 
+&nbsp;<br/>&nbsp;<br/>
 
-
-
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 
