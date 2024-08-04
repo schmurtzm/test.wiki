@@ -91,6 +91,7 @@
 
     * [Help on theme creation](Advanced-Guides#help-on-theme-creation)
     * [Create a new icon pack](Advanced-Guides#create-a-new-icon-pack)
+    * [Create a new Background Pack](#create-a-new-background-pack)
     * [Create a new bootlogo](Advanced-Guides#create-a-new-bootlogo)
     * [Themes packs](Advanced-Guides#themes-packs)
     * [Create a new overlays](Advanced-Guides#How-to-create-a-new-Overlay)
