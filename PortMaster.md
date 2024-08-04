@@ -40,7 +40,7 @@ Currently the game compatibility is not perfect however CrossMix Team and PortMa
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[PortMaster]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Apps]]
+| Previous: [[Emulators]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Apps]]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
