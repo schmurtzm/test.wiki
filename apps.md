@@ -478,7 +478,7 @@ mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (cr
 - Choose and flash your own boot logo with basic verification (file size, format, resolution).
 - Add your own logos to `SDCARD/Apps/BootLogo/Images`.  
 
-**Note: this is not compatible with firmwares after 1.0.4 hotfix 6**
+**Note: this is not compatible with firmwares after 1.0.4 hotfix 6 (20240413)**
 
 ## Screen Recorder
 

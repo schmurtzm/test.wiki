@@ -42,11 +42,11 @@
     </tr>
     <tr>
         <td><kbd>START</kbd> + <kbd>L/R</kbd></td>
-        <td>Change luminosity at any time.</td>
+        <td>Change screen brightness at any time.</td>
     </tr>
     <tr>
         <td><kbd>FN key ON</kbd> <sup>(on= to the right)</sup></td>
-        <td>Set CPU speed to maximum performance (customizable in apps).</td>
+        <td>Set CPU speed to maximum performance (customizable in "Fnkey setting" app).</td>
     </tr>
     <tr>
         <td colspan=2>
