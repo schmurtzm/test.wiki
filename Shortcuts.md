@@ -65,7 +65,7 @@
     </tr>
     <tr>
         <td><kbd>MENU</kbd> + <kbd>POWER</kbd> <sup>3 seconds</sup></td>
-        <td>Force exit the current game (useful in case of crash/freeze)</td>
+        <td>Force exit the current game or app (useful in case of crash/freeze)</td>
     </tr>
     <tr>
         <td><kbd>POWER</kbd> <sup>Long press</sup></td>
@@ -77,15 +77,11 @@
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>L</kbd></td>
-        <td>Toggle rewind (if available)</td>
+        <td>Rewind (requires enabling in Retroarch, impacts performance)</td>
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>R</kbd></td>
         <td>Toggle fast forward</td>
-    </tr>
-    <tr>
-        <td><kbd>SELECT</kbd> + <kbd>L</kbd></td>
-        <td>Rewind (requires enabling in Retroarch, impacts performance)</td>
     </tr>
     <tr>
         <td><kbd>SELECT</kbd> + <kbd>L2</kbd></td>
