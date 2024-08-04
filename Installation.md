@@ -15,7 +15,7 @@
 
 CrossMix-OS doesn't require any firmware update before installation: it will guide you to update it if required, just let yourself be guided on the first boot.
 
-CrossMix-OS use the firmware 1.0.4 hotfix 6 by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
+CrossMix-OS use the firmware [1.0.4 hotfix 6 (20240413)](https://github.com/trimui/firmware_smartpro/releases/tag/v1.0.4-20230413-hotfix) by default (no need to update it before your CrossMix installation), hotfix 9 is also supported but boot logo change is disabled.
 
 </td></tr></table>
 
