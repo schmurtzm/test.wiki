@@ -13,9 +13,11 @@ Table of Contents
 * [Content creators](#content-creators)
   * [Help on theme creation](#help-on-theme-creation)
   * [Create a new icon pack](#create-a-new-icon-pack)
+  * [Create a new Background Pack](#create-a-new-background-pack)
   * [Create a new bootlogo](#create-a-new-bootlogo)
   * [Themes packs](#themes-packs)
     * [How to create a new Theme Pack:](#how-to-create-a-new-theme-pack)
+  * [How to create a new Overlay](#how-to-create-a-new-overlay)
 
 
 
@@ -231,7 +233,7 @@ emulabels="No names"
 
 
 
-### How to create a new Overlay
+## How to create a new Overlay
 
 CrossMix-OS still has many overlays to implement. This tutorial will explain how to add overlays for a platform:
 
