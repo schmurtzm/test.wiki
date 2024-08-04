@@ -50,7 +50,7 @@
 - **Djware**: *Many [TrimUI apps](https://github.com/djware/TrimUITools).*
 - **Christian_Haitian**: *For all his work on aarch64 architecture, ports, and cores. Many of his cores are used in CrossMix-OS.*
 - **PortMaster project and his great Team (Kloptops & Cebion)**: *For the TrimUI version and [their efforts](https://github.com/PortsMaster/PortMaster-New/pull/540) to improve the compatibility with the TSP.*
-- **Schmurtz** - *Thanks for his precious advcies and his tools, Schmurtz helped me discover how to turn MainUI into System Tools, which was the first major component of CrossMix-OS! He also made the Screenscraper version of Scraper which has been integrated in CrossMix*
+- **Schmurtz** - *Thanks for his precious advice and his tools, Schmurtz helped me discover how to turn MainUI into System Tools, which was the first major component of CrossMix-OS! He also made the Screenscraper version of Scraper which has been integrated in CrossMix*
 - **TenLevels & Skylance**: *For their work on themes.*
 - **Onion Team**:  *For their work on Onion-OS, a real source of inspiration for CrossMix-OS, including this documentation, which contains many elements from their awesome work.*
 - **TrimUI Community**: *contributions from many members of the TrimUI community, all our amazing testers and so many more!*
@@ -67,6 +67,23 @@
 ![banner contact us](https://github.com/user-attachments/assets/ae91aa17-9368-4db8-968a-118f6d62a819)
 
 <p>&nbsp;</p>
+
+## Github issues
+
+<img src="https://avatars.githubusercontent.com/u/9919?s=60" alt="GitHub">
+
+A perfect way to mention something about CrossMix-OS project, it can be a bug or a feature request. If you need help and your problem is more about support, then prioritize one of the channels listed below.
+
+1. Login to Github, then got to [CrossMix issues page](https://github.com/cizia64/CrossMix-OS/issues)
+
+2. Be as precise as possible, and if it's a bug, detail the steps so you can reproduce it.
+
+<p>&nbsp;</p>
+
+---
+
+
+
 
 ## Discord *Retro Game Handhelds*
 
