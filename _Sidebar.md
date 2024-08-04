@@ -9,8 +9,8 @@
   <details><summary>Installation types</summary>
 
   * [New install](./Installation#to-make-a-fresh-install)
-  * [Update CrossMix](./Installation#Windows)
-  * [Migrate from another OS](./Installation#Windows)
+  * [Update CrossMix](./Installation#to-update-from-a-previous-crossmix-version)
+  * [Migrate from another OS](./Installation#to-migrate-from-an-another-os-version-stocktomato)
 
 
   </details>
