@@ -8,9 +8,7 @@
 ## 🛠️ [Installation](./Installation)
   <details><summary>Installation types</summary>
 
-  * [New install](./Installation#Windows)
-    * [Windows](./Installation#Windows)
-    * [Mac-OS](./Installation#mac-os)
+  * [New install](./Installation#to-make-a-fresh-install)
   * [Update CrossMix](./Installation#Windows)
   * [Migrate from another OS](./Installation#Windows)
 
