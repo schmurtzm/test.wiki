@@ -332,6 +332,7 @@ Using WiFi, this app allows you to download game covers without even touching yo
 
 | <img src="https://raw.githubusercontent.com/schmurtzm/TrimUI-Smart-Pro/main/_assets/scraper.webp" width="300">|
 | ------------------------- |
+| *Summary screen at end of the scraping* |
 
 
 ## Usage
