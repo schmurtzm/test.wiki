@@ -122,12 +122,12 @@ This procedure is to migrate to CrossMix on a guenuine SD card which is already 
 * Insert your SD card into your TrimUI Smart Pro and boot the console.
 * Refresh roms
 
-**About saves and save states:**
-
-* The save states made with the in game menu are contained in Roms folder, most of them should work directly except if the core is different: in this case the content folder will not have the same name.
-* if you really need some save and save states from Retroarch the paths have changed for a more clean organization. It's probably easier to make a save with the in game menu before migrate to CrossMix, otherwise the migration is manual: the base folder is the same (`RetroArch\.retroarch\saves` and `RetroArch\.retroarch\states`) but on CrossMix it is `RetroArch\.retroarch\saves\**RomFolderName**\**Corename**` .
-
-For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into : `RetroArch\.retroarch\saves\GB\Gambatte`
+> **About saves and save states:**
+> 
+> * The save states made with the in game menu are contained in Roms folder, most of them should work directly except if the core is different: in this case the content folder will not have > the same name.
+> * if you really need some save and save states from Retroarch the paths have changed for a more clean organization. It's probably easier to make a save with the in game menu before migrate > to CrossMix, otherwise the migration is manual: the base folder is the same (`RetroArch\.retroarch\saves` and `RetroArch\.retroarch\states`) but on CrossMix it is `RetroArch\.> retroarch\saves\**RomFolderName**\**Corename**` .
+> 
+> For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into : `RetroArch\.retroarch\saves\GB\Gambatte`
 
 
 
