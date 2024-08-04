@@ -614,7 +614,6 @@ To do this, launch a game from the system to want to change.
 <p>&nbsp;</p>
 </details>
 
-
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
 | Previous: [[Shortcuts]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Advanced-Guides]]
