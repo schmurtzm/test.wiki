@@ -106,8 +106,8 @@
 
 <details><summary>About content</summary>
 
-  * [CrossMix Team](About#Core-team)
-  * [Acknowledgements](About#Community-Credits---Acknowledgements)
+  * [CrossMix Team](About#crossmix-team)
+  * [Acknowledgements](About#community-credits--acknowledgements)
   * [Contact us](About#Contact-Us)
 
 </details>
