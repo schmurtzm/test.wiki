@@ -72,7 +72,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 
 ## CrossMix installation
 
-- Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for `CrossMix-OS_v1.x.x`.zip")
+- Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for `CrossMix-OS_v1.x.x.zip`)
 - Extract the archive to the root of your formatted SD card.
 - Copy your BIOS files into the `BIOS` folder (on stock SD card copy it from `RetroArch/.retroarch/system` to `BIOS` folder)
 - Copy your own ROMs into the `Roms` folder (or copy the `Roms` folder from stock SD card, rom path changes : PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO)
