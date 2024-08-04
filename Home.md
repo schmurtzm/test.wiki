@@ -22,10 +22,10 @@ As a completely free and open-source platform, CrossMix-OS invites you to explor
 
 # Getting Started
 
-Welcome to the CrossMix wiki! Take a look in the sidebar to navigate!
+Welcome to the CrossMix wiki! Take a look in the sidebar to navigate or just below!
 
 
- > ## **Table of contents**
+ > **Table of contents**
 >
  > 🛠️ [Installation](./Installation)
 > 
