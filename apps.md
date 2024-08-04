@@ -511,7 +511,7 @@ mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (cr
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[Apps]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Shortcuts]]
+| Previous: [[PortMaster]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Shortcuts]]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
