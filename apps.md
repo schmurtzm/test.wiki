@@ -348,7 +348,7 @@ Press <kbd>B</kbd> to stop the current scraping (it will wait for last scraping 
 
 Press <kbd>menu</kbd> to force the scraping exit (no summary displayed)
 
-
+<p>&nbsp;</p>
 
 > **Remark**
 > 
