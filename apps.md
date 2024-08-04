@@ -404,7 +404,7 @@ For example:
 
 
 
-## Video player
+# Video player
 
 - In addition to the Stock video player, CrossMix includes its own Video players based on mpv 0.32.0 (This version is a little old, it doesn't support lua scripts).
 
@@ -432,7 +432,7 @@ mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (cr
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
-## Music player
+# Music player
 
 - CrossMix includes its own Music based on mpv 0.32.0 (This version is a little old, it doesn't support lua scripts).
 When in emulators list, press MENU button, "Edit" to display MUSIC (it is generally located at the end of the emulator list).
@@ -468,35 +468,35 @@ mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (cr
 ---
 
 
-## EmuCleaner
+# EmuCleaner
 
 - Automatically displays emulators with present ROMs and hides others.
 - Run EmuClean after adding a pack of games to update emulator visibility.
 
-## Bootlogo
+# Bootlogo
 
 - Choose and flash your own boot logo with basic verification (file size, format, resolution).
 - Add your own logos to `SDCARD/Apps/BootLogo/Images`.  
 
 **Note: this is not compatible with firmwares after 1.0.4 hotfix 6 (20240413)**
 
-## Screen Recorder
+# Screen Recorder
 
 - Capture your screen by launching the app. Press L1 + R1 to stop recording or launch the app again.
 
-## Moonlight
+# Moonlight
 
 - Stream your PC screen to your TrimUI Smart Pro.
 
-## PortMaster
+# PortMaster
 
 - Manage and install new ports.
 
-## USB Storage Mount
+# USB Storage Mount
 
 - Access your SD card without removing it from your TrimUI Smart Pro by connecting it via USB.
 
-## Random Game Picker
+# Random Game Picker
 
 - Will choose a random game for you (Press A to launch, X to skip, B to quit)
 
