@@ -1,1 +1,1 @@
-<p align="right">[Contact us](About#crossmix-team)] &nbsp; • &nbsp; [Acknowledgments](About#community-credits--acknowledgements)] &nbsp; • &nbsp;</p>
+<p align="right">[Contact us](About#crossmix-team) &nbsp; • &nbsp; [Acknowledgments](About#community-credits--acknowledgements) &nbsp; • &nbsp;</p>
