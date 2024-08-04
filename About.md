@@ -133,7 +133,7 @@ You'll probably also be able to find us in the comments on [r/trimui](https://ww
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[Advanced-Guides]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Contributing]]
+| Previous: [[Advanced-Guides]] |                                          <sup><a href="#page-top">Back to top</a></sup>                                             | Next up: [[Contributing]]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
