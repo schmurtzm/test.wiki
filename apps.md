@@ -22,8 +22,8 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 
 ## Network
 
-- SFTPGo: [FTP](#FTP) and [HTTP](#HTTP file server) file server.
-- [SMB](#SAMBA file server): network shares file server
+- SFTPGo: [FTP](#FTP) and [HTTP](#HTTP-file-server) file server.
+- [SMB](#SAMBA-file-server): network shares file server
 - [SSH](#SSH) server.
 - Syncthing server
 - [Telnet](#Telnet) server
