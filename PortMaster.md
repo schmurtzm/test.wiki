@@ -24,12 +24,14 @@ Due to the fact that ports are compiled for the TSP and not emulated the perform
 
 Currently the game compatibility is not perfect however CrossMix Team and PortMaster team are working together to improve it each day.
 
+
+> **About compatibility**
+>
 > - Why the PortMaster game list is smaller on the TSP compared to other compatible devices ?
 > 
 > The TSP doesn't include 32bits GPU because AllWinner didn't provide it for this GPU. So ports which require GMloader or box86 are not possible at the current time.
 
-> **About compatibility**
->
+
 > You'll find here a [PortMaster compatibility list for the TSP](https://docs.google.com/spreadsheets/d/1oCGa4lMDsZD4V7A559urMNcVzCZluptY8lyFmE45w5o/edit?usp=sharing). 
 > 
 > All the "ready to run" games have been tested.
