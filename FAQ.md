@@ -16,7 +16,7 @@
 
 Box arts are located in `Imgs` folder (one subfolder per platform)
 
-CrossMIx has a built-in scraper. [More info here](apps#scraper).
+CrossMix has a built-in scraper. [More info here](apps#scraper).
 
 If you want to scrape images from your PC, follow this guide initially done for Onion (but very similar):
 - [Scraping artwork from PC](https://onionui.github.io/docs/advanced/scraping#box-artscreenshot-scraping-process)
@@ -59,7 +59,7 @@ The more efficient version of the script strips out all formatting and indenting
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-The first step is to run Emu Cleaner app which will enable all the emulators with roms and hide all the emulators which have no roms.
+The first step is to run [Emu Cleaner](apps#emucleaner) app which will enable all the emulators with roms and hide all the emulators which have no roms.
 
 Any time you add rom files to your SD Card you will need to 'refresh your roms' to rebuild game list cache files:  
 * From the root menu in the main menu, press the <kbd>MENU</kbd> button. 
