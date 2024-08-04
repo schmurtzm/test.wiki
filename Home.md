@@ -25,25 +25,30 @@ As a completely free and open-source platform, CrossMix-OS invites you to explor
 Welcome to the CrossMix wiki! Take a look in the sidebar to navigate or just below!
 
 
- > ### **Table of contents**
->
- > 🛠️ [Installation](./Installation)
-> 
- > 🎮 [Emulators](./Emulators)
-> 
- > <img src="https://avatars.githubusercontent.com/u/96267164?s=200&v=4" width="20"> [PortMaster](./PortMaster)
-> 
- > :iphone: [Apps](./apps)
-> 
- > ⌨️ [Shortcuts](./shortcuts)
-> 
- > ❔ [FAQ](./FAQ)
-> 
- > 🔧 [Advanced Guides](./Advanced-Guides)
-> 
- > 🛈 [About](./About)
- > 
- > 🎁 [Contributing](./Contributing)
+
+<div style="border: 2px solid #ccc; padding: 10px; margin: 10px 0; background-color: #f9f9f9;">
+  
+  > ## **Table of Contents**
+  >
+  > 🛠️ [Installation](./Installation)
+  > 
+  > 🎮 [Emulators](./Emulators)
+  > 
+  > <img src="https://avatars.githubusercontent.com/u/96267164?s=200&v=4" width="20"> [PortMaster](./PortMaster)
+  > 
+  > :iphone: [Apps](./apps)
+  > 
+  > ⌨️ [Shortcuts](./shortcuts)
+  > 
+  > ❔ [FAQ](./FAQ)
+  > 
+  > 🔧 [Advanced Guides](./Advanced-Guides)
+  > 
+  > 🛈 [About](./About)
+  > 
+  > 🎁 [Contributing](./Contributing)
+
+</div>
 
 
 
