@@ -75,13 +75,13 @@ It can take a couple of minutes depending on the size and speed of the card and 
 - Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for `CrossMix-OS_v1.x.x.zip`)
 - Extract the archive to the root of your formatted SD card.
 - Copy your BIOS files into the `BIOS` folder (on stock SD card copy it from `RetroArch/.retroarch/system` to `BIOS` folder)
-- Copy your own ROMs into the `Roms` folder. If you want to keep roms from stock SD card, copy the content of each `Roms` subfolder from stock SD card one by one, some rom paths are different from Stock so if you don't fint the target folder or if you have any doubts, find the right path in [CrossMix emulator list](Emulators). *(Some examples of rom path changes : PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO)*
+- Copy your own ROMs into the `Roms` folder. If you want to keep roms from stock SD card, copy the content of each `Roms` subfolder from stock SD card one by one, some rom paths are different from Stock so if you don't find the target folder or if you have any doubts, find the right path in [CrossMix emulator list](Emulators). *(Some examples of rom path changes : PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO)*
 - Insert your SD card into your TrimUI Smart Pro and start CrossMix-OS. *(the first boot is a little longer than usual to setup some components like PortMaster)*
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 # **To update from a previous CrossMix Version**
-- Run a check disk on your SD card first (as there are many bad SD cards, it's always a good idea to check for errors with [chkdsk](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?tabs=event-viewer#examples) on Windows, [fsck](https://doc.ubuntu-fr.org/dosfsck) on linux or [Disk Utility](https://support.apple.com/en-us/102611)] on Mac) (use a genuine, name-brand SD card and not the stock one sold with your console)
+- Run a check disk on your SD card first (as there are many bad SD cards, it's always a good idea to check for errors with [chkdsk](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?tabs=event-viewer#examples) on Windows, [fsck](https://doc.ubuntu-fr.org/dosfsck) on linux or [Disk Utility](https://support.apple.com/en-us/102611) on Mac) (use a genuine, name-brand SD card and not the stock one sold with your console)
 - Copy the archive "CrossMix-OS_v1.x.x.zip" (⚠ archive not extracted ⚠) on SD card root
 - ⚠ Update the file `_FirmwareCheck.sh` located in `System/starts` with the new version from the archive "CrossMix-OS_v1.x.x.zip" or [from here](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/System/starts/_FirmwareCheck.sh)⚠.
 - At reboot the update will be automatically installed
@@ -111,14 +111,14 @@ It can take a couple of minutes depending on the size and speed of the card and 
 # **To migrate from an another OS version (Stock/Tomato)**
 
 You can't just override the files to have a good result. Do not use the stock SD card (otherwise you'll have corruption of filesystem very often and loosing files). 
-This procedure is to migrate to CrossMix on a guenuine SD card which is already used for another OS. The process is similar with a separate/dedicated SD card except that you copy the stock files from the other SD card instead of "\_Mybackup" folder.
+This procedure is to migrate to CrossMix on a guenuine SD card which is already used for another OS. The process is similar with a separate/dedicated SD card except that you copy the stock files from the initial SD card instead of "\_Mybackup" folder.
 
 
-* make a scandisk on your SD card (important because many SD card filesystem are already partially corrupted before installing)
+* Run a check disk on your SD card first (many SD card filesystem are already partially corrupted before installing so it's always a good idea to check for errors with scandisk or [chkdsk](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?tabs=event-viewer#examples) on Windows, [fsck](https://doc.ubuntu-fr.org/dosfsck) on linux or [Disk Utility](https://support.apple.com/en-us/102611) on Mac) 
 * create a folder called "\_Mybackup" for example and put all your existing files/folders in it. You now have only one folders on your SD card.
 * extract the CrossMix archive on your SD card root.
 * copy your BIOS files into the BIOS folder (on stock SD card copy it from `/_Mybackup/RetroArch/.retroarch/system to BIOS folder` to `/BIOS`)
-* move Roms folders **but don't import roms folders which are not coming from CrossMix** ! Some name are different: PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO (so for example copy the content of `_Mybackup/Roms/PPSSPP/*` in `Roms/PSP`)
+* move Roms folders **but don't import roms folders which are not coming from CrossMix** ! Some name are different: PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO (so for example copy the content of `_Mybackup/Roms/PPSSPP/*` in `Roms/PSP`, if you don't find the target folder or if you have any doubts, find the right path in [CrossMix emulator list](Emulators))
 * Insert your SD card into your TrimUI Smart Pro and boot the console.
 * Refresh roms
 
