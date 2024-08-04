@@ -22,7 +22,7 @@
 * Rom folder names are case sensitive and differ in CrossMix-OS vs the Stock TrimUI SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the TrimUI SD card will not fully work).
 * Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). 
 * Subfolders cannot have an apostrophe (`'`) in the name. 
-* If you add new roms to a system, highlight the system in the Games tab and press <kbd>MENU</kbd> › `Refresh Roms`. 
+* If you add new roms to a system, press <kbd>MENU</kbd> › `Refresh Roms`. 
 * To add a game to your Favorites list, highlight the game in the game list and press <kbd>MENU</kbd> › `Add favorites`.
 
 

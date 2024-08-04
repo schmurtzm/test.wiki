@@ -1,8 +1,11 @@
 <a name="page-top"></a>
 
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/logo.svg" width="400">
+</p>
 
-PortMaster is an open source  project compatible with the TrimUI Smart Pro and included in CrossMix-OS.
+PortMaster is an awesome open source  project compatible with the TrimUI Smart Pro and included in CrossMix-OS.
 - It includes 235 open source and free games ("ready to run") directly downloadable from the PortMaster app.
 - It includes 180 open source game engines which allows to run games if you add your purchased assets.
 
