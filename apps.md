@@ -444,14 +444,13 @@ For example:
 
 - Will choose a random game for you (Press A to launch, X to skip, B to quit)
 
-## Video & Music player
+## Video player
 
-- CrossMix includes its own Music and Video players based on mpv 0.32.0 (This version is a little old, itdoesn't support lua scripts).
-music player supports playlists, wav, mp3, flac ,ogg,m3u...
-Pressing X allows to have a kind of visual equalizer, credits : https://blog.fraggod.net/2018/04/12/mpv-audio-visualization.html
-Libretro ffmpeg cores is slow for videos, the visual for music is fun (but in low resolution)
-mpv can read 1080p video really well
-mpv has been configured to resume video at the same time position
+- In addition to the Stock video player, CrossMix includes its own Video players based on mpv 0.32.0 (This version is a little old, it doesn't support lua scripts).
+Libretro ffmpeg core is also available but it's slow for videos.
+mpv can read 1080p video really well.
+mpv has been configured to resume video at the same time position.
+mpv is able to read streamed video on the web.
 
 mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (credits: PortMaster)
 
@@ -465,6 +464,35 @@ mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (cr
 > l1/r1 = prev / next track
 > Menu = exit
 > ```
+
+
+## Music player
+
+- CrossMix includes its own Music based on mpv 0.32.0 (This version is a little old, it doesn't support lua scripts).
+When in emulators list, press MENU button, "Edit" to display MUSIC (it is generally located at the end of the emulator list).
+Place your tracks into `Roms/MUSIC` folder.
+Music player supports playlists, wav, mp3, flac,ogg ,m3u...
+When selecting a track, pressing X allows to have a kind of visual equalizer, [credits fraggod](https://blog.fraggod.net/2018/04/12/mpv-audio-visualization.html) 
+Libretro ffmpeg core allows funny visual effects for music (but in low resolution)
+
+2 script has been created in CrossMix: 
+- Add script to extract music covers from mp3 tags, it will allows to have an image for each mp3 for MainUI
+- Add script to generate playlist from a music subfolder: select a music file, press X, select "create m3u playlist", all the tracks from the current subfolder will be added to a playlist created at the root of the MUSIC folder.
+
+
+mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (credits: PortMaster)
+
+> *Controls :*
+> ```
+> A/B/Start = play pause
+> up = seek 1 minute forward
+> down = seek 1 minute backward
+> left = seek 5 seconds backward
+> right = seek 5 seconds forward
+> l1/r1 = prev / next track
+> Menu = exit
+> ```
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
