@@ -36,7 +36,7 @@ Currently the game compatibility is not perfect however CrossMix Team and PortMa
 > 
 > All the "ready to run" games have been tested. A lot of work still required to test all the games where asset files are needed. 
 > 
-> Feel free to contact [Cizia](Aboutontact-Us)] if you want to participate on the filling of this file, contribution are welcome !
+> Feel free to contact [Cizia](About#Contact-Us) if you want to participate on the filling of this file, contribution are welcome !
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
