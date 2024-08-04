@@ -14,7 +14,7 @@
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td> 
 
-Box arts are located in Imgs folder (one subfolder per platform)
+Box arts are located in `Imgs` folder (one subfolder per platform)
 
 CrossMIx has a built-in scraper. [More info here](apps#scraper).
 
