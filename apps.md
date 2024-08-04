@@ -33,29 +33,29 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 ## Themes
 
 - Advanced settings:
-  - Background collection selector (how to [create your own Background Pack](Advanced-Guides#create-a-new-background-pack))
-  - Icon Pack selector (how to [create your own Icon Pack](Advanced-Guides#create-a-new-icon-pack))
-  - Emulator labels
-  - Themes (a theme switcher similar to the stock one but with preview)
+  - Background collection selector (how to [create your own Background Pack](Advanced-Guides#create-a-new-background-pack)).
+  - Icon Pack selector (how to [create your own Icon Pack](Advanced-Guides#create-a-new-icon-pack)).
+  - Emulator labels.
+  - Themes (a theme switcher similar to the stock one but with preview).
   - Sound settings (enable/disable music and clicks).
   - Hide/show the top-left logo.
-- Theme Packs: Pheme Packs a combinations of a theme, a bootlogo, an icon pack, a background pack, emulators naming scheme and a style for crCrossMix messages (how to [create your own Theme Pack](Advanced-Guides#themes-packs))
-- Sort Themes alphabetically (for native MainUI selector)
+- Theme Packs: Theme Packs a combinations of a theme, a bootlogo, an icon pack, a background pack, emulators naming scheme and a style for CrossMix messages. (How to [create your own Theme Pack](Advanced-Guides#themes-packs)).
+- Sort Themes alphabetically (for native MainUI selector).
 
 ## Tools
 
-- CPU - Max: Force CPU to max speed until the next reboot.
-- **Cue generator**: Create `.cue` files for PSX `.bin` files ([see FAQ: *Why can't I see my PSX games with .bin extension ?*](FAQ#why-cant-i-see-my-psx-games-with-bin-extension-))
-- **Dot Files cleaner**: this tool will delete all the dot files created by Mac-OS. These files can impact badly how CrossMix works
+- **CPU - Max**: Force CPU to max speed until the next reboot.
+- **Cue generator**: Create `.cue` files for PSX `.bin` files ([see FAQ: *Why can't I see my PSX games with .bin extension ?*](FAQ#why-cant-i-see-my-psx-games-with-bin-extension-)).
+- **Dot Files cleaner**: This tool will delete all the dot files created by Mac-OS. These files can impact badly how CrossMix works.
 - **Favorite - Sort**: Alphabetically sort favorites.
-- **M3U - Playlist Generator**: Playlist creator for multi-discs PSX games. ([see FAQ: *What is the optimal way to organize multi-disk games?*](FAQ#what-is-the-optimal-way-to-organize-multi-disk-games))
+- **M3U - Playlist Generator**: Playlist creator for multi-discs PSX games. ([see FAQ: *What is the optimal way to organize multi-disk games?*](FAQ#what-is-the-optimal-way-to-organize-multi-disk-games)).
 - **UDISK format**: Utilize 6GB internal storage (for advanced users only).
 
 ## User Interface
 
 - **Best Collection**: Improve look & feel of best collections by adding platform folder icons and platform renaming.
 - **Start Tab**: Select the default tab at boot (Best, Game, Favorite, etc.).
-- **Refresh System Tools Menu**: to refresh System Tools Menu (will detect new scripts, new wallpaper/icon packs)
+- **Refresh System Tools Menu**: To refresh System Tools Menu (will detect new scripts, new wallpaper/icon packs).
 
 
 # SSH
