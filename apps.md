@@ -89,7 +89,7 @@ Go in `System Tools` -> `NETWORK` -> `SSH` -> `SSH - enable`
 
 
 ## Logging in
-Once you've activated your SSH server in "System Tools" you'll now be able to connect using software such as [PuTTY](https://www.putty.org/), SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
+Once you've activated your SSH server in "System Tools" you'll now be able to connect using software such as [PuTTY](https://www.putty.org/), [SolarPuTTY](https://www.solarwinds.com/free-tools/solar-putty), [Hyperterm](https://hyper.is/) or [Kitty](http://www.9bis.net/kitty/ndex.md) client. You'll also be able to use an SFTP client to transfer files securely (like [WinSCP](https://winscp.net/eng/downloads.php))
 
 You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below (`System Tools` -> `NETWORK` -> `Display IP`)
 
@@ -292,7 +292,7 @@ Go in `System Tools` -> `NETWORK` -> `SMB` -> `TELNET Server - enable`
 ## Logging in
 Once you've activated your telnet server in "System Tools" you'll now be able to connect 
 
-On Windows without any client you can run a cmd and type `telnet TSP` however using software such as [PuTTY](https://www.putty.org/), SolarPuTTY, Hyperterm or [Kitty](http://www.9bis.net/kitty/ndex.md) client will give better results.
+On Windows without any client you can run a cmd and type `telnet TSP` however using software such as [PuTTY](https://www.putty.org/), [SolarPuTTY](https://www.solarwinds.com/free-tools/solar-putty), [Hyperterm](https://hyper.is/) or [Kitty](http://www.9bis.net/kitty/ndex.md) client will give better results.
 
 If "TSP" doesn't work as target address, you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
