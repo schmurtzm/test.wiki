@@ -621,7 +621,7 @@ To do this, launch a game from the system to want to change.
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[Shortcuts]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Advanced Guides]]
+| Previous: [[Shortcuts]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Advanced-Guides]]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
