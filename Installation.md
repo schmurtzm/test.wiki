@@ -90,7 +90,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 > 
 > The decompression time is around 4 minutes with a good SD card (it can be longer depending the SD quality).
 > 
-> The following folders are not modified during the update: 
+> The following folders are not altered during the update: 
 > ```
 > - SDCARD/Data
 > - SDCARD/BIOS
@@ -99,11 +99,11 @@ It can take a couple of minutes depending on the size and speed of the card and 
 > - SDCARD/Roms
 > ```
 > 
-> The automatic update process will move your previous files in "SDCARD/_Updates" folder. You'll also find the migration log in this directory.
+> The automatic update process will move your previous files in `SDCARD/_Updates` folder. You'll also find the migration log in this directory.
 > 
 > The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied from the backup to the new installation.
 > 
-> After an update, it is recommended to keep this "_Updates" folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete > this "_update" directory to free up storage space on your SD card.
+> After an update, it is recommended to keep this `_Updates` folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete > this `_update` directory to free up storage space on your SD card.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
