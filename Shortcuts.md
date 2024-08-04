@@ -96,16 +96,16 @@
         <td>Select save slot</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
-        <td>Toggle FPS display (Frame per second)</td>
-    </tr>
-    <tr>
         <td><kbd>SELECT</kbd> + <kbd>UP</kbd></td>
         <td>Triggers a Retroarch screenshot</td>
     </tr>
     <tr>
+        <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
+        <td>Toggle FPS display (Frame per second)</td>
+    </tr>
+    <tr>
         <td colspan=2>
-                                                                                                                                                                                                  
+
         </td>
     </tr>
 </table>
